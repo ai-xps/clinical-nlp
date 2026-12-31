@@ -1,0 +1,13 @@
+.venv/
+.pixi/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+audit_trail.json
+dist/
+*.egg-info/
+.coverage
+htmlcov/

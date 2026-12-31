@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://clinical-nlp.local/schemas/note.schema.json",
+  "title": "SyntheticClinicalNote",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "note_id",
+    "family_id",
+    "split",
+    "note_type",
+    "subject",
+    "text",
+    "mentions"
+  ],
+  "properties": {
+    "note_id": { "type": "string", "pattern": "^SYN-NOTE-[0-9]{3}$" },
+    "family_id": { "type": "string", "minLength": 1 },
+    "split": { "enum": ["train", "dev", "heldout"] },
+    "note_type": {
+      "enum": ["urgent_care", "emergency", "referral", "discharge", "ward"]
+    },
+    "subject": {
+      "type": "object",
+      "required": ["kind", "synthetic_subject_id"],
+      "properties": {
+        "kind": { "const": "human" },
+        "synthetic_subject_id": { "type": "string" },
+        "age_band": { "type": "string" },
+        "sex_as_recorded": { "type": "string" }
+      }
+    },
+    "text": { "type": "string", "minLength": 1 },
+    "mentions": {
+      "type": "array",
+      "items": { "$ref": "mention.schema.json" }
+    }
+  }
+}

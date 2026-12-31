@@ -1,0 +1,149 @@
+{
+  "timestamp": "2026-12-31T11:03:34.369121+00:00",
+  "task": "p1_rules_baseline",
+  "split": "heldout",
+  "extractor": "rules-dictionary",
+  "config_hash": "e61578250c8184a7",
+  "compute": {
+    "system": "Windows",
+    "machine": "amd64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "profile": "intel_or_windows",
+    "device": "cpu",
+    "notes": "Prefer stability. P0/P1 extraction does not load model weights."
+  },
+  "metrics": {
+    "n_notes": 20,
+    "exact_span": {
+      "tp": 39,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.975,
+      "recall": 1.0,
+      "f1": 0.9873
+    },
+    "assertion": {
+      "per_class": {
+        "absent": {
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1": 0.8571
+        },
+        "conditional": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "historical": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.8333,
+          "recall": 0.8333,
+          "f1": 0.8333
+        },
+        "possible": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667
+        },
+        "present": {
+          "tp": 13,
+          "fp": 6,
+          "fn": 1,
+          "precision": 0.6842,
+          "recall": 0.9286,
+          "f1": 0.7879
+        },
+        "resolved": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5
+        }
+      },
+      "macro_f1": 0.7408
+    },
+    "temporality": {
+      "per_class": {
+        "current": {
+          "tp": 22,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.8148,
+          "recall": 1.0,
+          "f1": 0.898
+        },
+        "future": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "historical": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8571,
+          "f1": 0.9231
+        },
+        "recent": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.5714,
+          "f1": 0.7273
+        }
+      },
+      "macro_f1": 0.8371
+    },
+    "experiencer": {
+      "per_class": {
+        "family": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "patient": {
+          "tp": 34,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "macro_f1": 1.0
+    },
+    "negation": {
+      "gold_absent": 7,
+      "pred_absent_on_matched_span": 7,
+      "matched_absent": 6
+    },
+    "calibration": "not_tested",
+    "confidence_reported": false
+  },
+  "limitations": [
+    "Author gold labels, not clinician consensus.",
+    "Confidence is uncalibrated and not reported as a score.",
+    "Terminology candidates are not produced in P1."
+  ]
+}
