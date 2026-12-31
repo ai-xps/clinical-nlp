@@ -19,7 +19,7 @@ from clinical_nlp.profiles.registry import ProfileError  # noqa: E402
 from clinical_nlp.validate import validate_prediction  # noqa: E402
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from audit_eval_v2 import audit_eval_v2  # noqa: E402
+from audit_eval_v2 import audit_eval_v2, write_leakage_report  # noqa: E402
 
 console = Console()
 
@@ -68,6 +68,7 @@ def main() -> None:
         pass
 
     leakage = audit_eval_v2()
+    write_leakage_report(leakage)
     if leakage["n_failures"]:
         failures.append("leakage audit failed on the frozen pack")
 

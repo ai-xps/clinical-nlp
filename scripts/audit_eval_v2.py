@@ -82,13 +82,18 @@ def audit_eval_v2(eval_notes=None, v1_notes=None) -> dict:
         "failures": failures,
         "training_use": False,
     }
+    return payload
+
+
+def write_leakage_report(payload: dict) -> Path:
     out = ROOT / "docs" / "benchmarks" / "eval_v2_leakage.json"
     out.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-    return payload
+    return out
 
 
 def main() -> None:
     payload = audit_eval_v2()
+    write_leakage_report(payload)
     console.print(f"eval-v2 leakage failures: {payload['n_failures']}")
     if payload["n_failures"]:
         raise SystemExit(1)
