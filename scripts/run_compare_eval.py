@@ -34,7 +34,8 @@ console = Console()
 
 
 def _split_notes() -> tuple[list, list, list]:
-    notes = read_notes(ROOT / "data" / "synthetic" / "notes-v0.1" / "notes.jsonl")
+    v1 = ROOT / "data" / "synthetic" / "notes-v1.0" / "notes.jsonl"
+    notes = read_notes(v1 if v1.exists() else ROOT / "data" / "synthetic" / "notes-v0.1" / "notes.jsonl")
     train = [note for note in notes if note.split == "train"]
     dev = [note for note in notes if note.split == "dev"]
     heldout = [note for note in notes if note.split == "heldout"]

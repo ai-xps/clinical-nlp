@@ -4,7 +4,7 @@
   "release": "syn-acs-nlp-2026.12",
   "licence": "CC0-1.0",
   "note": "Original teaching aliases for this NLP repository. Not SNOMED CT. Not copied from CTKG.",
-  "cue_prefixes": [
+    "cue_prefixes": [
     "possible",
     "possibly",
     "suspected",
@@ -13,6 +13,7 @@
     "unlikely",
     "c/o"
   ],
+  "composite_note": "Cue-prefixed teaching phrases may be ranked after the cue is stripped.",
   "concepts": [
     {"id": "SYN-ACS-0001", "display": "Chest pain", "aliases": ["chest pain", "chest pian", "cp", "central chest pain"]},
     {"id": "SYN-ACS-0002", "display": "Chest tightness", "aliases": ["chest tightness", "central chest tightness"]},
@@ -34,6 +35,22 @@
     {"id": "SYN-ACS-0018", "display": "Right arm structure teaching concept", "aliases": ["right arm"]},
     {"id": "SYN-ACS-0019", "display": "Chest structure teaching concept", "aliases": ["chest"]},
     {"id": "SYN-ACS-0020", "display": "Jaw structure teaching concept", "aliases": ["jaw"]},
-    {"id": "SYN-ACS-0021", "display": "Collapse finding teaching concept", "aliases": ["collapse"]}
+    {"id": "SYN-ACS-0021", "display": "Collapse finding teaching concept", "aliases": ["collapse"]},
+    {"id": "SYN-ACS-0022", "display": "Crushing chest pain teaching concept", "aliases": ["crushing chest pain"]},
+    {"id": "SYN-ACS-0023", "display": "Retrosternal chest pain teaching concept", "aliases": ["retrosternal chest pain"]},
+    {"id": "SYN-ACS-0024", "display": "Radiation of pain to jaw", "aliases": ["radiation to the jaw"]},
+    {"id": "SYN-ACS-0025", "display": "Radiation of pain to back", "aliases": ["radiation to the back"]},
+    {"id": "SYN-ACS-0026", "display": "Palpitations teaching concept", "aliases": ["palpitations"]},
+    {"id": "SYN-ACS-0027", "display": "Dizziness teaching concept", "aliases": ["dizziness"]},
+    {"id": "SYN-ACS-0028", "display": "Breathlessness teaching concept", "aliases": ["breathless"]},
+    {"id": "SYN-ACS-0029", "display": "Aspirin teaching concept", "aliases": ["aspirin"]},
+    {"id": "SYN-ACS-0030", "display": "GTN teaching concept", "aliases": ["gtn", "glyceryl trinitrate"]},
+    {"id": "SYN-ACS-0031", "display": "Clopidogrel teaching concept", "aliases": ["clopidogrel"]},
+    {"id": "SYN-ACS-0032", "display": "ST elevation finding teaching concept", "aliases": ["st elevation"]},
+    {"id": "SYN-ACS-0033", "display": "ST depression finding teaching concept", "aliases": ["st depression"]},
+    {"id": "SYN-ACS-0034", "display": "T-wave inversion finding teaching concept", "aliases": ["t-wave inversion"]},
+    {"id": "SYN-ACS-0035", "display": "Angiography procedure teaching concept", "aliases": ["angiography"]},
+    {"id": "SYN-ACS-0036", "display": "PCI procedure teaching concept", "aliases": ["pci"]},
+    {"id": "SYN-ACS-0037", "display": "Ischaemic heart disease teaching concept", "aliases": ["ihd"]}
   ]
 }

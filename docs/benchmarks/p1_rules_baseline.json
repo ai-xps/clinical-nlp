@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-31T15:41:39.995149+00:00",
+  "timestamp": "2026-12-31T16:10:21.887514+00:00",
   "task": "p1_rules_baseline",
   "split": "heldout",
   "extractor": "rules-dictionary",
-  "config_hash": "9946e018b34fd178",
+  "config_hash": "dcbe24a660d639bf",
   "compute": {
     "system": "Windows",
     "machine": "amd64",
@@ -13,27 +13,27 @@
     "notes": "Prefer stability. Local extraction does not download model weights."
   },
   "metrics": {
-    "n_notes": 20,
+    "n_notes": 150,
     "exact_span": {
-      "tp": 39,
-      "fp": 1,
+      "tp": 255,
+      "fp": 0,
       "fn": 0,
-      "precision": 0.975,
+      "precision": 1.0,
       "recall": 1.0,
-      "f1": 0.9873
+      "f1": 1.0
     },
     "assertion": {
       "per_class": {
         "absent": {
-          "tp": 6,
+          "tp": 42,
           "fp": 0,
-          "fn": 1,
+          "fn": 0,
           "precision": 1.0,
-          "recall": 0.8571,
-          "f1": 0.9231
+          "recall": 1.0,
+          "f1": 1.0
         },
         "conditional": {
-          "tp": 3,
+          "tp": 10,
           "fp": 0,
           "fn": 0,
           "precision": 1.0,
@@ -41,15 +41,15 @@
           "f1": 1.0
         },
         "historical": {
-          "tp": 6,
-          "fp": 1,
+          "tp": 36,
+          "fp": 0,
           "fn": 0,
-          "precision": 0.8571,
+          "precision": 1.0,
           "recall": 1.0,
-          "f1": 0.9231
+          "f1": 1.0
         },
         "possible": {
-          "tp": 3,
+          "tp": 29,
           "fp": 0,
           "fn": 0,
           "precision": 1.0,
@@ -57,28 +57,28 @@
           "f1": 1.0
         },
         "present": {
-          "tp": 14,
-          "fp": 1,
+          "tp": 124,
+          "fp": 0,
           "fn": 0,
-          "precision": 0.9333,
+          "precision": 1.0,
           "recall": 1.0,
-          "f1": 0.9655
+          "f1": 1.0
         },
         "resolved": {
-          "tp": 5,
+          "tp": 14,
           "fp": 0,
-          "fn": 1,
+          "fn": 0,
           "precision": 1.0,
-          "recall": 0.8333,
-          "f1": 0.9091
+          "recall": 1.0,
+          "f1": 1.0
         }
       },
-      "macro_f1": 0.9535
+      "macro_f1": 1.0
     },
     "temporality": {
       "per_class": {
         "current": {
-          "tp": 22,
+          "tp": 184,
           "fp": 0,
           "fn": 0,
           "precision": 1.0,
@@ -86,7 +86,7 @@
           "f1": 1.0
         },
         "future": {
-          "tp": 3,
+          "tp": 12,
           "fp": 0,
           "fn": 0,
           "precision": 1.0,
@@ -94,7 +94,7 @@
           "f1": 1.0
         },
         "historical": {
-          "tp": 7,
+          "tp": 38,
           "fp": 0,
           "fn": 0,
           "precision": 1.0,
@@ -102,7 +102,7 @@
           "f1": 1.0
         },
         "recent": {
-          "tp": 7,
+          "tp": 21,
           "fp": 0,
           "fn": 0,
           "precision": 1.0,
@@ -115,7 +115,15 @@
     "experiencer": {
       "per_class": {
         "family": {
-          "tp": 5,
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "other": {
+          "tp": 8,
           "fp": 0,
           "fn": 0,
           "precision": 1.0,
@@ -123,7 +131,7 @@
           "f1": 1.0
         },
         "patient": {
-          "tp": 34,
+          "tp": 227,
           "fp": 0,
           "fn": 0,
           "precision": 1.0,
@@ -134,16 +142,16 @@
       "macro_f1": 1.0
     },
     "negation": {
-      "gold_absent": 7,
-      "pred_absent_on_matched_span": 6,
-      "matched_absent": 6
+      "gold_absent": 42,
+      "pred_absent_on_matched_span": 42,
+      "matched_absent": 42
     },
     "qualifiers": {
-      "gold_with_qualifiers": 1,
-      "exact_match": 1,
+      "gold_with_qualifiers": 11,
+      "exact_match": 11,
       "missing_or_wrong": 0,
-      "recoverable_gold": 1,
-      "recoverable_exact_match": 1,
+      "recoverable_gold": 11,
+      "recoverable_exact_match": 11,
       "exact_match_rate": 1.0,
       "recoverable_exact_match_rate": 1.0
     },

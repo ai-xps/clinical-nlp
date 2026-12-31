@@ -18,7 +18,7 @@ def test_possible_acs_keeps_concept_identity_separate_from_cue() -> None:
 
 
 def test_unknown_surface_abstains() -> None:
-    result = rank_surface("dizziness")
+    result = rank_surface("lightheadedness")
     assert result.outcome == "abstained"
     assert result.abstention_reason == "terminology_unknown_span"
     assert result.candidates == ()
@@ -36,7 +36,7 @@ def test_attach_candidates_does_not_invent_sctids() -> None:
 def test_unknown_extracted_span_is_flagged_for_review() -> None:
     text = "Fictional adult reports chest pain today."
     mentions = extract_mentions(text, "SYN-NOTE-001")
-    mentions[0].text = "dizziness"
+    mentions[0].text = "lightheadedness"
     # Keep offsets valid by ranking the unknown surface directly.
-    result = rank_surface("dizziness")
+    result = rank_surface("lightheadedness")
     assert result.outcome == "abstained"

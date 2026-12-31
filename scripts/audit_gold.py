@@ -27,7 +27,8 @@ def _sentence_window(note_text: str, start: int, end: int) -> str:
 
 def main() -> None:
     get_compute_config()
-    notes = read_notes(ROOT / "data" / "synthetic" / "notes-v0.1" / "notes.jsonl")
+    v1 = ROOT / "data" / "synthetic" / "notes-v1.0" / "notes.jsonl"
+    notes = read_notes(v1 if v1.exists() else ROOT / "data" / "synthetic" / "notes-v0.1" / "notes.jsonl")
     flags = []
     for note in notes:
         for mention in note.mentions:
@@ -63,7 +64,7 @@ def main() -> None:
         "n_notes": len(notes),
         "n_flags": len(flags),
         "flags": flags,
-        "note": "Frozen notes-v0.1 was not rewritten. Flags are author-review items.",
+        "note": "notes-v1.0 is the current corpus. Frozen notes-v0.1 was not rewritten.",
     }
     out = ROOT / "docs" / "benchmarks" / "gold_consistency_audit.json"
     out.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")

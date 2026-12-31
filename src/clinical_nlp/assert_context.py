@@ -38,6 +38,7 @@ _RECENT = re.compile(
     re.IGNORECASE,
 )
 _CURRENT = re.compile(r"\b(current|now|still|today|ongoing)\b", re.IGNORECASE)
+_FUTURE = re.compile(r"\b(later|planned|future)\b", re.IGNORECASE)
 _ACTIVE = re.compile(r"\b(current|still|today|ongoing)\b", re.IGNORECASE)
 _DOCUMENTED = re.compile(r"\bdocumented\b", re.IGNORECASE)
 _COLLAPSED = re.compile(r"\b(collapsed|collapse)\b", re.IGNORECASE)
@@ -116,7 +117,11 @@ def classify_context(
         assertion = "absent"
     elif _POSSIBLE.search(left4) or _POSSIBLE.search(mention) or _POSSIBLE.search(_right_tokens(note_text, end, 4)):
         assertion = "possible"
-    elif _CONDITIONAL.search(left6) or _CONDITIONAL.search(mention):
+    elif _CONDITIONAL.search(left6) or _CONDITIONAL.search(mention) or _CONDITIONAL.search(
+        note_text[
+            max(note_text.rfind(".", 0, start), note_text.rfind(";", 0, start)) + 1 : start
+        ]
+    ):
         assertion = "conditional"
     elif _RESOLVED.search(window) or _RESOLVED.search(_next_sentence(note_text, end)):
         assertion = "resolved"
@@ -160,6 +165,8 @@ def classify_context(
         or _HISTORICAL.search(right3)
     ):
         temporality = "historical"
+    elif _FUTURE.search(window) and assertion in {"present", "possible", "conditional"}:
+        temporality = "future"
     elif (
         _RECENT.search(window)
         or _INTERMITTENT.search(left3)

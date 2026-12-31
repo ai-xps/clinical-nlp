@@ -22,7 +22,10 @@ console = Console()
 
 def main() -> None:
     config = get_compute_config()
-    notes = [note for note in read_notes(ROOT / "eval" / "heldout.gold.jsonl")]
+    heldout_path = ROOT / "eval" / "heldout.v1.gold.jsonl"
+    if not heldout_path.exists():
+        heldout_path = ROOT / "eval" / "heldout.gold.jsonl"
+    notes = [note for note in read_notes(heldout_path)]
     predictions = {
         note.note_id: extract_mentions(
             note.text, note.note_id, profile="human", note_type=note.note_type

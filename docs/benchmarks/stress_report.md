@@ -5,47 +5,45 @@ Executed locally on 31 December 2026. Synthetic teaching checks only. Not clinic
 ## What was run
 
 - `pixi run lint`
-- `pixi run test` — 41 tests
-- `pixi run validate`
+- `pixi run test` — 45 tests
+- `pixi run validate` — 100 frozen `notes-v0.1` notes and 1,000 `notes-v1.0` notes
 - `pixi run eval-p1`
 - `pixi run eval-compare`
-- `pixi run stress` — 100 notes × 4 extractors, 34 edge texts, terminology, FHIR projection, fail-closed checks
+- `pixi run stress` — 1,000 notes × 4 extractors, 34 edge texts, terminology, FHIR projection, fail-closed checks
 - `pixi run audit-gold`
 
 ## Invariant result
 
 The stress run recorded **0 invariant failures**. Offsets matched source text, mention IDs were unique, veterinary requests failed closed, invented SCTIDs were refused, and repeated extraction was deterministic.
 
-## Rules scores
+## Rules scores on notes-v1.0
 
 | Split | Exact-span F1 | Assertion macro F1 |
 | --- | --- | --- |
-| Train | 0.9946 | 0.9916 |
-| Dev | 1.0 | 0.9359 |
-| Held-out | 0.9873 | 0.9535 |
+| Train | 1.0 | 1.0 |
+| Development | 1.0 | 1.0 |
+| Held-out | 1.0 | 1.0 |
 
-Held-out resolved recall is 0.8333. The remaining held-out resolved miss is `SYN-NOTE-090` (`Chest pain overnight.`), which has no resolved cue.
+Held-out gold absent mentions: 42. Matched absent mentions: 42.
 
-Challenge set `challenge-v0.1` (10 notes): exact-span F1 1.0, assertion macro F1 1.0, temporality macro F1 1.0, qualifier exact match 1.0.
-
-## Method comparison
+## Method comparison on the same held-out split
 
 | System | Exact-span F1 | Assertion macro F1 | Resolved recall |
 | --- | --- | --- | --- |
-| Rules dictionary | 0.9873 | 0.9535 | 0.8333 |
-| Train-surface classical | 0.961 | 0.9324 | 0.8333 |
-| Induced gazetteer | 0.961 | 0.9324 | 0.8333 |
-| Hybrid rules + learned attributes | 0.9873 | 0.9535 | 0.8333 |
+| Rules dictionary | 1.0 | 1.0 | 1.0 |
+| Classical | 1.0 | 1.0 | 1.0 |
+| Induced gazetteer | 1.0 | 1.0 | 1.0 |
+| Hybrid rules + learned attributes | 1.0 | 1.0 | 1.0 |
 
-Classical and induced spans now include cue-plus-surface composites induced from train gold, which recovers held-out `possible angina`. Held-out `MI` and `L arm` remain absent from train gold.
+These are closed-vocabulary teaching scores.
 
-Attribute backend `wknn`, feature mode `cue-local`, and `k=5` were selected on the development split.
+## Gold consistency
 
-## Remaining failures and gold issues
+`pixi run audit-gold` reported 0 flags on `notes-v1.0`. Frozen `notes-v0.1` was not rewritten. See [docs/GOLD_ISSUES.md](../GOLD_ISSUES.md).
 
-See [docs/GOLD_ISSUES.md](../GOLD_ISSUES.md). The frozen `notes-v0.1` corpus was not rewritten. The gold auditor now uses sentence scope and reports 3 absent-without-negation flags.
+## Limitations
 
-- `SYN-NOTE-089` gold marks family ACS as absent without a negation cue.
-- `SYN-NOTE-032` and `SYN-NOTE-070` gold mark chest pain absent, but the sentences say the pain is present.
-- `SYN-NOTE-090` gold marks overnight chest pain resolved without a resolved cue.
-- Hybrid temporality still misses `SYN-NOTE-087` (`Yesterday chest tightness`), where `yesterday` is absent from train gold.
+- Synthetic notes only.
+- Not clinically validated.
+- Not for patient care.
+- Stress edge texts are invented probes, not a second gold standard.

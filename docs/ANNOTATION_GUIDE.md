@@ -1,4 +1,6 @@
-# Annotation guide — synthetic human acute-care notes v0.1
+# Annotation guide — synthetic human acute-care notes
+
+Applies to `notes-v0.1` and `notes-v1.0`.
 
 **Scope:** fictional human urgent-care, emergency, referral, and discharge notes about chest pain and acute coronary syndrome terminology.
 
@@ -13,6 +15,8 @@ Example: `denies chest pain`
 - span: `chest pain`
 - assertion: `absent`
 - experiencer: `patient`
+
+Some fixed teaching phrases keep the cue inside the span when the phrase is a closed label, for example `possible ACS`, `Query ACS`, `suspected NSTEMI`, and `query angina`. The assertion remains `possible`.
 
 ## Entity types
 

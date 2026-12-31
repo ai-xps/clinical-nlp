@@ -4,16 +4,19 @@ Independent human clinical NLP demonstrator for synthetic acute-care notes about
 
 **Not clinically validated. Not for patient care. Human healthcare v1 only.**
 
+![Synthetic clinical NLP teaching banner](docs/images/banner.jpg)
+
 This repository is newly authored portfolio work. Previous NHS / clinical terminology employment is background experience only. It is not an NHS system, not a Kainos system, and not a veterinary product.
 
-Start with the [10-minute review](docs/PORTFOLIO_REVIEW.md), then [SAFETY.md](SAFETY.md) and [docs/PROVENANCE_AND_OWNERSHIP.md](docs/PROVENANCE_AND_OWNERSHIP.md).
+Start with the [10-minute review](docs/PORTFOLIO_REVIEW.md), then [what the notes contain](docs/CORPUS_CONTENTS.md), [SAFETY.md](SAFETY.md), and [docs/PROVENANCE_AND_OWNERSHIP.md](docs/PROVENANCE_AND_OWNERSHIP.md).
 
 ## What a reviewer can inspect
 
 | Area | Evidence |
 | --- | --- |
 | Schema and offsets | Mention spans with inclusive `start_char` and exclusive `end_char` |
-| Corpus | 100 original synthetic human notes, family-held-out splits |
+| Current corpus | 1,000 original synthetic human notes, 200 family-held-out families |
+| Frozen predecessor | `notes-v0.1` remains the original 100-note set |
 | Rules baseline | Deterministic dictionary extractor with scoped assertion |
 | Classical comparison | Train-surface spans, induced gazetteer, learned attributes |
 | Terminology | Synthetic `SYN-ACS-*` ranking, optional local CTKG HTTP |
@@ -22,21 +25,48 @@ Start with the [10-minute review](docs/PORTFOLIO_REVIEW.md), then [SAFETY.md](SA
 
 Transformer/LLM comparison and the production API are later increments.
 
+## What the 1,000 notes contain
+
+The notes are fiction. Each note is an invented human acute-care text about chest pain or ACS teaching concepts. They are not real records, not de-identified records, and not NHS Pathways text.
+
+They vary across:
+
+- settings: UTC, telephone triage, ED, ambulance handover, observation ward, GP referral, cardiology clinic, AMU, CCU, medical ward, ED discharge, ward discharge
+- writing styles: narrative, SOAP, bullets, handover, letter, structured fields
+- phenomena: present pain, negation, radiation, uncertainty, ECG/troponin, family history, historical disease, resolved symptoms, conditional wording, shorthand, associated symptoms, other experiencers, misspellings, medicines, ECG findings, angiography/PCI, extra symptoms, ward uncertainty
+- labels: symptom, disorder, finding, procedure, observable, medication, anatomy; assertion; temporality; experiencer
+
+A full inventory, with example notes and gold mentions, is in [docs/CORPUS_CONTENTS.md](docs/CORPUS_CONTENTS.md). The dataset card is [docs/DATA_CARD.md](docs/DATA_CARD.md).
+
+![Note-style variety illustration](docs/images/note-variety.jpg)
+
+The illustration above is pictorial only. The authoritative note texts are the JSONL files and the corpus inventory.
+
+![Pipeline illustration](docs/images/pipeline.svg)
+
+![Split sizes](docs/images/composition-splits.svg)
+
+![Note types](docs/images/composition-note-types.svg)
+
 ## Executed held-out results
 
-Local run on 31 December 2026. 20 held-out notes. Synthetic teaching scores only.
+Local run on 31 December 2026. 150 held-out notes from `notes-v1.0`. Synthetic teaching scores only.
 
 | System | Exact-span F1 | Assertion macro F1 | Resolved recall |
 | --- | --- | --- | --- |
-| Rules dictionary | 0.9873 | 0.9535 | 0.8333 |
-| Rules + synthetic terminology | 0.9873 | 0.9535 | 0.8333 |
-| Train-surface classical | 0.961 | 0.9324 | 0.8333 |
-| Induced gazetteer | 0.961 | 0.9324 | 0.8333 |
-| Hybrid rules + learned attributes | 0.9873 | 0.9535 | 0.8333 |
+| Rules dictionary | 1.0 | 1.0 | 1.0 |
+| Rules + synthetic terminology | 1.0 | 1.0 | 1.0 |
+| Train-surface classical | 1.0 | 1.0 | 1.0 |
+| Induced gazetteer | 1.0 | 1.0 | 1.0 |
+| Hybrid rules + learned attributes | 1.0 | 1.0 | 1.0 |
 
-Rules held-out temporality and experiencer macro F1 are 1.0. Challenge set `challenge-v0.1` scored 1.0 on span, assertion, temporality, and qualifiers. Terminology top-1 on matched gold spans is 1.0 when candidates are attached.
+Rules held-out temporality and experiencer macro F1 are 1.0. Terminology top-1 on matched gold spans is 1.0 when candidates are attached.
 
-Remaining assertion misses on the frozen corpus are documented in [docs/GOLD_ISSUES.md](docs/GOLD_ISSUES.md). Full tables: [P1 rules baseline](docs/benchmarks/p1_rules_baseline.md), [method comparison](docs/benchmarks/method_comparison.md), [stress report](docs/benchmarks/stress_report.md).
+These scores are expected to be high because the corpus uses a closed teaching vocabulary. They are not open-domain clinical NLP performance and not clinical validation.
+
+The frozen `notes-v0.1` held-out rules scores remain exact-span F1 0.9873 and assertion macro F1 0.9535 on 20 notes. Remaining `notes-v0.1` assertion misses are documented in [docs/GOLD_ISSUES.md](docs/GOLD_ISSUES.md).
+
+Full tables: [P1 rules baseline](docs/benchmarks/p1_rules_baseline.md), [method comparison](docs/benchmarks/method_comparison.md), [stress report](docs/benchmarks/stress_report.md).
 
 ## Setup
 
@@ -51,6 +81,8 @@ pixi run eval-p1
 pixi run eval-compare
 pixi run stress
 pixi run audit-gold
+pixi run describe-corpus
+pixi run figures
 ```
 
 ## Claim boundary

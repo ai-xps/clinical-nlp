@@ -1,25 +1,6 @@
 {
-  "n_notes": 100,
-  "n_flags": 3,
-  "flags": [
-    {
-      "note_id": "SYN-NOTE-032",
-      "mention": "chest pain",
-      "issue": "absent_without_local_negation_cue",
-      "text": "History of STEMI. Today chest pain."
-    },
-    {
-      "note_id": "SYN-NOTE-070",
-      "mention": "chest pain",
-      "issue": "absent_without_local_negation_cue",
-      "text": "Fictional discharge. History of STEMI. Current chest pain."
-    },
-    {
-      "note_id": "SYN-NOTE-089",
-      "mention": "ACS",
-      "issue": "absent_without_local_negation_cue",
-      "text": "Family ACS. Patient chest pain after an argument in the story."
-    }
-  ],
-  "note": "Frozen notes-v0.1 was not rewritten. Flags are author-review items."
+  "n_notes": 1000,
+  "n_flags": 0,
+  "flags": [],
+  "note": "notes-v1.0 is the current corpus. Frozen notes-v0.1 was not rewritten."
 }

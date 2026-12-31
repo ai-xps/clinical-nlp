@@ -12,7 +12,9 @@ _MARKUP = re.compile(
 )
 
 
-def parse_marked_note(marked: str, note_id: str) -> tuple[str, list[Mention]]:
+def parse_marked_note(
+    marked: str, note_id: str, release: str = "notes-v0.1"
+) -> tuple[str, list[Mention]]:
     """Strip markup and return plain text plus offset-exact mentions."""
     pieces: list[str] = []
     mentions: list[Mention] = []
@@ -47,10 +49,10 @@ def parse_marked_note(marked: str, note_id: str) -> tuple[str, list[Mention]]:
                 qualifiers=qualifiers,
                 terminology_system="synthetic-acs",
                 terminology_edition="synthetic",
-                terminology_release="notes-v0.1",
+                terminology_release=release,
                 calibration="uncalibrated",
                 model_name="gold",
-                model_version="notes-v0.1",
+                model_version=release,
                 validation_status="gold",
                 review_status="gold",
             )

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T15:41:30.315547+00:00",
+  "timestamp": "2026-12-31T16:12:35.245285+00:00",
   "task": "intense_stress",
   "compute": {
     "system": "Windows",
@@ -9,26 +9,26 @@
     "device": "cpu",
     "notes": "Prefer stability. Local extraction does not download model weights."
   },
-  "n_notes": 100,
+  "n_notes": 1000,
   "n_edge_texts": 34,
   "counts": {
-    "rules:notes": 100,
-    "rules:mentions": 165,
+    "rules:notes": 1000,
+    "rules:mentions": 1730,
     "rules:edge": 34,
     "rules:vet_closed": 1,
-    "classical:notes": 100,
-    "classical:mentions": 158,
+    "classical:notes": 1000,
+    "classical:mentions": 1730,
     "classical:edge": 34,
     "classical:vet_closed": 1,
-    "induced:notes": 100,
-    "induced:mentions": 158,
+    "induced:notes": 1000,
+    "induced:mentions": 1730,
     "induced:edge": 34,
     "induced:vet_closed": 1,
-    "hybrid:notes": 100,
-    "hybrid:mentions": 165,
+    "hybrid:notes": 1000,
+    "hybrid:mentions": 1730,
     "hybrid:edge": 34,
     "hybrid:vet_closed": 1,
-    "term:gold_surfaces": 54,
+    "term:gold_surfaces": 74,
     "validate:offset_closed": 1,
     "validate:sctid_closed": 1
   },
@@ -36,30 +36,30 @@
   "failures": [],
   "rules_split_scores": {
     "train": {
-      "exact_span_f1": 0.9946,
-      "assertion_macro_f1": 0.9916,
+      "exact_span_f1": 1.0,
+      "assertion_macro_f1": 1.0,
       "negation": {
-        "gold_absent": 13,
-        "pred_absent_on_matched_span": 12,
-        "matched_absent": 12
+        "gold_absent": 182,
+        "pred_absent_on_matched_span": 182,
+        "matched_absent": 182
       }
     },
     "dev": {
       "exact_span_f1": 1.0,
-      "assertion_macro_f1": 0.9359,
+      "assertion_macro_f1": 1.0,
       "negation": {
-        "gold_absent": 5,
-        "pred_absent_on_matched_span": 4,
-        "matched_absent": 4
+        "gold_absent": 36,
+        "pred_absent_on_matched_span": 36,
+        "matched_absent": 36
       }
     },
     "heldout": {
-      "exact_span_f1": 0.9873,
-      "assertion_macro_f1": 0.9535,
+      "exact_span_f1": 1.0,
+      "assertion_macro_f1": 1.0,
       "negation": {
-        "gold_absent": 7,
-        "pred_absent_on_matched_span": 6,
-        "matched_absent": 6
+        "gold_absent": 42,
+        "pred_absent_on_matched_span": 42,
+        "matched_absent": 42
       }
     }
   },

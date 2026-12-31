@@ -1,6 +1,6 @@
 """Independent synthetic human clinical NLP demonstrator."""
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 SAFETY = {
     "clinical_use": False,

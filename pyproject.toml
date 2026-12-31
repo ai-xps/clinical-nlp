@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clinical-nlp"
-version = "0.2.0"
+version = "0.3.0"
 description = "Independent synthetic human clinical NLP demonstrator. Not clinically validated."
 readme = "README.md"
 license = { text = "MIT" }
@@ -40,3 +40,4 @@ select = ["E", "F", "I", "UP"]
 
 [tool.ruff.lint.per-file-ignores]
 "src/clinical_nlp/corpus/families.py" = ["E501"]
+"src/clinical_nlp/corpus/v1_builder.py" = ["E501"]

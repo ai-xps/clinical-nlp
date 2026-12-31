@@ -1,0 +1,59 @@
+{
+  "version": "notes-v1.0",
+  "n_notes": 1000,
+  "n_mentions": 1730,
+  "n_families": 200,
+  "splits": {
+    "train": 700,
+    "dev": 150,
+    "heldout": 150
+  },
+  "note_types": {
+    "urgent_care": 280,
+    "emergency": 270,
+    "referral": 196,
+    "ward": 204,
+    "discharge": 50
+  },
+  "age_bands": {
+    "adult": 334,
+    "older_adult": 333,
+    "younger_adult": 333
+  },
+  "sex_as_recorded": {
+    "male": 334,
+    "unspecified": 333,
+    "female": 333
+  },
+  "entity_types": {
+    "symptom": 1050,
+    "anatomy": 40,
+    "disorder": 310,
+    "procedure": 140,
+    "observable": 70,
+    "finding": 60,
+    "medication": 60
+  },
+  "assertions": {
+    "present": 930,
+    "absent": 260,
+    "possible": 180,
+    "historical": 210,
+    "resolved": 70,
+    "conditional": 80
+  },
+  "temporality": {
+    "current": 1310,
+    "historical": 220,
+    "recent": 110,
+    "future": 90
+  },
+  "experiencers": {
+    "patient": 1590,
+    "family": 100,
+    "other": 40
+  },
+  "unique_texts": 1000,
+  "mean_chars": 192.6,
+  "mean_mentions": 1.73
+}

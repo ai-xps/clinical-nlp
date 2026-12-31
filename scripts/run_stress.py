@@ -61,7 +61,7 @@ EDGE_TEXTS = [
     "L arm",
     "CP to L arm.",
     "trop pending.",
-    "dizziness and headache only.",
+    "lightheadedness and headache only.",
     "chestpain without spaces",
     "chest  pain with double space",
     "chest-pain hyphenated",
@@ -104,7 +104,8 @@ def _check_mentions(note_text: str, mentions: list[Mention], failures: list[dict
 
 def main() -> None:
     config = get_compute_config()
-    notes = read_notes(ROOT / "data" / "synthetic" / "notes-v0.1" / "notes.jsonl")
+    v1 = ROOT / "data" / "synthetic" / "notes-v1.0" / "notes.jsonl"
+    notes = read_notes(v1 if v1.exists() else ROOT / "data" / "synthetic" / "notes-v0.1" / "notes.jsonl")
     train = [note for note in notes if note.split == "train"]
     dev = [note for note in notes if note.split == "dev"]
     heldout = [note for note in notes if note.split == "heldout"]
@@ -186,8 +187,8 @@ def main() -> None:
             unmatched.append(surface)
     if unmatched:
         _fail(failures, "term:gold_unmatched", ", ".join(unmatched))
-    if rank_surface("dizziness").outcome != "abstained":
-        _fail(failures, "term:unknown_open", "dizziness matched")
+    if rank_surface("lightheadedness").outcome != "abstained":
+        _fail(failures, "term:unknown_open", "lightheadedness matched")
     if rank_surface("Possible ACS").candidates[0].concept_id != "SYN-ACS-0009":
         _fail(failures, "term:cue_strip", "Possible ACS did not map to ACS teaching concept")
 

@@ -1,6 +1,6 @@
 [workspace]
 name = "clinical-nlp"
-version = "0.2.0"
+version = "0.3.0"
 description = "Independent synthetic human clinical NLP demonstrator. Not clinically validated."
 authors = ["ai-xps"]
 channels = ["conda-forge"]
@@ -25,6 +25,9 @@ default = ["dev"]
 test = "python -m pytest -q"
 lint = "python -m ruff check src tests scripts"
 generate = "python scripts/generate_corpus.py"
+generate-v1 = "python scripts/generate_corpus_v1.py"
+describe-corpus = "python scripts/describe_corpus.py"
+figures = "python scripts/render_figures.py"
 eval-p1 = "python scripts/run_p1_eval.py"
 eval-compare = "python scripts/run_compare_eval.py"
 stress = "python scripts/run_stress.py"
