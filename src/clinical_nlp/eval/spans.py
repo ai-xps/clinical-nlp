@@ -26,6 +26,20 @@ def _prf(tp: int, fp: int, fn: int) -> dict[str, float | int]:
     }
 
 
+def _recoverable_qualifiers(note_text: str, qualifiers: dict[str, str]) -> bool:
+    if not qualifiers:
+        return False
+    lowered = note_text.lower()
+    for key, value in qualifiers.items():
+        if key == "severity" and value not in lowered:
+            return False
+        if key == "laterality" and value not in lowered and not (value == "left" and "l arm" in lowered):
+            return False
+        if key == "radiation" and "radiat" not in lowered:
+            return False
+    return True
+
+
 def score_notes(gold_notes: list[Note], predictions: dict[str, list[Mention]]) -> dict[str, Any]:
     span_tp = span_fp = span_fn = 0
     attr_counts = {
@@ -34,6 +48,13 @@ def score_notes(gold_notes: list[Note], predictions: dict[str, list[Mention]]) -
         "experiencer": defaultdict(lambda: {"tp": 0, "fp": 0, "fn": 0}),
     }
     negation = {"gold_absent": 0, "pred_absent_on_matched_span": 0, "matched_absent": 0}
+    qualifiers = {
+        "gold_with_qualifiers": 0,
+        "exact_match": 0,
+        "missing_or_wrong": 0,
+        "recoverable_gold": 0,
+        "recoverable_exact_match": 0,
+    }
 
     for note in gold_notes:
         gold = list(note.mentions)
@@ -49,6 +70,11 @@ def score_notes(gold_notes: list[Note], predictions: dict[str, list[Mention]]) -
             matched = pred_by_span.get((gold_mention.start_char, gold_mention.end_char))
             if gold_mention.assertion == "absent":
                 negation["gold_absent"] += 1
+            recoverable = _recoverable_qualifiers(note.text, gold_mention.qualifiers)
+            if gold_mention.qualifiers:
+                qualifiers["gold_with_qualifiers"] += 1
+            if recoverable:
+                qualifiers["recoverable_gold"] += 1
             if matched is None:
                 for field in ("assertion", "temporality", "experiencer"):
                     attr_counts[field][getattr(gold_mention, field)]["fn"] += 1
@@ -65,6 +91,13 @@ def score_notes(gold_notes: list[Note], predictions: dict[str, list[Mention]]) -
                 negation["matched_absent"] += 1
             if matched.assertion == "absent":
                 negation["pred_absent_on_matched_span"] += 1
+            if gold_mention.qualifiers:
+                if matched.qualifiers == gold_mention.qualifiers:
+                    qualifiers["exact_match"] += 1
+                else:
+                    qualifiers["missing_or_wrong"] += 1
+            if recoverable and matched.qualifiers == gold_mention.qualifiers:
+                qualifiers["recoverable_exact_match"] += 1
 
     def _macro(field: str) -> dict[str, Any]:
         per_class = {
@@ -84,6 +117,22 @@ def score_notes(gold_notes: list[Note], predictions: dict[str, list[Mention]]) -
         "temporality": _macro("temporality"),
         "experiencer": _macro("experiencer"),
         "negation": negation,
+        "qualifiers": {
+            **qualifiers,
+            "exact_match_rate": (
+                round(qualifiers["exact_match"] / qualifiers["gold_with_qualifiers"], 4)
+                if qualifiers["gold_with_qualifiers"]
+                else 0.0
+            ),
+            "recoverable_exact_match_rate": (
+                round(
+                    qualifiers["recoverable_exact_match"] / qualifiers["recoverable_gold"],
+                    4,
+                )
+                if qualifiers["recoverable_gold"]
+                else 0.0
+            ),
+        },
         "calibration": "not_tested",
         "confidence_reported": False,
     }

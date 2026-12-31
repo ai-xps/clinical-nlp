@@ -1,0 +1,39 @@
+{
+  "system": "synthetic-acs",
+  "edition": "synthetic",
+  "release": "syn-acs-nlp-2026.12",
+  "licence": "CC0-1.0",
+  "note": "Original teaching aliases for this NLP repository. Not SNOMED CT. Not copied from CTKG.",
+  "cue_prefixes": [
+    "possible",
+    "possibly",
+    "suspected",
+    "query",
+    "queried",
+    "unlikely",
+    "c/o"
+  ],
+  "concepts": [
+    {"id": "SYN-ACS-0001", "display": "Chest pain", "aliases": ["chest pain", "chest pian", "cp", "central chest pain"]},
+    {"id": "SYN-ACS-0002", "display": "Chest tightness", "aliases": ["chest tightness", "central chest tightness"]},
+    {"id": "SYN-ACS-0003", "display": "Exertional chest pain", "aliases": ["exertional chest pain"]},
+    {"id": "SYN-ACS-0004", "display": "Radiation of pain to arm", "aliases": ["radiation to the arm", "radiation to the left arm"]},
+    {"id": "SYN-ACS-0005", "display": "Shortness of breath", "aliases": ["shortness of breath", "shortness of breth", "dyspnoea", "sob"]},
+    {"id": "SYN-ACS-0006", "display": "Sweating", "aliases": ["sweating", "diaphoresis"]},
+    {"id": "SYN-ACS-0007", "display": "Nausea", "aliases": ["nausea", "nauseated"]},
+    {"id": "SYN-ACS-0008", "display": "Vomiting", "aliases": ["vomiting"]},
+    {"id": "SYN-ACS-0009", "display": "Acute coronary syndrome teaching concept", "aliases": ["acs"]},
+    {"id": "SYN-ACS-0010", "display": "ST-elevation teaching concept", "aliases": ["stemi"]},
+    {"id": "SYN-ACS-0011", "display": "Non-ST-elevation teaching concept", "aliases": ["nstemi"]},
+    {"id": "SYN-ACS-0012", "display": "Angina teaching concept", "aliases": ["angina"]},
+    {"id": "SYN-ACS-0013", "display": "Unstable angina teaching concept", "aliases": ["unstable angina"]},
+    {"id": "SYN-ACS-0014", "display": "Myocardial infarction teaching concept", "aliases": ["myocardial infarction", "myocardal infarction", "heart attack", "mi"]},
+    {"id": "SYN-ACS-0015", "display": "ECG procedure teaching concept", "aliases": ["ecg", "12-lead ecg"]},
+    {"id": "SYN-ACS-0016", "display": "Troponin observable teaching concept", "aliases": ["troponin", "tropinin", "trop"]},
+    {"id": "SYN-ACS-0017", "display": "Left arm structure teaching concept", "aliases": ["left arm", "l arm"]},
+    {"id": "SYN-ACS-0018", "display": "Right arm structure teaching concept", "aliases": ["right arm"]},
+    {"id": "SYN-ACS-0019", "display": "Chest structure teaching concept", "aliases": ["chest"]},
+    {"id": "SYN-ACS-0020", "display": "Jaw structure teaching concept", "aliases": ["jaw"]},
+    {"id": "SYN-ACS-0021", "display": "Collapse finding teaching concept", "aliases": ["collapse"]}
+  ]
+}

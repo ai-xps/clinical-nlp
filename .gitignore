@@ -7,6 +7,7 @@ __pycache__/
 .mypy_cache/
 .env
 audit_trail.json
+artifacts/
 dist/
 *.egg-info/
 .coverage

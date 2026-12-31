@@ -10,6 +10,7 @@ from clinical_nlp import __version__
 from clinical_nlp.assert_context import classify_context
 from clinical_nlp.lexicon import lexicon_longest_first
 from clinical_nlp.profiles.registry import get_profile
+from clinical_nlp.qualifiers import extract_qualifiers
 from clinical_nlp.schemas import Mention
 from clinical_nlp.validate import validate_prediction
 
@@ -21,7 +22,12 @@ _CONFIG = {
 CONFIG_HASH = hashlib.sha256(json.dumps(_CONFIG, sort_keys=True).encode("utf-8")).hexdigest()[:16]
 
 
-def extract_mentions(note_text: str, note_id: str, profile: str = "human") -> list[Mention]:
+def extract_mentions(
+    note_text: str,
+    note_id: str,
+    profile: str = "human",
+    note_type: str | None = None,
+) -> list[Mention]:
     get_profile(profile)
     occupied = [False] * len(note_text)
     mentions: list[Mention] = []
@@ -33,7 +39,9 @@ def extract_mentions(note_text: str, note_id: str, profile: str = "human") -> li
                 continue
             for index in range(start, end):
                 occupied[index] = True
-            assertion, temporality, experiencer = classify_context(note_text, start, end)
+            assertion, temporality, experiencer = classify_context(
+                note_text, start, end, entity_type=entity_type, note_type=note_type
+            )
             mention = Mention(
                 mention_id=f"{note_id}-P{len(mentions) + 1:02d}",
                 text=note_text[start:end],
@@ -43,6 +51,7 @@ def extract_mentions(note_text: str, note_id: str, profile: str = "human") -> li
                 assertion=assertion,
                 temporality=temporality,
                 experiencer=experiencer,
+                qualifiers=extract_qualifiers(note_text, start, end),
                 candidate_concept_ids=[],
                 terminology_system="synthetic-acs",
                 terminology_edition="synthetic",

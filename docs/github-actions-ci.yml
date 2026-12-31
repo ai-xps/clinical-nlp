@@ -30,3 +30,7 @@ jobs:
         run: pytest -q
       - name: P1 eval smoke
         run: python scripts/run_p1_eval.py
+      - name: Method comparison smoke
+        run: python scripts/run_compare_eval.py
+      - name: Stress smoke
+        run: python scripts/run_stress.py

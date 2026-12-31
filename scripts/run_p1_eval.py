@@ -24,7 +24,10 @@ def main() -> None:
     config = get_compute_config()
     notes = [note for note in read_notes(ROOT / "eval" / "heldout.gold.jsonl")]
     predictions = {
-        note.note_id: extract_mentions(note.text, note.note_id, profile="human") for note in notes
+        note.note_id: extract_mentions(
+            note.text, note.note_id, profile="human", note_type=note.note_type
+        )
+        for note in notes
     }
     metrics = score_notes(notes, predictions)
     payload = {

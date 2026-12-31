@@ -19,7 +19,7 @@ Notes were authored for this repository. They are fiction. No real, de-identifie
 
 ## Intended use
 
-Development and evaluation of a synthetic clinical NLP pipeline: extraction, assertion, and later terminology mapping.
+Development and evaluation of a synthetic clinical NLP pipeline: extraction, assertion, classical comparison, and synthetic terminology mapping.
 
 ## Out of scope
 

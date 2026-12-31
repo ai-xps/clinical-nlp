@@ -6,13 +6,14 @@ Source: held-out rules run recorded in `p1_rules_baseline.json` on 31 December 2
 
 The dictionary covers the closed teaching surfaces used in this synthetic corpus. High exact-span recall is therefore expected and is not evidence of open-domain clinical NLP performance.
 
-Assertion and temporality are weaker than span detection. Resolved mentions are the clearest miss: held-out resolved F1 was 0.50, with recall 0.3333. The window rules often treat settled pain as present or historical.
+Held-out assertion macro F1 is 0.9535 after scoped negation, discharge context, and next-sentence resolved cues. Resolved recall is 0.8333. The remaining resolved miss is `SYN-NOTE-090`, where gold marks overnight chest pain as resolved without a resolved cue.
 
-Negation is reported separately. Held-out gold contained 7 absent mentions; 6 of those matched spans were also predicted absent.
+Negation is reported separately. Held-out gold contained 7 absent mentions; 6 of those matched spans were also predicted absent. The remaining absent miss is `SYN-NOTE-089` (`Family ACS.`), which has no negation cue.
 
 ## Limitations
 
 - Author gold, not clinician consensus.
 - Confidence is uncalibrated and unused.
-- No terminology ranking in P1.
+- Terminology ranking is scored separately from P1.
 - Held-out families still share the teaching vocabulary, even though sentence patterns differ.
+- Frozen `notes-v0.1` labels were not rewritten. See `docs/GOLD_ISSUES.md`.

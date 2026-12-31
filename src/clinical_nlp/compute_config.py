@@ -19,8 +19,8 @@ class ComputeConfig:
 def get_compute_config() -> ComputeConfig:
     """Verify architecture before any model or numeric workload.
 
-    P0/P1 are deterministic and CPU-only. The profile still records the node so
-    later local-model work can choose a quantisation target without guessing.
+    Extraction and Naive Bayes training are CPU-only. The profile still records
+    the node so later local-model work can choose a quantisation target without guessing.
     """
     system = platform.system()
     machine = platform.machine().lower()
@@ -41,5 +41,5 @@ def get_compute_config() -> ComputeConfig:
         processor=processor,
         profile="intel_or_windows",
         device="cpu",
-        notes="Prefer stability. P0/P1 extraction does not load model weights.",
+        notes="Prefer stability. Local extraction does not download model weights.",
     )

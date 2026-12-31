@@ -11,6 +11,8 @@ The following were created for this repository on personal equipment and account
 - synthetic note corpus under `data/synthetic/notes-v0.1/`
 - annotation guide, schemas, dataset card, ADRs, and benchmark scripts
 - deterministic extraction rules and evaluation code
+- classical Naive Bayes baseline, hybrid extractor, and synthetic alias table
+- optional CTKG HTTP client (sibling source was not copied)
 
 Git history begins in this repository. No employer or client source tree was imported.
 

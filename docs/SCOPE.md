@@ -6,7 +6,10 @@
 - Mention extraction with exact offsets
 - Assertion, temporality, experiencer
 - Deterministic validation and abstention
-- Later: human terminology candidates, review, API, monitoring
+- Classical Naive Bayes baseline and hybrid attribute model
+- Synthetic terminology candidates, with optional local CTKG HTTP
+- FHIR R4 Observation-shaped projection for later exchange experiments
+- Later: review UI, production API, monitoring
 
 ## Out of scope for v1
 
