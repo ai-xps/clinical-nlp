@@ -1,0 +1,6 @@
+{
+  "honest_span_f1": 0.8692,
+  "shuffled_span_f1": 0.0144,
+  "n_failures": 0,
+  "failures": []
+}

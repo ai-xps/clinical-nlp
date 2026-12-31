@@ -16,6 +16,7 @@ Start with the [10-minute review](docs/PORTFOLIO_REVIEW.md), then [what the note
 | --- | --- |
 | Schema and offsets | Mention spans with inclusive `start_char` and exclusive `end_char` |
 | Current corpus | 1,000 original synthetic human notes, 200 family-held-out families |
+| Harder evaluation | 400-note frozen `eval-v2` pack with unseen templates, paraphrases, and surprise probes |
 | Frozen predecessor | `notes-v0.1` remains the original 100-note set |
 | Rules baseline | Deterministic dictionary extractor with scoped assertion |
 | Classical comparison | Train-surface spans, induced gazetteer, learned attributes |
@@ -48,9 +49,23 @@ The illustration above is pictorial only. The authoritative note texts are the J
 
 ![Note types](docs/images/composition-note-types.svg)
 
-## Executed held-out results
+## Executed eval-v2 results
 
-Local run on 31 December 2026. 150 held-out notes from `notes-v1.0`. Synthetic teaching scores only.
+Local run on 31 December 2026. 400 frozen eval-v2 notes. Not used for training. Synthetic teaching scores only.
+
+| Track | Rules exact-span F1 | Span 95% CI | Rules assertion macro F1 |
+| --- | --- | --- | --- |
+| A template-held-out | 1.0 | 1.0-1.0 | 0.6167 |
+| B unseen paraphrases | 0.0 | 0.0-0.0 | 0.0 |
+| C source-backed hard cases | 0.9 | 0.8384-0.951 | 0.6667 |
+| D messy documentation | 0.973 | 0.9589-0.9845 | 0.9238 |
+| E surprise probes | 0.9589 | 0.9304-0.982 | 0.7089 |
+
+Shuffled-gold exact-span F1 collapsed to 0.0144. Track B unseen surfaces were missed 70/70. Full tables and failure examples: [eval-v2](docs/benchmarks/eval_v2.md), [failures](docs/benchmarks/eval_v2_failures.md), [sources](docs/EVAL_V2_SOURCES.md).
+
+## Closed-template notes-v1.0 results
+
+Local run on 31 December 2026. 150 held-out notes from `notes-v1.0`. These scores are closed-template teaching scores, not the harder eval-v2 result.
 
 | System | Exact-span F1 | Assertion macro F1 | Resolved recall |
 | --- | --- | --- | --- |
@@ -79,6 +94,9 @@ pixi run test
 pixi run validate
 pixi run eval-p1
 pixi run eval-compare
+pixi run eval-v2
+pixi run eval-v2-reality
+pixi run audit-eval-v2
 pixi run stress
 pixi run audit-gold
 pixi run describe-corpus

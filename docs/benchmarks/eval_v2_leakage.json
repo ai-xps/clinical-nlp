@@ -1,0 +1,8 @@
+{
+  "n_notes": 1,
+  "n_failures": 1,
+  "failures": [
+    "SYN-V2-0001: clinical body overlaps notes-v1.0"
+  ],
+  "training_use": false
+}

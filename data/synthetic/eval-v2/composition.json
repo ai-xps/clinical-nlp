@@ -1,0 +1,22 @@
+{
+  "version": "eval-v2",
+  "n_notes": 400,
+  "n_mentions": 625,
+  "tracks": {
+    "A": 80,
+    "B": 70,
+    "C": 90,
+    "D": 90,
+    "E": 70
+  },
+  "track_targets": {
+    "A": 80,
+    "B": 70,
+    "C": 90,
+    "D": 90,
+    "E": 70
+  },
+  "unique_texts": 400,
+  "mean_chars": 272.5,
+  "training_use": false
+}

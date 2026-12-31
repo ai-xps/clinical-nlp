@@ -1,0 +1,5490 @@
+{
+  "timestamp": "2026-12-31T16:27:44.052479+00:00",
+  "task": "eval_v2",
+  "n_notes": 400,
+  "training_use": false,
+  "compute": {
+    "system": "Windows",
+    "machine": "amd64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "profile": "intel_or_windows",
+    "device": "cpu",
+    "notes": "Prefer stability. Local extraction does not download model weights."
+  },
+  "tracks": {
+    "A": {
+      "rules-dictionary": {
+        "metrics": {
+          "n_notes": 80,
+          "exact_span": {
+            "tp": 80,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6667
+              },
+              "historical": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 10,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              },
+              "possible": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "present": {
+                "tp": 40,
+                "fp": 20,
+                "fn": 0,
+                "precision": 0.6667,
+                "recall": 1.0,
+                "f1": 0.8
+              }
+            },
+            "macro_f1": 0.6167
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 70,
+                "fp": 10,
+                "fn": 0,
+                "precision": 0.875,
+                "recall": 1.0,
+                "f1": 0.9333
+              },
+              "historical": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 10,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.4667
+          },
+          "experiencer": {
+            "per_class": {
+              "patient": {
+                "tp": 80,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 20,
+            "pred_absent_on_matched_span": 10,
+            "matched_absent": 10
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "assertion_macro_f1": {
+            "point": 0.6167,
+            "low": 0.5418,
+            "high": 0.6688
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      },
+      "classical-nb": {
+        "metrics": {
+          "n_notes": 80,
+          "exact_span": {
+            "tp": 80,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6667
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 10,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              },
+              "possible": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "present": {
+                "tp": 30,
+                "fp": 10,
+                "fn": 10,
+                "precision": 0.75,
+                "recall": 0.75,
+                "f1": 0.75
+              }
+            },
+            "macro_f1": 0.7709
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 70,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "experiencer": {
+            "per_class": {
+              "patient": {
+                "tp": 80,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 20,
+            "pred_absent_on_matched_span": 10,
+            "matched_absent": 10
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "assertion_macro_f1": {
+            "point": 0.7709,
+            "low": 0.6673,
+            "high": 0.8538
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      },
+      "induced-gazetteer": {
+        "metrics": {
+          "n_notes": 80,
+          "exact_span": {
+            "tp": 80,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6667
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 10,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              },
+              "possible": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "present": {
+                "tp": 30,
+                "fp": 10,
+                "fn": 10,
+                "precision": 0.75,
+                "recall": 0.75,
+                "f1": 0.75
+              }
+            },
+            "macro_f1": 0.7709
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 70,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "experiencer": {
+            "per_class": {
+              "patient": {
+                "tp": 80,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 20,
+            "pred_absent_on_matched_span": 10,
+            "matched_absent": 10
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "assertion_macro_f1": {
+            "point": 0.7709,
+            "low": 0.6673,
+            "high": 0.8538
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      },
+      "hybrid-rules-learned-attrs": {
+        "metrics": {
+          "n_notes": 80,
+          "exact_span": {
+            "tp": 80,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6667
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 10,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              },
+              "possible": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "present": {
+                "tp": 30,
+                "fp": 10,
+                "fn": 10,
+                "precision": 0.75,
+                "recall": 0.75,
+                "f1": 0.75
+              }
+            },
+            "macro_f1": 0.7709
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 70,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "experiencer": {
+            "per_class": {
+              "patient": {
+                "tp": 80,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 20,
+            "pred_absent_on_matched_span": 10,
+            "matched_absent": 10
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 1.0,
+            "low": 1.0,
+            "high": 1.0
+          },
+          "assertion_macro_f1": {
+            "point": 0.7709,
+            "low": 0.6673,
+            "high": 0.8538
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      }
+    },
+    "B": {
+      "rules-dictionary": {
+        "metrics": {
+          "n_notes": 70,
+          "exact_span": {
+            "tp": 0,
+            "fp": 50,
+            "fn": 70,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 10,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              },
+              "present": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 60,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 70,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "experiencer": {
+            "per_class": {
+              "patient": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 70,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "negation": {
+            "gold_absent": 10,
+            "pred_absent_on_matched_span": 0,
+            "matched_absent": 0
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "assertion_macro_f1": {
+            "point": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        },
+        "unseen_surface_misses": 70,
+        "unseen_surface_total": 70
+      },
+      "classical-nb": {
+        "metrics": {
+          "n_notes": 70,
+          "exact_span": {
+            "tp": 0,
+            "fp": 50,
+            "fn": 70,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 10,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              },
+              "present": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 60,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 70,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "experiencer": {
+            "per_class": {
+              "patient": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 70,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "negation": {
+            "gold_absent": 10,
+            "pred_absent_on_matched_span": 0,
+            "matched_absent": 0
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "assertion_macro_f1": {
+            "point": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        },
+        "unseen_surface_misses": 70,
+        "unseen_surface_total": 70
+      },
+      "induced-gazetteer": {
+        "metrics": {
+          "n_notes": 70,
+          "exact_span": {
+            "tp": 0,
+            "fp": 50,
+            "fn": 70,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 10,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              },
+              "present": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 60,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 70,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "experiencer": {
+            "per_class": {
+              "patient": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 70,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "negation": {
+            "gold_absent": 10,
+            "pred_absent_on_matched_span": 0,
+            "matched_absent": 0
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "assertion_macro_f1": {
+            "point": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        },
+        "unseen_surface_misses": 70,
+        "unseen_surface_total": 70
+      },
+      "hybrid-rules-learned-attrs": {
+        "metrics": {
+          "n_notes": 70,
+          "exact_span": {
+            "tp": 0,
+            "fp": 50,
+            "fn": 70,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 10,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              },
+              "present": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 60,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 70,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "experiencer": {
+            "per_class": {
+              "patient": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 70,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.0
+          },
+          "negation": {
+            "gold_absent": 10,
+            "pred_absent_on_matched_span": 0,
+            "matched_absent": 0
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "assertion_macro_f1": {
+            "point": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        },
+        "unseen_surface_misses": 70,
+        "unseen_surface_total": 70
+      }
+    },
+    "C": {
+      "rules-dictionary": {
+        "metrics": {
+          "n_notes": 90,
+          "exact_span": {
+            "tp": 90,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 10,
+                "fp": 10,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              },
+              "conditional": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "possible": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 40,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              },
+              "present": {
+                "tp": 10,
+                "fp": 30,
+                "fn": 10,
+                "precision": 0.25,
+                "recall": 0.5,
+                "f1": 0.3333
+              },
+              "resolved": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 0.6667
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 40,
+                "fp": 0,
+                "fn": 20,
+                "precision": 1.0,
+                "recall": 0.6667,
+                "f1": 0.8
+              },
+              "future": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 20,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "recent": {
+                "tp": 10,
+                "fp": 10,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              }
+            },
+            "macro_f1": 0.8667
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "other": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 70,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.875,
+                "f1": 0.9333
+              }
+            },
+            "macro_f1": 0.9778
+          },
+          "negation": {
+            "gold_absent": 10,
+            "pred_absent_on_matched_span": 20,
+            "matched_absent": 10
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.9,
+            "low": 0.8384,
+            "high": 0.951
+          },
+          "assertion_macro_f1": {
+            "point": 0.6667,
+            "low": 0.6184,
+            "high": 0.709
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      },
+      "classical-nb": {
+        "metrics": {
+          "n_notes": 90,
+          "exact_span": {
+            "tp": 90,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 10,
+                "fp": 10,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              },
+              "conditional": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 20,
+                "fn": 0,
+                "precision": 0.3333,
+                "recall": 1.0,
+                "f1": 0.5
+              },
+              "possible": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 30,
+                "precision": 1.0,
+                "recall": 0.25,
+                "f1": 0.4
+              },
+              "present": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6667
+              },
+              "resolved": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 0.7056
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 50,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.8333,
+                "f1": 0.9091
+              },
+              "future": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 20,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "recent": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 0.9773
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "other": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 70,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.875,
+                "f1": 0.9333
+              }
+            },
+            "macro_f1": 0.9778
+          },
+          "negation": {
+            "gold_absent": 10,
+            "pred_absent_on_matched_span": 20,
+            "matched_absent": 10
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.9,
+            "low": 0.8384,
+            "high": 0.951
+          },
+          "assertion_macro_f1": {
+            "point": 0.7056,
+            "low": 0.6134,
+            "high": 0.7779
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      },
+      "induced-gazetteer": {
+        "metrics": {
+          "n_notes": 90,
+          "exact_span": {
+            "tp": 90,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 10,
+                "fp": 10,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              },
+              "conditional": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 20,
+                "fn": 0,
+                "precision": 0.3333,
+                "recall": 1.0,
+                "f1": 0.5
+              },
+              "possible": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 30,
+                "precision": 1.0,
+                "recall": 0.25,
+                "f1": 0.4
+              },
+              "present": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6667
+              },
+              "resolved": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 0.7056
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 50,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.8333,
+                "f1": 0.9091
+              },
+              "future": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 20,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "recent": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 0.9773
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "other": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 70,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.875,
+                "f1": 0.9333
+              }
+            },
+            "macro_f1": 0.9778
+          },
+          "negation": {
+            "gold_absent": 10,
+            "pred_absent_on_matched_span": 20,
+            "matched_absent": 10
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.9,
+            "low": 0.8384,
+            "high": 0.951
+          },
+          "assertion_macro_f1": {
+            "point": 0.7056,
+            "low": 0.6134,
+            "high": 0.7779
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      },
+      "hybrid-rules-learned-attrs": {
+        "metrics": {
+          "n_notes": 90,
+          "exact_span": {
+            "tp": 90,
+            "fp": 10,
+            "fn": 10,
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 10,
+                "fp": 10,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              },
+              "conditional": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 10,
+                "fp": 20,
+                "fn": 0,
+                "precision": 0.3333,
+                "recall": 1.0,
+                "f1": 0.5
+              },
+              "possible": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 30,
+                "precision": 1.0,
+                "recall": 0.25,
+                "f1": 0.4
+              },
+              "present": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6667
+              },
+              "resolved": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 0.7056
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 50,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.8333,
+                "f1": 0.9091
+              },
+              "future": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 20,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "recent": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 0.9773
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "other": {
+                "tp": 10,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 70,
+                "fp": 0,
+                "fn": 10,
+                "precision": 1.0,
+                "recall": 0.875,
+                "f1": 0.9333
+              }
+            },
+            "macro_f1": 0.9778
+          },
+          "negation": {
+            "gold_absent": 10,
+            "pred_absent_on_matched_span": 20,
+            "matched_absent": 10
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.9,
+            "low": 0.8384,
+            "high": 0.951
+          },
+          "assertion_macro_f1": {
+            "point": 0.7056,
+            "low": 0.6134,
+            "high": 0.7779
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      }
+    },
+    "D": {
+      "rules-dictionary": {
+        "metrics": {
+          "n_notes": 90,
+          "exact_span": {
+            "tp": 270,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.9474,
+            "recall": 1.0,
+            "f1": 0.973
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 30,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 45,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "possible": {
+                "tp": 15,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "present": {
+                "tp": 150,
+                "fp": 0,
+                "fn": 15,
+                "precision": 1.0,
+                "recall": 0.9091,
+                "f1": 0.9524
+              },
+              "resolved": {
+                "tp": 15,
+                "fp": 15,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              }
+            },
+            "macro_f1": 0.9238
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 195,
+                "fp": 0,
+                "fn": 15,
+                "precision": 1.0,
+                "recall": 0.9286,
+                "f1": 0.963
+              },
+              "historical": {
+                "tp": 45,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "recent": {
+                "tp": 15,
+                "fp": 15,
+                "fn": 0,
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6667
+              }
+            },
+            "macro_f1": 0.8766
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 15,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 255,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 30,
+            "pred_absent_on_matched_span": 30,
+            "matched_absent": 30
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.973,
+            "low": 0.9589,
+            "high": 0.9845
+          },
+          "assertion_macro_f1": {
+            "point": 0.9238,
+            "low": 0.9179,
+            "high": 0.9281
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      },
+      "classical-nb": {
+        "metrics": {
+          "n_notes": 90,
+          "exact_span": {
+            "tp": 270,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.9474,
+            "recall": 1.0,
+            "f1": 0.973
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 30,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 45,
+                "fp": 15,
+                "fn": 0,
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1": 0.8571
+              },
+              "possible": {
+                "tp": 15,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "present": {
+                "tp": 150,
+                "fp": 15,
+                "fn": 15,
+                "precision": 0.9091,
+                "recall": 0.9091,
+                "f1": 0.9091
+              },
+              "resolved": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 15,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.7532
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 195,
+                "fp": 15,
+                "fn": 15,
+                "precision": 0.9286,
+                "recall": 0.9286,
+                "f1": 0.9286
+              },
+              "historical": {
+                "tp": 45,
+                "fp": 15,
+                "fn": 0,
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1": 0.8571
+              },
+              "recent": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 15,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.5952
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 15,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 255,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 30,
+            "pred_absent_on_matched_span": 30,
+            "matched_absent": 30
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.973,
+            "low": 0.9589,
+            "high": 0.9845
+          },
+          "assertion_macro_f1": {
+            "point": 0.7532,
+            "low": 0.7345,
+            "high": 0.7696
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      },
+      "induced-gazetteer": {
+        "metrics": {
+          "n_notes": 90,
+          "exact_span": {
+            "tp": 270,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.9474,
+            "recall": 1.0,
+            "f1": 0.973
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 30,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 45,
+                "fp": 15,
+                "fn": 0,
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1": 0.8571
+              },
+              "possible": {
+                "tp": 15,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "present": {
+                "tp": 150,
+                "fp": 15,
+                "fn": 15,
+                "precision": 0.9091,
+                "recall": 0.9091,
+                "f1": 0.9091
+              },
+              "resolved": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 15,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.7532
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 195,
+                "fp": 15,
+                "fn": 15,
+                "precision": 0.9286,
+                "recall": 0.9286,
+                "f1": 0.9286
+              },
+              "historical": {
+                "tp": 45,
+                "fp": 15,
+                "fn": 0,
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1": 0.8571
+              },
+              "recent": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 15,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.5952
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 15,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 255,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 30,
+            "pred_absent_on_matched_span": 30,
+            "matched_absent": 30
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.973,
+            "low": 0.9589,
+            "high": 0.9845
+          },
+          "assertion_macro_f1": {
+            "point": 0.7532,
+            "low": 0.7345,
+            "high": 0.7696
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      },
+      "hybrid-rules-learned-attrs": {
+        "metrics": {
+          "n_notes": 90,
+          "exact_span": {
+            "tp": 270,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.9474,
+            "recall": 1.0,
+            "f1": 0.973
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 30,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 45,
+                "fp": 15,
+                "fn": 0,
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1": 0.8571
+              },
+              "possible": {
+                "tp": 15,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "present": {
+                "tp": 150,
+                "fp": 15,
+                "fn": 15,
+                "precision": 0.9091,
+                "recall": 0.9091,
+                "f1": 0.9091
+              },
+              "resolved": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 15,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.7532
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 195,
+                "fp": 15,
+                "fn": 15,
+                "precision": 0.9286,
+                "recall": 0.9286,
+                "f1": 0.9286
+              },
+              "historical": {
+                "tp": 45,
+                "fp": 15,
+                "fn": 0,
+                "precision": 0.75,
+                "recall": 1.0,
+                "f1": 0.8571
+              },
+              "recent": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 15,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0
+              }
+            },
+            "macro_f1": 0.5952
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 15,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 255,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 30,
+            "pred_absent_on_matched_span": 30,
+            "matched_absent": 30
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.973,
+            "low": 0.9589,
+            "high": 0.9845
+          },
+          "assertion_macro_f1": {
+            "point": 0.7532,
+            "low": 0.7345,
+            "high": 0.7696
+          }
+        },
+        "unseen_surface_misses": 0,
+        "unseen_surface_total": 0
+      }
+    },
+    "E": {
+      "rules-dictionary": {
+        "metrics": {
+          "n_notes": 70,
+          "exact_span": {
+            "tp": 105,
+            "fp": 9,
+            "fn": 0,
+            "precision": 0.9211,
+            "recall": 1.0,
+            "f1": 0.9589
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 36,
+                "fp": 0,
+                "fn": 9,
+                "precision": 1.0,
+                "recall": 0.8,
+                "f1": 0.8889
+              },
+              "historical": {
+                "tp": 9,
+                "fp": 8,
+                "fn": 9,
+                "precision": 0.5294,
+                "recall": 0.5,
+                "f1": 0.5143
+              },
+              "present": {
+                "tp": 34,
+                "fp": 18,
+                "fn": 8,
+                "precision": 0.6538,
+                "recall": 0.8095,
+                "f1": 0.7234
+              }
+            },
+            "macro_f1": 0.7089
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 79,
+                "fp": 9,
+                "fn": 8,
+                "precision": 0.8977,
+                "recall": 0.908,
+                "f1": 0.9029
+              },
+              "historical": {
+                "tp": 9,
+                "fp": 8,
+                "fn": 9,
+                "precision": 0.5294,
+                "recall": 0.5,
+                "f1": 0.5143
+              }
+            },
+            "macro_f1": 0.7086
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 9,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 96,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 45,
+            "pred_absent_on_matched_span": 36,
+            "matched_absent": 36
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.9589,
+            "low": 0.9304,
+            "high": 0.982
+          },
+          "assertion_macro_f1": {
+            "point": 0.7089,
+            "low": 0.6069,
+            "high": 0.801
+          }
+        },
+        "unseen_surface_misses": 8,
+        "unseen_surface_total": 8
+      },
+      "classical-nb": {
+        "metrics": {
+          "n_notes": 70,
+          "exact_span": {
+            "tp": 105,
+            "fp": 9,
+            "fn": 0,
+            "precision": 0.9211,
+            "recall": 1.0,
+            "f1": 0.9589
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 45,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 9,
+                "fp": 8,
+                "fn": 9,
+                "precision": 0.5294,
+                "recall": 0.5,
+                "f1": 0.5143
+              },
+              "present": {
+                "tp": 34,
+                "fp": 9,
+                "fn": 8,
+                "precision": 0.7907,
+                "recall": 0.8095,
+                "f1": 0.8
+              }
+            },
+            "macro_f1": 0.7714
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 79,
+                "fp": 9,
+                "fn": 8,
+                "precision": 0.8977,
+                "recall": 0.908,
+                "f1": 0.9029
+              },
+              "historical": {
+                "tp": 9,
+                "fp": 8,
+                "fn": 9,
+                "precision": 0.5294,
+                "recall": 0.5,
+                "f1": 0.5143
+              }
+            },
+            "macro_f1": 0.7086
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 9,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 96,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 45,
+            "pred_absent_on_matched_span": 45,
+            "matched_absent": 45
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.9589,
+            "low": 0.9304,
+            "high": 0.982
+          },
+          "assertion_macro_f1": {
+            "point": 0.7714,
+            "low": 0.6725,
+            "high": 0.8555
+          }
+        },
+        "unseen_surface_misses": 8,
+        "unseen_surface_total": 8
+      },
+      "induced-gazetteer": {
+        "metrics": {
+          "n_notes": 70,
+          "exact_span": {
+            "tp": 105,
+            "fp": 9,
+            "fn": 0,
+            "precision": 0.9211,
+            "recall": 1.0,
+            "f1": 0.9589
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 45,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 9,
+                "fp": 8,
+                "fn": 9,
+                "precision": 0.5294,
+                "recall": 0.5,
+                "f1": 0.5143
+              },
+              "present": {
+                "tp": 34,
+                "fp": 9,
+                "fn": 8,
+                "precision": 0.7907,
+                "recall": 0.8095,
+                "f1": 0.8
+              }
+            },
+            "macro_f1": 0.7714
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 79,
+                "fp": 9,
+                "fn": 8,
+                "precision": 0.8977,
+                "recall": 0.908,
+                "f1": 0.9029
+              },
+              "historical": {
+                "tp": 9,
+                "fp": 8,
+                "fn": 9,
+                "precision": 0.5294,
+                "recall": 0.5,
+                "f1": 0.5143
+              }
+            },
+            "macro_f1": 0.7086
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 9,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 96,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 45,
+            "pred_absent_on_matched_span": 45,
+            "matched_absent": 45
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.9589,
+            "low": 0.9304,
+            "high": 0.982
+          },
+          "assertion_macro_f1": {
+            "point": 0.7714,
+            "low": 0.6725,
+            "high": 0.8555
+          }
+        },
+        "unseen_surface_misses": 8,
+        "unseen_surface_total": 8
+      },
+      "hybrid-rules-learned-attrs": {
+        "metrics": {
+          "n_notes": 70,
+          "exact_span": {
+            "tp": 105,
+            "fp": 9,
+            "fn": 0,
+            "precision": 0.9211,
+            "recall": 1.0,
+            "f1": 0.9589
+          },
+          "assertion": {
+            "per_class": {
+              "absent": {
+                "tp": 45,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "historical": {
+                "tp": 9,
+                "fp": 8,
+                "fn": 9,
+                "precision": 0.5294,
+                "recall": 0.5,
+                "f1": 0.5143
+              },
+              "present": {
+                "tp": 34,
+                "fp": 9,
+                "fn": 8,
+                "precision": 0.7907,
+                "recall": 0.8095,
+                "f1": 0.8
+              }
+            },
+            "macro_f1": 0.7714
+          },
+          "temporality": {
+            "per_class": {
+              "current": {
+                "tp": 79,
+                "fp": 9,
+                "fn": 8,
+                "precision": 0.8977,
+                "recall": 0.908,
+                "f1": 0.9029
+              },
+              "historical": {
+                "tp": 9,
+                "fp": 8,
+                "fn": 9,
+                "precision": 0.5294,
+                "recall": 0.5,
+                "f1": 0.5143
+              }
+            },
+            "macro_f1": 0.7086
+          },
+          "experiencer": {
+            "per_class": {
+              "family": {
+                "tp": 9,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              },
+              "patient": {
+                "tp": 96,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+              }
+            },
+            "macro_f1": 1.0
+          },
+          "negation": {
+            "gold_absent": 45,
+            "pred_absent_on_matched_span": 45,
+            "matched_absent": 45
+          },
+          "qualifiers": {
+            "gold_with_qualifiers": 0,
+            "exact_match": 0,
+            "missing_or_wrong": 0,
+            "recoverable_gold": 0,
+            "recoverable_exact_match": 0,
+            "exact_match_rate": 0.0,
+            "recoverable_exact_match_rate": 0.0
+          },
+          "calibration": "not_tested",
+          "confidence_reported": false
+        },
+        "intervals": {
+          "seed": 20261231,
+          "replicates": 1000,
+          "exact_span_f1": {
+            "point": 0.9589,
+            "low": 0.9304,
+            "high": 0.982
+          },
+          "assertion_macro_f1": {
+            "point": 0.7714,
+            "low": 0.6725,
+            "high": 0.8555
+          }
+        },
+        "unseen_surface_misses": 8,
+        "unseen_surface_total": 8
+      }
+    }
+  },
+  "rules_failures": [
+    {
+      "note_id": "SYN-V2-0001",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 1. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-001."
+    },
+    {
+      "note_id": "SYN-V2-0008",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 8. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-008."
+    },
+    {
+      "note_id": "SYN-V2-0009",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 9. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-009."
+    },
+    {
+      "note_id": "SYN-V2-0016",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 16. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-016."
+    },
+    {
+      "note_id": "SYN-V2-0017",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 17. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-017."
+    },
+    {
+      "note_id": "SYN-V2-0024",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 24. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-024."
+    },
+    {
+      "note_id": "SYN-V2-0025",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 25. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-025."
+    },
+    {
+      "note_id": "SYN-V2-0032",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 32. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-032."
+    },
+    {
+      "note_id": "SYN-V2-0033",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 33. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-033."
+    },
+    {
+      "note_id": "SYN-V2-0040",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 40. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-040."
+    },
+    {
+      "note_id": "SYN-V2-0041",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 41. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-041."
+    },
+    {
+      "note_id": "SYN-V2-0048",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 48. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-048."
+    },
+    {
+      "note_id": "SYN-V2-0049",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 49. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-049."
+    },
+    {
+      "note_id": "SYN-V2-0056",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 56. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-056."
+    },
+    {
+      "note_id": "SYN-V2-0057",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 57. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-057."
+    },
+    {
+      "note_id": "SYN-V2-0064",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 64. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-064."
+    },
+    {
+      "note_id": "SYN-V2-0065",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 65. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-065."
+    },
+    {
+      "note_id": "SYN-V2-0072",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 72. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-072."
+    },
+    {
+      "note_id": "SYN-V2-0073",
+      "track": "A",
+      "source_ids": [
+        "i2b2-2010-assertion",
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|absent|current|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 73. Chest pain is not reported in this fictional clerking. ENC-SYN-V2-A-073."
+    },
+    {
+      "note_id": "SYN-V2-0080",
+      "track": "A",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track A item 80. Chest pain belongs to last winter in this fiction. ENC-SYN-V2-A-080."
+    },
+    {
+      "note_id": "SYN-V2-0081",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 1. Invented adult describes band-like discomfort. ENC-SYN-V2-B-001."
+    },
+    {
+      "note_id": "SYN-V2-0082",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 2. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-002."
+    },
+    {
+      "note_id": "SYN-V2-0082",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 2. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-002."
+    },
+    {
+      "note_id": "SYN-V2-0083",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 3. There is pain going into the left jaw. ENC-SYN-V2-B-003."
+    },
+    {
+      "note_id": "SYN-V2-0083",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 3. There is pain going into the left jaw. ENC-SYN-V2-B-003."
+    },
+    {
+      "note_id": "SYN-V2-0084",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 4. The invented adult felt sick and clammy. ENC-SYN-V2-B-004."
+    },
+    {
+      "note_id": "SYN-V2-0085",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 5. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-005."
+    },
+    {
+      "note_id": "SYN-V2-0085",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 5. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-005."
+    },
+    {
+      "note_id": "SYN-V2-0086",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 6. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-006."
+    },
+    {
+      "note_id": "SYN-V2-0086",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 6. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-006."
+    },
+    {
+      "note_id": "SYN-V2-0086",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 6. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-006."
+    },
+    {
+      "note_id": "SYN-V2-0087",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 7. The invented adult denies band-like discomfort. ENC-SYN-V2-B-007."
+    },
+    {
+      "note_id": "SYN-V2-0088",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 8. Invented adult describes band-like discomfort. ENC-SYN-V2-B-008."
+    },
+    {
+      "note_id": "SYN-V2-0089",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 9. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-009."
+    },
+    {
+      "note_id": "SYN-V2-0089",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 9. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-009."
+    },
+    {
+      "note_id": "SYN-V2-0090",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 10. There is pain going into the left jaw. ENC-SYN-V2-B-010."
+    },
+    {
+      "note_id": "SYN-V2-0090",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 10. There is pain going into the left jaw. ENC-SYN-V2-B-010."
+    },
+    {
+      "note_id": "SYN-V2-0091",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 11. The invented adult felt sick and clammy. ENC-SYN-V2-B-011."
+    },
+    {
+      "note_id": "SYN-V2-0092",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 12. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-012."
+    },
+    {
+      "note_id": "SYN-V2-0092",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 12. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-012."
+    },
+    {
+      "note_id": "SYN-V2-0093",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 13. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-013."
+    },
+    {
+      "note_id": "SYN-V2-0093",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 13. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-013."
+    },
+    {
+      "note_id": "SYN-V2-0093",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 13. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-013."
+    },
+    {
+      "note_id": "SYN-V2-0094",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 14. The invented adult denies band-like discomfort. ENC-SYN-V2-B-014."
+    },
+    {
+      "note_id": "SYN-V2-0095",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 15. Invented adult describes band-like discomfort. ENC-SYN-V2-B-015."
+    },
+    {
+      "note_id": "SYN-V2-0096",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 16. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-016."
+    },
+    {
+      "note_id": "SYN-V2-0096",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 16. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-016."
+    },
+    {
+      "note_id": "SYN-V2-0097",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 17. There is pain going into the left jaw. ENC-SYN-V2-B-017."
+    },
+    {
+      "note_id": "SYN-V2-0097",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 17. There is pain going into the left jaw. ENC-SYN-V2-B-017."
+    },
+    {
+      "note_id": "SYN-V2-0098",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 18. The invented adult felt sick and clammy. ENC-SYN-V2-B-018."
+    },
+    {
+      "note_id": "SYN-V2-0099",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 19. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-019."
+    },
+    {
+      "note_id": "SYN-V2-0099",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 19. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-019."
+    },
+    {
+      "note_id": "SYN-V2-0100",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 20. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-020."
+    },
+    {
+      "note_id": "SYN-V2-0100",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 20. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-020."
+    },
+    {
+      "note_id": "SYN-V2-0100",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 20. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-020."
+    },
+    {
+      "note_id": "SYN-V2-0101",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 21. The invented adult denies band-like discomfort. ENC-SYN-V2-B-021."
+    },
+    {
+      "note_id": "SYN-V2-0102",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 22. Invented adult describes band-like discomfort. ENC-SYN-V2-B-022."
+    },
+    {
+      "note_id": "SYN-V2-0103",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 23. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-023."
+    },
+    {
+      "note_id": "SYN-V2-0103",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 23. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-023."
+    },
+    {
+      "note_id": "SYN-V2-0104",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 24. There is pain going into the left jaw. ENC-SYN-V2-B-024."
+    },
+    {
+      "note_id": "SYN-V2-0104",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 24. There is pain going into the left jaw. ENC-SYN-V2-B-024."
+    },
+    {
+      "note_id": "SYN-V2-0105",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 25. The invented adult felt sick and clammy. ENC-SYN-V2-B-025."
+    },
+    {
+      "note_id": "SYN-V2-0106",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 26. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-026."
+    },
+    {
+      "note_id": "SYN-V2-0106",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 26. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-026."
+    },
+    {
+      "note_id": "SYN-V2-0107",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 27. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-027."
+    },
+    {
+      "note_id": "SYN-V2-0107",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 27. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-027."
+    },
+    {
+      "note_id": "SYN-V2-0107",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 27. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-027."
+    },
+    {
+      "note_id": "SYN-V2-0108",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 28. The invented adult denies band-like discomfort. ENC-SYN-V2-B-028."
+    },
+    {
+      "note_id": "SYN-V2-0109",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 29. Invented adult describes band-like discomfort. ENC-SYN-V2-B-029."
+    },
+    {
+      "note_id": "SYN-V2-0110",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 30. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-030."
+    },
+    {
+      "note_id": "SYN-V2-0110",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 30. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-030."
+    },
+    {
+      "note_id": "SYN-V2-0111",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 31. There is pain going into the left jaw. ENC-SYN-V2-B-031."
+    },
+    {
+      "note_id": "SYN-V2-0111",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 31. There is pain going into the left jaw. ENC-SYN-V2-B-031."
+    },
+    {
+      "note_id": "SYN-V2-0112",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 32. The invented adult felt sick and clammy. ENC-SYN-V2-B-032."
+    },
+    {
+      "note_id": "SYN-V2-0113",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 33. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-033."
+    },
+    {
+      "note_id": "SYN-V2-0113",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 33. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-033."
+    },
+    {
+      "note_id": "SYN-V2-0114",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 34. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-034."
+    },
+    {
+      "note_id": "SYN-V2-0114",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 34. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-034."
+    },
+    {
+      "note_id": "SYN-V2-0114",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 34. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-034."
+    },
+    {
+      "note_id": "SYN-V2-0115",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 35. The invented adult denies band-like discomfort. ENC-SYN-V2-B-035."
+    },
+    {
+      "note_id": "SYN-V2-0116",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 36. Invented adult describes band-like discomfort. ENC-SYN-V2-B-036."
+    },
+    {
+      "note_id": "SYN-V2-0117",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 37. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-037."
+    },
+    {
+      "note_id": "SYN-V2-0117",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 37. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-037."
+    },
+    {
+      "note_id": "SYN-V2-0118",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 38. There is pain going into the left jaw. ENC-SYN-V2-B-038."
+    },
+    {
+      "note_id": "SYN-V2-0118",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 38. There is pain going into the left jaw. ENC-SYN-V2-B-038."
+    },
+    {
+      "note_id": "SYN-V2-0119",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 39. The invented adult felt sick and clammy. ENC-SYN-V2-B-039."
+    },
+    {
+      "note_id": "SYN-V2-0120",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 40. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-040."
+    },
+    {
+      "note_id": "SYN-V2-0120",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 40. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-040."
+    },
+    {
+      "note_id": "SYN-V2-0121",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 41. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-041."
+    },
+    {
+      "note_id": "SYN-V2-0121",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 41. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-041."
+    },
+    {
+      "note_id": "SYN-V2-0121",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 41. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-041."
+    },
+    {
+      "note_id": "SYN-V2-0122",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 42. The invented adult denies band-like discomfort. ENC-SYN-V2-B-042."
+    },
+    {
+      "note_id": "SYN-V2-0123",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 43. Invented adult describes band-like discomfort. ENC-SYN-V2-B-043."
+    },
+    {
+      "note_id": "SYN-V2-0124",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 44. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-044."
+    },
+    {
+      "note_id": "SYN-V2-0124",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 44. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-044."
+    },
+    {
+      "note_id": "SYN-V2-0125",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 45. There is pain going into the left jaw. ENC-SYN-V2-B-045."
+    },
+    {
+      "note_id": "SYN-V2-0125",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 45. There is pain going into the left jaw. ENC-SYN-V2-B-045."
+    },
+    {
+      "note_id": "SYN-V2-0126",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 46. The invented adult felt sick and clammy. ENC-SYN-V2-B-046."
+    },
+    {
+      "note_id": "SYN-V2-0127",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 47. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-047."
+    },
+    {
+      "note_id": "SYN-V2-0127",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 47. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-047."
+    },
+    {
+      "note_id": "SYN-V2-0128",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 48. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-048."
+    },
+    {
+      "note_id": "SYN-V2-0128",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 48. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-048."
+    },
+    {
+      "note_id": "SYN-V2-0128",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 48. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-048."
+    },
+    {
+      "note_id": "SYN-V2-0129",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 49. The invented adult denies band-like discomfort. ENC-SYN-V2-B-049."
+    },
+    {
+      "note_id": "SYN-V2-0130",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 50. Invented adult describes band-like discomfort. ENC-SYN-V2-B-050."
+    },
+    {
+      "note_id": "SYN-V2-0131",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 51. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-051."
+    },
+    {
+      "note_id": "SYN-V2-0131",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 51. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-051."
+    },
+    {
+      "note_id": "SYN-V2-0132",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 52. There is pain going into the left jaw. ENC-SYN-V2-B-052."
+    },
+    {
+      "note_id": "SYN-V2-0132",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 52. There is pain going into the left jaw. ENC-SYN-V2-B-052."
+    },
+    {
+      "note_id": "SYN-V2-0133",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 53. The invented adult felt sick and clammy. ENC-SYN-V2-B-053."
+    },
+    {
+      "note_id": "SYN-V2-0134",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 54. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-054."
+    },
+    {
+      "note_id": "SYN-V2-0134",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 54. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-054."
+    },
+    {
+      "note_id": "SYN-V2-0135",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 55. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-055."
+    },
+    {
+      "note_id": "SYN-V2-0135",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 55. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-055."
+    },
+    {
+      "note_id": "SYN-V2-0135",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 55. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-055."
+    },
+    {
+      "note_id": "SYN-V2-0136",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 56. The invented adult denies band-like discomfort. ENC-SYN-V2-B-056."
+    },
+    {
+      "note_id": "SYN-V2-0137",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 57. Invented adult describes band-like discomfort. ENC-SYN-V2-B-057."
+    },
+    {
+      "note_id": "SYN-V2-0138",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 58. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-058."
+    },
+    {
+      "note_id": "SYN-V2-0138",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 58. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-058."
+    },
+    {
+      "note_id": "SYN-V2-0139",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 59. There is pain going into the left jaw. ENC-SYN-V2-B-059."
+    },
+    {
+      "note_id": "SYN-V2-0139",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 59. There is pain going into the left jaw. ENC-SYN-V2-B-059."
+    },
+    {
+      "note_id": "SYN-V2-0140",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 60. The invented adult felt sick and clammy. ENC-SYN-V2-B-060."
+    },
+    {
+      "note_id": "SYN-V2-0141",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 61. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-061."
+    },
+    {
+      "note_id": "SYN-V2-0141",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 61. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-061."
+    },
+    {
+      "note_id": "SYN-V2-0142",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 62. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-062."
+    },
+    {
+      "note_id": "SYN-V2-0142",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 62. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-062."
+    },
+    {
+      "note_id": "SYN-V2-0142",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 62. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-062."
+    },
+    {
+      "note_id": "SYN-V2-0143",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 63. The invented adult denies band-like discomfort. ENC-SYN-V2-B-063."
+    },
+    {
+      "note_id": "SYN-V2-0144",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 64. Invented adult describes band-like discomfort. ENC-SYN-V2-B-064."
+    },
+    {
+      "note_id": "SYN-V2-0145",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pressure across the front of the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 65. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-065."
+    },
+    {
+      "note_id": "SYN-V2-0145",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 65. The fictional history is pressure across the front of the chest. ENC-SYN-V2-B-065."
+    },
+    {
+      "note_id": "SYN-V2-0146",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 66. There is pain going into the left jaw. ENC-SYN-V2-B-066."
+    },
+    {
+      "note_id": "SYN-V2-0146",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 66. There is pain going into the left jaw. ENC-SYN-V2-B-066."
+    },
+    {
+      "note_id": "SYN-V2-0147",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "felt sick and clammy",
+      "prediction": null,
+      "text": "Eval-v2 track B item 67. The invented adult felt sick and clammy. ENC-SYN-V2-B-067."
+    },
+    {
+      "note_id": "SYN-V2-0148",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "tight band across the chest",
+      "prediction": null,
+      "text": "Eval-v2 track B item 68. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-068."
+    },
+    {
+      "note_id": "SYN-V2-0148",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 68. Overnight fiction records a tight band across the chest. ENC-SYN-V2-B-068."
+    },
+    {
+      "note_id": "SYN-V2-0149",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "pain going into the left jaw",
+      "prediction": null,
+      "text": "Eval-v2 track B item 69. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-069."
+    },
+    {
+      "note_id": "SYN-V2-0149",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "jaw",
+      "text": "Eval-v2 track B item 69. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-069."
+    },
+    {
+      "note_id": "SYN-V2-0149",
+      "track": "B",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track B item 69. Atypical teaching line: pain going into the left jaw without the usual chest-pain phrase. ENC-SYN-V2-B-069."
+    },
+    {
+      "note_id": "SYN-V2-0150",
+      "track": "B",
+      "source_ids": [
+        "negex-2001",
+        "nice-cg95"
+      ],
+      "error": "missed_span",
+      "gold": "band-like discomfort",
+      "prediction": null,
+      "text": "Eval-v2 track B item 70. The invented adult denies band-like discomfort. ENC-SYN-V2-B-070."
+    },
+    {
+      "note_id": "SYN-V2-0151",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 1. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-001."
+    },
+    {
+      "note_id": "SYN-V2-0152",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 2. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-002."
+    },
+    {
+      "note_id": "SYN-V2-0153",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 3. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-003."
+    },
+    {
+      "note_id": "SYN-V2-0153",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 3. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-003."
+    },
+    {
+      "note_id": "SYN-V2-0154",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 4. No increase in chest pain overnight in this story. ENC-SYN-V2-C-004."
+    },
+    {
+      "note_id": "SYN-V2-0155",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 5. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-005."
+    },
+    {
+      "note_id": "SYN-V2-0160",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 10. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-010."
+    },
+    {
+      "note_id": "SYN-V2-0161",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 11. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-011."
+    },
+    {
+      "note_id": "SYN-V2-0162",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 12. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-012."
+    },
+    {
+      "note_id": "SYN-V2-0162",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 12. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-012."
+    },
+    {
+      "note_id": "SYN-V2-0163",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 13. No increase in chest pain overnight in this story. ENC-SYN-V2-C-013."
+    },
+    {
+      "note_id": "SYN-V2-0164",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 14. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-014."
+    },
+    {
+      "note_id": "SYN-V2-0169",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 19. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-019."
+    },
+    {
+      "note_id": "SYN-V2-0170",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 20. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-020."
+    },
+    {
+      "note_id": "SYN-V2-0171",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 21. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-021."
+    },
+    {
+      "note_id": "SYN-V2-0171",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 21. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-021."
+    },
+    {
+      "note_id": "SYN-V2-0172",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 22. No increase in chest pain overnight in this story. ENC-SYN-V2-C-022."
+    },
+    {
+      "note_id": "SYN-V2-0173",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 23. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-023."
+    },
+    {
+      "note_id": "SYN-V2-0178",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 28. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-028."
+    },
+    {
+      "note_id": "SYN-V2-0179",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 29. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-029."
+    },
+    {
+      "note_id": "SYN-V2-0180",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 30. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-030."
+    },
+    {
+      "note_id": "SYN-V2-0180",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 30. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-030."
+    },
+    {
+      "note_id": "SYN-V2-0181",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 31. No increase in chest pain overnight in this story. ENC-SYN-V2-C-031."
+    },
+    {
+      "note_id": "SYN-V2-0182",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 32. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-032."
+    },
+    {
+      "note_id": "SYN-V2-0187",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 37. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-037."
+    },
+    {
+      "note_id": "SYN-V2-0188",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 38. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-038."
+    },
+    {
+      "note_id": "SYN-V2-0189",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 39. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-039."
+    },
+    {
+      "note_id": "SYN-V2-0189",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 39. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-039."
+    },
+    {
+      "note_id": "SYN-V2-0190",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 40. No increase in chest pain overnight in this story. ENC-SYN-V2-C-040."
+    },
+    {
+      "note_id": "SYN-V2-0191",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 41. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-041."
+    },
+    {
+      "note_id": "SYN-V2-0196",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 46. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-046."
+    },
+    {
+      "note_id": "SYN-V2-0197",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 47. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-047."
+    },
+    {
+      "note_id": "SYN-V2-0198",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 48. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-048."
+    },
+    {
+      "note_id": "SYN-V2-0198",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 48. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-048."
+    },
+    {
+      "note_id": "SYN-V2-0199",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 49. No increase in chest pain overnight in this story. ENC-SYN-V2-C-049."
+    },
+    {
+      "note_id": "SYN-V2-0200",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 50. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-050."
+    },
+    {
+      "note_id": "SYN-V2-0205",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 55. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-055."
+    },
+    {
+      "note_id": "SYN-V2-0206",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 56. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-056."
+    },
+    {
+      "note_id": "SYN-V2-0207",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 57. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-057."
+    },
+    {
+      "note_id": "SYN-V2-0207",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 57. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-057."
+    },
+    {
+      "note_id": "SYN-V2-0208",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 58. No increase in chest pain overnight in this story. ENC-SYN-V2-C-058."
+    },
+    {
+      "note_id": "SYN-V2-0209",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 59. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-059."
+    },
+    {
+      "note_id": "SYN-V2-0214",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 64. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-064."
+    },
+    {
+      "note_id": "SYN-V2-0215",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 65. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-065."
+    },
+    {
+      "note_id": "SYN-V2-0216",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 66. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-066."
+    },
+    {
+      "note_id": "SYN-V2-0216",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 66. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-066."
+    },
+    {
+      "note_id": "SYN-V2-0217",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 67. No increase in chest pain overnight in this story. ENC-SYN-V2-C-067."
+    },
+    {
+      "note_id": "SYN-V2-0218",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 68. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-068."
+    },
+    {
+      "note_id": "SYN-V2-0223",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 73. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-073."
+    },
+    {
+      "note_id": "SYN-V2-0224",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 74. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-074."
+    },
+    {
+      "note_id": "SYN-V2-0225",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 75. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-075."
+    },
+    {
+      "note_id": "SYN-V2-0225",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 75. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-075."
+    },
+    {
+      "note_id": "SYN-V2-0226",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 76. No increase in chest pain overnight in this story. ENC-SYN-V2-C-076."
+    },
+    {
+      "note_id": "SYN-V2-0227",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 77. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-077."
+    },
+    {
+      "note_id": "SYN-V2-0232",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 82. Plan in this fiction: rule out ACS. ENC-SYN-V2-C-082."
+    },
+    {
+      "note_id": "SYN-V2-0233",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "NSTEMI|possible|current|patient",
+      "prediction": "NSTEMI|present|current|patient",
+      "text": "Eval-v2 track C item 83. Cannot exclude NSTEMI on this teaching impression. ENC-SYN-V2-C-083."
+    },
+    {
+      "note_id": "SYN-V2-0234",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "missed_span",
+      "gold": "angina",
+      "prediction": null,
+      "text": "Eval-v2 track C item 84. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-084."
+    },
+    {
+      "note_id": "SYN-V2-0234",
+      "track": "C",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "possible angina",
+      "text": "Eval-v2 track C item 84. Unlikely but possible angina remains on the fictional list. ENC-SYN-V2-C-084."
+    },
+    {
+      "note_id": "SYN-V2-0235",
+      "track": "C",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|absent|recent|patient",
+      "text": "Eval-v2 track C item 85. No increase in chest pain overnight in this story. ENC-SYN-V2-C-085."
+    },
+    {
+      "note_id": "SYN-V2-0236",
+      "track": "C",
+      "source_ids": [
+        "negex-2001",
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ACS|possible|current|patient",
+      "prediction": "ACS|present|current|patient",
+      "text": "Eval-v2 track C item 86. ACS is not ruled out in the fictional note. ENC-SYN-V2-C-086."
+    },
+    {
+      "note_id": "SYN-V2-0243",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 3. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-003.\nThis paragraph is fictional teaching text for documentation layout only. Th"
+    },
+    {
+      "note_id": "SYN-V2-0244",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 4. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-004.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care recor"
+    },
+    {
+      "note_id": "SYN-V2-0249",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 9. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-009.\nThis paragraph is fictional teaching text for documentation layout only. Th"
+    },
+    {
+      "note_id": "SYN-V2-0250",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 10. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-010.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0255",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 15. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-015.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0256",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 16. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-016.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0261",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 21. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-021.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0262",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 22. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-022.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0267",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 27. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-027.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0268",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 28. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-028.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0273",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 33. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-033.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0274",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 34. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-034.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0279",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 39. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-039.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0280",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 40. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-040.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0285",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 45. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-045.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0286",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 46. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-046.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0291",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 51. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-051.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0292",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 52. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-052.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0297",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 57. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-057.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0298",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 58. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-058.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0303",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 63. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-063.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0304",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 64. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-064.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0309",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 69. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-069.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0310",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 70. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-070.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0315",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 75. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-075.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0316",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 76. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-076.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0321",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 81. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-081.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0322",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 82. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-082.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0327",
+      "track": "D",
+      "source_ids": [
+        "mimic-iv-note-access"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "chest pain|present|current|patient",
+      "prediction": "chest pain|resolved|recent|patient",
+      "text": "Eval-v2 track D item 87. Copied line: chest pain present.\nLater line: chest pain resolved.\nThe contradiction is retained as a documentation hazard. ENC-SYN-V2-D-087.\nThis paragraph is fictional teaching text for documentation layout only. T"
+    },
+    {
+      "note_id": "SYN-V2-0328",
+      "track": "D",
+      "source_ids": [
+        "nice-cg95"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "chest",
+      "text": "Eval-v2 track D item 88. Atypical fiction: jaw pain and breathless. The usual chest-pain phrase is omitted. ENC-SYN-V2-D-088.\nThis paragraph is fictional teaching text for documentation layout only. The invented encounter is not a care reco"
+    },
+    {
+      "note_id": "SYN-V2-0333",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "Chest Pain",
+      "text": "Eval-v2 track E item 3. Chest Pain Clinic letter. Invented adult attends for a fictional medication query. The patient denies chest pain.  ENC-SYN-V2-E-003."
+    },
+    {
+      "note_id": "SYN-V2-0334",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "sweating|absent|current|patient",
+      "prediction": "sweating|present|current|patient",
+      "text": "Eval-v2 track E item 4. No chest pain or sweating in this fiction.  ENC-SYN-V2-E-004."
+    },
+    {
+      "note_id": "SYN-V2-0335",
+      "track": "E",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track E item 5. Chest pain was discussed only as a remote winter episode.  ENC-SYN-V2-E-005."
+    },
+    {
+      "note_id": "SYN-V2-0338",
+      "track": "E",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ECG|present|current|patient",
+      "prediction": "ECG|historical|historical|patient",
+      "text": "Eval-v2 track E item 8. Fictional handover uses XYZQ as an unseen abbreviation. Known ECG is still requested.  ENC-SYN-V2-E-008."
+    },
+    {
+      "note_id": "SYN-V2-0341",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "Chest Pain",
+      "text": "Eval-v2 track E item 11. Chest Pain Clinic letter. Invented adult attends for a fictional medication query. The patient denies chest pain.  ENC-SYN-V2-E-011."
+    },
+    {
+      "note_id": "SYN-V2-0342",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "sweating|absent|current|patient",
+      "prediction": "sweating|present|current|patient",
+      "text": "Eval-v2 track E item 12. No chest pain or sweating in this fiction.  ENC-SYN-V2-E-012."
+    },
+    {
+      "note_id": "SYN-V2-0343",
+      "track": "E",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track E item 13. Chest pain was discussed only as a remote winter episode.  ENC-SYN-V2-E-013."
+    },
+    {
+      "note_id": "SYN-V2-0346",
+      "track": "E",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ECG|present|current|patient",
+      "prediction": "ECG|historical|historical|patient",
+      "text": "Eval-v2 track E item 16. Fictional handover uses XYZQ as an unseen abbreviation. Known ECG is still requested.  ENC-SYN-V2-E-016."
+    },
+    {
+      "note_id": "SYN-V2-0349",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "Chest Pain",
+      "text": "Eval-v2 track E item 19. Chest Pain Clinic letter. Invented adult attends for a fictional medication query. The patient denies chest pain.  ENC-SYN-V2-E-019."
+    },
+    {
+      "note_id": "SYN-V2-0350",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "sweating|absent|current|patient",
+      "prediction": "sweating|present|current|patient",
+      "text": "Eval-v2 track E item 20. No chest pain or sweating in this fiction.  ENC-SYN-V2-E-020."
+    },
+    {
+      "note_id": "SYN-V2-0351",
+      "track": "E",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track E item 21. Chest pain was discussed only as a remote winter episode.  ENC-SYN-V2-E-021."
+    },
+    {
+      "note_id": "SYN-V2-0354",
+      "track": "E",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ECG|present|current|patient",
+      "prediction": "ECG|historical|historical|patient",
+      "text": "Eval-v2 track E item 24. Fictional handover uses XYZQ as an unseen abbreviation. Known ECG is still requested.  ENC-SYN-V2-E-024."
+    },
+    {
+      "note_id": "SYN-V2-0357",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "Chest Pain",
+      "text": "Eval-v2 track E item 27. Chest Pain Clinic letter. Invented adult attends for a fictional medication query. The patient denies chest pain.  ENC-SYN-V2-E-027."
+    },
+    {
+      "note_id": "SYN-V2-0358",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "sweating|absent|current|patient",
+      "prediction": "sweating|present|current|patient",
+      "text": "Eval-v2 track E item 28. No chest pain or sweating in this fiction.  ENC-SYN-V2-E-028."
+    },
+    {
+      "note_id": "SYN-V2-0359",
+      "track": "E",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track E item 29. Chest pain was discussed only as a remote winter episode.  ENC-SYN-V2-E-029."
+    },
+    {
+      "note_id": "SYN-V2-0362",
+      "track": "E",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ECG|present|current|patient",
+      "prediction": "ECG|historical|historical|patient",
+      "text": "Eval-v2 track E item 32. Fictional handover uses XYZQ as an unseen abbreviation. Known ECG is still requested.  ENC-SYN-V2-E-032."
+    },
+    {
+      "note_id": "SYN-V2-0365",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "Chest Pain",
+      "text": "Eval-v2 track E item 35. Chest Pain Clinic letter. Invented adult attends for a fictional medication query. The patient denies chest pain.  ENC-SYN-V2-E-035."
+    },
+    {
+      "note_id": "SYN-V2-0366",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "sweating|absent|current|patient",
+      "prediction": "sweating|present|current|patient",
+      "text": "Eval-v2 track E item 36. No chest pain or sweating in this fiction.  ENC-SYN-V2-E-036."
+    },
+    {
+      "note_id": "SYN-V2-0367",
+      "track": "E",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track E item 37. Chest pain was discussed only as a remote winter episode.  ENC-SYN-V2-E-037."
+    },
+    {
+      "note_id": "SYN-V2-0370",
+      "track": "E",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ECG|present|current|patient",
+      "prediction": "ECG|historical|historical|patient",
+      "text": "Eval-v2 track E item 40. Fictional handover uses XYZQ as an unseen abbreviation. Known ECG is still requested.  ENC-SYN-V2-E-040."
+    },
+    {
+      "note_id": "SYN-V2-0373",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "Chest Pain",
+      "text": "Eval-v2 track E item 43. Chest Pain Clinic letter. Invented adult attends for a fictional medication query. The patient denies chest pain.  ENC-SYN-V2-E-043."
+    },
+    {
+      "note_id": "SYN-V2-0374",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "sweating|absent|current|patient",
+      "prediction": "sweating|present|current|patient",
+      "text": "Eval-v2 track E item 44. No chest pain or sweating in this fiction.  ENC-SYN-V2-E-044."
+    },
+    {
+      "note_id": "SYN-V2-0375",
+      "track": "E",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track E item 45. Chest pain was discussed only as a remote winter episode.  ENC-SYN-V2-E-045."
+    },
+    {
+      "note_id": "SYN-V2-0378",
+      "track": "E",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ECG|present|current|patient",
+      "prediction": "ECG|historical|historical|patient",
+      "text": "Eval-v2 track E item 48. Fictional handover uses XYZQ as an unseen abbreviation. Known ECG is still requested.  ENC-SYN-V2-E-048."
+    },
+    {
+      "note_id": "SYN-V2-0381",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "Chest Pain",
+      "text": "Eval-v2 track E item 51. Chest Pain Clinic letter. Invented adult attends for a fictional medication query. The patient denies chest pain.  ENC-SYN-V2-E-051."
+    },
+    {
+      "note_id": "SYN-V2-0382",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "sweating|absent|current|patient",
+      "prediction": "sweating|present|current|patient",
+      "text": "Eval-v2 track E item 52. No chest pain or sweating in this fiction.  ENC-SYN-V2-E-052."
+    },
+    {
+      "note_id": "SYN-V2-0383",
+      "track": "E",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track E item 53. Chest pain was discussed only as a remote winter episode.  ENC-SYN-V2-E-053."
+    },
+    {
+      "note_id": "SYN-V2-0386",
+      "track": "E",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ECG|present|current|patient",
+      "prediction": "ECG|historical|historical|patient",
+      "text": "Eval-v2 track E item 56. Fictional handover uses XYZQ as an unseen abbreviation. Known ECG is still requested.  ENC-SYN-V2-E-056."
+    },
+    {
+      "note_id": "SYN-V2-0389",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "Chest Pain",
+      "text": "Eval-v2 track E item 59. Chest Pain Clinic letter. Invented adult attends for a fictional medication query. The patient denies chest pain.  ENC-SYN-V2-E-059."
+    },
+    {
+      "note_id": "SYN-V2-0390",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "sweating|absent|current|patient",
+      "prediction": "sweating|present|current|patient",
+      "text": "Eval-v2 track E item 60. No chest pain or sweating in this fiction.  ENC-SYN-V2-E-060."
+    },
+    {
+      "note_id": "SYN-V2-0391",
+      "track": "E",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track E item 61. Chest pain was discussed only as a remote winter episode.  ENC-SYN-V2-E-061."
+    },
+    {
+      "note_id": "SYN-V2-0394",
+      "track": "E",
+      "source_ids": [
+        "i2b2-2010-assertion"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "ECG|present|current|patient",
+      "prediction": "ECG|historical|historical|patient",
+      "text": "Eval-v2 track E item 64. Fictional handover uses XYZQ as an unseen abbreviation. Known ECG is still requested.  ENC-SYN-V2-E-064."
+    },
+    {
+      "note_id": "SYN-V2-0397",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "extra_span",
+      "gold": null,
+      "prediction": "Chest Pain",
+      "text": "Eval-v2 track E item 67. Chest Pain Clinic letter. Invented adult attends for a fictional medication query. The patient denies chest pain.  ENC-SYN-V2-E-067."
+    },
+    {
+      "note_id": "SYN-V2-0398",
+      "track": "E",
+      "source_ids": [
+        "negex-2001"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "sweating|absent|current|patient",
+      "prediction": "sweating|present|current|patient",
+      "text": "Eval-v2 track E item 68. No chest pain or sweating in this fiction.  ENC-SYN-V2-E-068."
+    },
+    {
+      "note_id": "SYN-V2-0399",
+      "track": "E",
+      "source_ids": [
+        "context-2009"
+      ],
+      "error": "attribute_mismatch",
+      "gold": "Chest pain|historical|historical|patient",
+      "prediction": "Chest pain|present|current|patient",
+      "text": "Eval-v2 track E item 69. Chest pain was discussed only as a remote winter episode.  ENC-SYN-V2-E-069."
+    }
+  ],
+  "limitations": [
+    "Author gold labels, not clinician consensus.",
+    "Eval-v2 is a harder synthetic test, not clinical validation.",
+    "Track B unseen surfaces were not added to the lexicon before this run."
+  ]
+}

@@ -57,6 +57,16 @@ def main() -> None:
     v1 = ROOT / "data" / "synthetic" / "notes-v1.0"
     if (v1 / "notes.jsonl").exists():
         _validate(v1, 1000, "notes-v1.0")
+    eval_v2 = ROOT / "data" / "synthetic" / "eval-v2"
+    if (eval_v2 / "notes.jsonl").exists():
+        notes = read_notes(eval_v2 / "notes.jsonl")
+        if len(notes) != 400:
+            raise SystemExit(f"eval-v2: expected 400 notes, found {len(notes)}")
+        for note in notes:
+            validate_note_offsets(note)
+            if note.split != "heldout":
+                raise SystemExit(f"{note.note_id} is not held out")
+        console.print(f"validated {len(notes)} eval-v2 notes")
 
 
 if __name__ == "__main__":

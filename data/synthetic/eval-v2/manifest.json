@@ -1,0 +1,3432 @@
+{
+  "SYN-V2-0001": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0002": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0003": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0004": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0005": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0006": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0007": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0008": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0009": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0010": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0011": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0012": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0013": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0014": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0015": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0016": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0017": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0018": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0019": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0020": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0021": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0022": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0023": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0024": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0025": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0026": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0027": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0028": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0029": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0030": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0031": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0032": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0033": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0034": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0035": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0036": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0037": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0038": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0039": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0040": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0041": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0042": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0043": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0044": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0045": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0046": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0047": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0048": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0049": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0050": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0051": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0052": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0053": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0054": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0055": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0056": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0057": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0058": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0059": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0060": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0061": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0062": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0063": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0064": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0065": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0066": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0067": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0068": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0069": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0070": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0071": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0072": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0073": {
+    "track": "A",
+    "template_id": "A-not-reported",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0074": {
+    "track": "A",
+    "template_id": "A-continues",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0075": {
+    "track": "A",
+    "template_id": "A-still-documented",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0076": {
+    "track": "A",
+    "template_id": "A-letter-query",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0077": {
+    "track": "A",
+    "template_id": "A-ecg-arranged",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0078": {
+    "track": "A",
+    "template_id": "A-troponin-sent",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0079": {
+    "track": "A",
+    "template_id": "A-sweating-absent",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0080": {
+    "track": "A",
+    "template_id": "A-historical-winter",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0081": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0082": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0083": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0084": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0085": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0086": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0087": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0088": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0089": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0090": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0091": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0092": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0093": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0094": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0095": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0096": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0097": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0098": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0099": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0100": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0101": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0102": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0103": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0104": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0105": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0106": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0107": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0108": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0109": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0110": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0111": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0112": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0113": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0114": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0115": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0116": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0117": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0118": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0119": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0120": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0121": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0122": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0123": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0124": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0125": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0126": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0127": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0128": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0129": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0130": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0131": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0132": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0133": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0134": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0135": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0136": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0137": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0138": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0139": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0140": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0141": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0142": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0143": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0144": {
+    "track": "B",
+    "template_id": "B-band-like",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0145": {
+    "track": "B",
+    "template_id": "B-front-pressure",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pressure across the front of the chest"
+    ]
+  },
+  "SYN-V2-0146": {
+    "track": "B",
+    "template_id": "B-jaw-radiation",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0147": {
+    "track": "B",
+    "template_id": "B-sick-clammy",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "felt sick and clammy"
+    ]
+  },
+  "SYN-V2-0148": {
+    "track": "B",
+    "template_id": "B-tight-band",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "tight band across the chest"
+    ]
+  },
+  "SYN-V2-0149": {
+    "track": "B",
+    "template_id": "B-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "pain going into the left jaw"
+    ]
+  },
+  "SYN-V2-0150": {
+    "track": "B",
+    "template_id": "B-negated-band",
+    "source_ids": [
+      "negex-2001",
+      "nice-cg95"
+    ],
+    "unseen_surfaces": [
+      "band-like discomfort"
+    ]
+  },
+  "SYN-V2-0151": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0152": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0153": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0154": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0155": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0156": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0157": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0158": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0159": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0160": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0161": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0162": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0163": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0164": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0165": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0166": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0167": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0168": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0169": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0170": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0171": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0172": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0173": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0174": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0175": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0176": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0177": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0178": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0179": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0180": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0181": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0182": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0183": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0184": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0185": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0186": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0187": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0188": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0189": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0190": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0191": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0192": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0193": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0194": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0195": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0196": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0197": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0198": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0199": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0200": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0201": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0202": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0203": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0204": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0205": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0206": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0207": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0208": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0209": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0210": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0211": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0212": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0213": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0214": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0215": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0216": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0217": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0218": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0219": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0220": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0221": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0222": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0223": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0224": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0225": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0226": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0227": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0228": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0229": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0230": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0231": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0232": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0233": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0234": {
+    "track": "C",
+    "template_id": "C-unlikely-possible",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0235": {
+    "track": "C",
+    "template_id": "C-pseudo-negation",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0236": {
+    "track": "C",
+    "template_id": "C-not-ruled-out",
+    "source_ids": [
+      "negex-2001",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0237": {
+    "track": "C",
+    "template_id": "C-but-family",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0238": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0239": {
+    "track": "C",
+    "template_id": "C-resolved-settled",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0240": {
+    "track": "C",
+    "template_id": "C-partner-other",
+    "source_ids": [
+      "i2b2-2010-assertion",
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0241": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0242": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0243": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0244": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0245": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0246": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0247": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0248": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0249": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0250": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0251": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0252": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0253": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0254": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0255": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0256": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0257": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0258": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0259": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0260": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0261": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0262": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0263": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0264": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0265": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0266": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0267": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0268": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0269": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0270": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0271": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0272": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0273": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0274": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0275": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0276": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0277": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0278": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0279": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0280": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0281": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0282": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0283": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0284": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0285": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0286": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0287": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0288": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0289": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0290": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0291": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0292": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0293": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0294": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0295": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0296": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0297": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0298": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0299": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0300": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0301": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0302": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0303": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0304": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0305": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0306": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0307": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0308": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0309": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0310": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0311": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0312": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0313": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0314": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0315": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0316": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0317": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0318": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0319": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0320": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0321": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0322": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0323": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0324": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0325": {
+    "track": "D",
+    "template_id": "D-sections",
+    "source_ids": [
+      "nice-cg95",
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0326": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0327": {
+    "track": "D",
+    "template_id": "D-copy-forward",
+    "source_ids": [
+      "mimic-iv-note-access"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0328": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0329": {
+    "track": "D",
+    "template_id": "D-meds-context",
+    "source_ids": [
+      "n2c2-2018-ade"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0330": {
+    "track": "D",
+    "template_id": "D-long-review",
+    "source_ids": [
+      "nice-cg95"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0331": {
+    "track": "E",
+    "template_id": "E-denied-after",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0332": {
+    "track": "E",
+    "template_id": "E-but-scope",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0333": {
+    "track": "E",
+    "template_id": "E-clinic-header",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0334": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0335": {
+    "track": "E",
+    "template_id": "E-far-history",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0336": {
+    "track": "E",
+    "template_id": "E-two-experiencers",
+    "source_ids": [
+      "context-2009",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0337": {
+    "track": "E",
+    "template_id": "E-unicode",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0338": {
+    "track": "E",
+    "template_id": "E-unseen-abbrev",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": [
+      "XYZQ"
+    ]
+  },
+  "SYN-V2-0339": {
+    "track": "E",
+    "template_id": "E-denied-after",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0340": {
+    "track": "E",
+    "template_id": "E-but-scope",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0341": {
+    "track": "E",
+    "template_id": "E-clinic-header",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0342": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0343": {
+    "track": "E",
+    "template_id": "E-far-history",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0344": {
+    "track": "E",
+    "template_id": "E-two-experiencers",
+    "source_ids": [
+      "context-2009",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0345": {
+    "track": "E",
+    "template_id": "E-unicode",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0346": {
+    "track": "E",
+    "template_id": "E-unseen-abbrev",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": [
+      "XYZQ"
+    ]
+  },
+  "SYN-V2-0347": {
+    "track": "E",
+    "template_id": "E-denied-after",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0348": {
+    "track": "E",
+    "template_id": "E-but-scope",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0349": {
+    "track": "E",
+    "template_id": "E-clinic-header",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0350": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0351": {
+    "track": "E",
+    "template_id": "E-far-history",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0352": {
+    "track": "E",
+    "template_id": "E-two-experiencers",
+    "source_ids": [
+      "context-2009",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0353": {
+    "track": "E",
+    "template_id": "E-unicode",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0354": {
+    "track": "E",
+    "template_id": "E-unseen-abbrev",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": [
+      "XYZQ"
+    ]
+  },
+  "SYN-V2-0355": {
+    "track": "E",
+    "template_id": "E-denied-after",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0356": {
+    "track": "E",
+    "template_id": "E-but-scope",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0357": {
+    "track": "E",
+    "template_id": "E-clinic-header",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0358": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0359": {
+    "track": "E",
+    "template_id": "E-far-history",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0360": {
+    "track": "E",
+    "template_id": "E-two-experiencers",
+    "source_ids": [
+      "context-2009",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0361": {
+    "track": "E",
+    "template_id": "E-unicode",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0362": {
+    "track": "E",
+    "template_id": "E-unseen-abbrev",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": [
+      "XYZQ"
+    ]
+  },
+  "SYN-V2-0363": {
+    "track": "E",
+    "template_id": "E-denied-after",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0364": {
+    "track": "E",
+    "template_id": "E-but-scope",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0365": {
+    "track": "E",
+    "template_id": "E-clinic-header",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0366": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0367": {
+    "track": "E",
+    "template_id": "E-far-history",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0368": {
+    "track": "E",
+    "template_id": "E-two-experiencers",
+    "source_ids": [
+      "context-2009",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0369": {
+    "track": "E",
+    "template_id": "E-unicode",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0370": {
+    "track": "E",
+    "template_id": "E-unseen-abbrev",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": [
+      "XYZQ"
+    ]
+  },
+  "SYN-V2-0371": {
+    "track": "E",
+    "template_id": "E-denied-after",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0372": {
+    "track": "E",
+    "template_id": "E-but-scope",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0373": {
+    "track": "E",
+    "template_id": "E-clinic-header",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0374": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0375": {
+    "track": "E",
+    "template_id": "E-far-history",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0376": {
+    "track": "E",
+    "template_id": "E-two-experiencers",
+    "source_ids": [
+      "context-2009",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0377": {
+    "track": "E",
+    "template_id": "E-unicode",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0378": {
+    "track": "E",
+    "template_id": "E-unseen-abbrev",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": [
+      "XYZQ"
+    ]
+  },
+  "SYN-V2-0379": {
+    "track": "E",
+    "template_id": "E-denied-after",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0380": {
+    "track": "E",
+    "template_id": "E-but-scope",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0381": {
+    "track": "E",
+    "template_id": "E-clinic-header",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0382": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0383": {
+    "track": "E",
+    "template_id": "E-far-history",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0384": {
+    "track": "E",
+    "template_id": "E-two-experiencers",
+    "source_ids": [
+      "context-2009",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0385": {
+    "track": "E",
+    "template_id": "E-unicode",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0386": {
+    "track": "E",
+    "template_id": "E-unseen-abbrev",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": [
+      "XYZQ"
+    ]
+  },
+  "SYN-V2-0387": {
+    "track": "E",
+    "template_id": "E-denied-after",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0388": {
+    "track": "E",
+    "template_id": "E-but-scope",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0389": {
+    "track": "E",
+    "template_id": "E-clinic-header",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0390": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0391": {
+    "track": "E",
+    "template_id": "E-far-history",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0392": {
+    "track": "E",
+    "template_id": "E-two-experiencers",
+    "source_ids": [
+      "context-2009",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0393": {
+    "track": "E",
+    "template_id": "E-unicode",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0394": {
+    "track": "E",
+    "template_id": "E-unseen-abbrev",
+    "source_ids": [
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": [
+      "XYZQ"
+    ]
+  },
+  "SYN-V2-0395": {
+    "track": "E",
+    "template_id": "E-denied-after",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0396": {
+    "track": "E",
+    "template_id": "E-but-scope",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0397": {
+    "track": "E",
+    "template_id": "E-clinic-header",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0398": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "source_ids": [
+      "negex-2001"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0399": {
+    "track": "E",
+    "template_id": "E-far-history",
+    "source_ids": [
+      "context-2009"
+    ],
+    "unseen_surfaces": []
+  },
+  "SYN-V2-0400": {
+    "track": "E",
+    "template_id": "E-two-experiencers",
+    "source_ids": [
+      "context-2009",
+      "i2b2-2010-assertion"
+    ],
+    "unseen_surfaces": []
+  }
+}
