@@ -6,7 +6,7 @@ Independent human clinical NLP demonstrator for synthetic acute-care notes about
 
 This repository is newly authored portfolio work. Previous NHS / clinical terminology employment is background experience only. It is not an NHS system, not a Kainos system, and not a veterinary product.
 
-See [SAFETY.md](SAFETY.md) and [docs/PROVENANCE_AND_OWNERSHIP.md](docs/PROVENANCE_AND_OWNERSHIP.md).
+See [SAFETY.md](SAFETY.md), [docs/PROVENANCE_AND_OWNERSHIP.md](docs/PROVENANCE_AND_OWNERSHIP.md), and the [10-minute review](docs/PORTFOLIO_REVIEW.md).
 
 ## What v1 does now
 
