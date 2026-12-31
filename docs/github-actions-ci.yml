@@ -1,3 +1,9 @@
+# Pending GitHub Actions workflow.
+# The active ai-xps token can create repositories but cannot push
+# `.github/workflows/*` without the `workflow` scope.
+# After `gh auth refresh -s workflow`, copy this file to
+# `.github/workflows/ci.yml` and push.
+
 name: ci
 
 on:

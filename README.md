@@ -19,6 +19,8 @@ Terminology normalisation against CTKG, transformer/LLM comparison, and the prod
 
 Held-out P1 rules baseline, executed 31 December 2026 on 20 notes: exact-span F1 0.9873, assertion macro F1 0.7408, resolved-assertion recall 0.3333. See [docs/benchmarks/p1_rules_baseline.md](docs/benchmarks/p1_rules_baseline.md). These figures are synthetic teaching results, not clinical performance.
 
+GitHub Actions is prepared in [docs/github-actions-ci.yml](docs/github-actions-ci.yml). The current `ai-xps` token cannot push `.github/workflows/` until it has the `workflow` scope.
+
 ## Setup
 
 Python 3.12 is required. [Pixi](https://pixi.sh) is the package manager.
