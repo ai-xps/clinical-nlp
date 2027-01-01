@@ -48,4 +48,12 @@ These first-run scores stay frozen. Development later used observed failure patt
 
 The original hybrid report has aggregate counts only, not a per-track breakdown or per-call fallback counts. The current benchmark aborts on unavailable inference or malformed JSON instead of silently scoring rules alone.
 
+### Structured replay protocol
+
+`pixi run eval-local-llm` requires the named model already installed on local Ollama and support for JSON Schema output. It runs 150 local generations and can occupy the CPU for several minutes. The prompt, schema and generation settings differ from the archived run. Compare with a rules replay at the same revision, not the December baseline.
+
+Each suggestion must supply text, entity type and assertion. The hybrid adds only non-overlapping strings found in the source, and assigns `unknown` to timing and experiencer on those additions. A valid JSON response is not evidence of correct extraction. The fixed seed and configuration hash aid reproducibility but do not pin model weights or guarantee identical results across runtimes.
+
+Check the exit status and latest `audit_trail.json` event before reading `artifacts/replays/eval_v3_local_llm_structured.json`. A rejected response stops the benchmark without publishing new scores. A previous successful result may still exist. A completed run includes accepted additions, completed calls and per-track scores; it does not store model responses.
+
 These are synthetic results. They are not clinical validation.

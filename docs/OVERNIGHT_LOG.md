@@ -4,6 +4,12 @@
 
 1 January 2027 · Engineering release notes
 
+## Local model output checks
+
+- Ollama now receives a bounded JSON schema. The parser rejects invalid fields, missing labels, truncation and unexpected text. Matching preserves original Unicode offsets.
+- The [structured replay](benchmarks/eval_v3.md#structured-replay-protocol) records failed attempts without raw responses and reports completed calls, additions and per-track context scores on success. The model remains optional; rules are the default.
+- 103 tests passed and Ruff passed. The structured CPU run reached 30/150 at this checkpoint; no partial model score is reported. Verified the updated static page and CSS over HTTPS.
+
 ## Context scoring and publication
 
 - [Dated rules replay](benchmarks/eval_v3.md#does-a-matched-span-have-the-right-meaning): 168 typed spans matched, 150 also matched assertion, timing and experiencer. Twelve lost matches were timing only and six were timing plus assertion. Unseen wording remains an unresolved failure.
