@@ -53,3 +53,25 @@ def test_context_section_uses_separate_dated_rules_replay():
         assert f"{tp} of {tp + fn}" in PAGE
         assert f"{fp} extra predictions · F1 {row['f1']}" in PAGE
     assert snapshot["joint_context_f1_by_track"]["B"] == 0
+
+
+def test_structured_comparison_reconciles_with_the_track_counts():
+    snapshot = report("eval_v3_structured.json")
+    rules = report("eval_v3_context.json")["end_to_end"]
+    hybrid = snapshot["end_to_end"]
+    assert snapshot["model_calls_completed"] == hybrid["n_notes"] == rules["n_notes"] == 150
+    assert snapshot["rules_only_fallbacks"] == 0
+    for metric in ("exact_span", "joint_context"):
+        for key in ("tp", "fp", "fn"):
+            assert sum(track[metric][key] for track in snapshot["tracks"].values()) == hybrid[metric][key]
+        row = hybrid[metric]
+        assert row["f1"] == round(2 * row["tp"] / (2 * row["tp"] + row["fp"] + row["fn"]), 4)
+        assert row["tp"] + row["fn"] == rules[metric]["tp"] + rules[metric]["fn"]
+    gained = hybrid["exact_span"]["tp"] - rules["exact_span"]["tp"]
+    extra = hybrid["exact_span"]["fp"] - rules["exact_span"]["fp"]
+    assert gained + extra == snapshot["model_spans_added"]
+    assert hybrid["joint_context"]["tp"] == rules["joint_context"]["tp"]
+    section = PAGE.split('class="followup"')[1].split("</details>")[0]
+    assert f"{gained} more correct spans" in section
+    assert f"{extra} false positives" in section
+    assert f"from {rules['joint_context']['f1']} to {hybrid['joint_context']['f1']}" in section

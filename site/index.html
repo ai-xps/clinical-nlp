@@ -85,15 +85,22 @@
         <div><small>Exact words and type</small><strong>168 of 198</strong><p>6 extra predictions · F1 0.9032</p></div>
         <div><small>Also correct in context</small><strong>150 of 198</strong><p>24 extra predictions · F1 0.8065</p></div>
       </div>
-      <p>Timing was wrong on 18 otherwise matching spans. And the rules still missed every label on the unseen wording track.
+      <p>Timing was wrong on 18 otherwise matching spans. The rules still missed every label on the unseen wording track.
         <a href="https://github.com/ai-xps/clinical-nlp/blob/main/docs/benchmarks/eval_v3.md#does-a-matched-span-have-the-right-meaning">Check the scoring method ↗</a></p>
+      <details class="followup" open>
+        <summary>Did asking Llama for structured output help?</summary>
+        <p>In the January replay, the hybrid found <strong>6 more correct spans</strong> but added <strong>30 false positives</strong>. It left timing and experiencer unknown on new spans. No additional mention matched in full, and joint F1 fell from 0.8065 to 0.7353.</p>
+        <p>All 150 local calls completed. Rules remain the default.
+          <a href="https://github.com/ai-xps/clinical-nlp/blob/main/docs/benchmarks/eval_v3.md#structured-replay-results">See January results ↗</a></p>
+      </details>
     </section>
     <section class="wrap limits" id="limits">
       <div class="sectionbar"><h2>How to read the evidence</h2><span>04 / Limits</span></div>
       <details open><summary>What does a correct span mean?</summary>
         <p>The start, end and entity type match the author’s label. This does not test whether the finding is present, current or about the patient. Those attributes are scored separately.</p></details>
       <details><summary>Why not call this clinical validation?</summary>
-        <p>The 150 eval-v3 notes repeat 25 templates. Some wording appeared in earlier tests. One author supplied the labels. There is no independent clinical reference set, equity study or live trial.</p></details>
+        <p>The 150 eval-v3 notes repeat 25 templates. Some wording appeared in earlier tests. One author supplied the labels. There is no independent clinical reference set, equity study or live trial.</p>
+        <p><a href="https://github.com/ai-xps/clinical-nlp/blob/main/docs/AGREEMENT.md">Try the offline two-reader exercise ↗</a> It uses existing fictional training notes and hides the author’s answers.</p></details>
       <details><summary>Where is the live extractor?</summary>
         <p>The review API runs on your own machine. This page has no note input, model endpoint or access to the review queue. <a href="https://github.com/ai-xps/clinical-nlp/blob/main/docs/LOCAL_REVIEW.md">Local setup ↗</a></p></details>
     </section>

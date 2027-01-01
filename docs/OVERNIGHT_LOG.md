@@ -4,6 +4,12 @@
 
 1 January 2027 · Engineering release notes
 
+## Structured replay completed
+
+- [January CPU run](benchmarks/eval_v3_structured.json): 150 completed calls, no rules-only fallbacks, 433.6 seconds. Six of 36 added spans matched the author’s typed spans. The other 30 were false positives.
+- The hybrid added no fully correct context labels. Joint F1 was 0.7353 versus 0.8065 for the rules. This hybrid leaves two context fields unknown on additions; these results concern the implementation, not general model capability. Rules remain the default.
+- Kept the December comparison separate. Published only aggregate measures and configuration metadata. The 110 passing tests include checks that the five tracks reconcile with the January totals and the public text.
+
 ## Offline annotation rehearsal
 
 - The existing v1 author subset contains 40 rows from just one scenario. Kept it unchanged. The [two-reader exercise](AGREEMENT.md) selects two distinct training families per scenario across all 20, with masked encounter serials and no supplied labels.

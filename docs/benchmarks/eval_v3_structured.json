@@ -1,0 +1,28 @@
+{
+  "implementation_reference": "5c814575272bf017c571b78696d153a907da3aa0",
+  "timestamp": "2027-01-01T01:57:55.502030+00:00",
+  "task": "eval_v3_local_llm",
+  "model": "llama3.2:3b-instruct-q4_K_M",
+  "config_hash": "90ffc94b4b5e7bb5",
+  "device": "cpu",
+  "elapsed_seconds": 433.625,
+  "model_calls_completed": 150,
+  "rules_only_fallbacks": 0,
+  "model_spans_added": 36,
+  "independent_evaluation": false,
+  "clinical_use": false,
+  "cloud_api": false,
+  "end_to_end": {
+    "version": "typed-context-v1",
+    "n_notes": 150,
+    "exact_span": {"tp": 174, "fp": 36, "fn": 24, "precision": 0.8286, "recall": 0.8788, "f1": 0.8529},
+    "joint_context": {"tp": 150, "fp": 60, "fn": 48, "precision": 0.7143, "recall": 0.7576, "f1": 0.7353}
+  },
+  "tracks": {
+    "A": {"exact_span": {"tp": 30, "fp": 0, "fn": 0}, "joint_context": {"tp": 24, "fp": 6, "fn": 6}},
+    "B": {"exact_span": {"tp": 6, "fp": 24, "fn": 24}, "joint_context": {"tp": 0, "fp": 30, "fn": 30}},
+    "C": {"exact_span": {"tp": 30, "fp": 0, "fn": 0}, "joint_context": {"tp": 24, "fp": 6, "fn": 6}},
+    "D": {"exact_span": {"tp": 66, "fp": 6, "fn": 0}, "joint_context": {"tp": 60, "fp": 12, "fn": 6}},
+    "E": {"exact_span": {"tp": 42, "fp": 6, "fn": 0}, "joint_context": {"tp": 42, "fp": 6, "fn": 0}}
+  }
+}

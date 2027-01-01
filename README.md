@@ -10,7 +10,7 @@
 
 - **Two-reader exercise:** [prepare offline annotation pages](docs/AGREEMENT.md) for 40 existing training notes across all 20 scenarios, without model suggestions or author labels. Independent agreement has not yet been measured.
 - **Review workflow:** inspect highlighted spans, accept, flag edits, reject or abstain. The local service requires an operator key and records each decision and its audit event together.
-- **Measured comparison:** adding local Llama 3.2 3B produced **18 more false positives without improving recall**. Rules remain the local default.
+- **Measured comparison:** the [January structured Llama replay](docs/benchmarks/eval_v3.md#structured-replay-results) found six additional correct spans but added 30 false positives. It did not recover any additional fully correct context labels. Rules remain the default.
 - **Context matters:** in a [separate rules replay](docs/benchmarks/eval_v3.md#does-a-matched-span-have-the-right-meaning), 168 of 198 mentions matched on offsets and type. Only 150 also matched assertion, timing and experiencer. Joint F1 was **0.8065**; the unseen wording track still scored zero.
 - **Evaluation limits:** 150 eval-v3 rows represent **25 distinct note bodies**. Five also occur in eval-v2. [How we checked](docs/benchmarks/eval_v3_leakage.json) · [Change log](docs/OVERNIGHT_LOG.md)
 

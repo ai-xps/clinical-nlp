@@ -48,6 +48,14 @@ These first-run scores stay frozen. Development later used observed failure patt
 
 The original hybrid report has aggregate counts only, not a per-track breakdown or per-call fallback counts. The current benchmark aborts on unavailable inference or malformed JSON instead of silently scoring rules alone.
 
+### Structured replay results
+
+On 1 January 2027 the [structured hybrid](eval_v3_structured.json) completed 150 local CPU calls in 433.6 seconds with zero rules-only fallbacks. The [rules comparator](eval_v3_context.json) used the same rules, data and scorer. This replay changed the model interface; it does not replace the archived December run.
+
+Of 36 additional typed spans, **6 matched and 30 were false positives**. All six additional matches were in Track B, which repeats five note bodies. These are not six independent discoveries. Exact-span recall increased from 0.8485 to 0.8788 but precision fell from 0.9655 to 0.8286. Exact-span F1 fell from 0.9032 to 0.8529.
+
+Neither system exceeded 150 correct joint labels. Joint F1 fell from **0.8065 to 0.7353**. The hybrid deliberately left timing and experiencer unknown on new spans, so this is a limitation of the implemented pipeline, not a test of the model’s ability to infer those fields. **Keep rules as the default.** Any new context model needs separate development data and an independently labelled evaluation.
+
 ### Structured replay protocol
 
 `pixi run eval-local-llm` requires the named model already installed on local Ollama and support for JSON Schema output. It runs 150 local generations and can occupy the CPU for several minutes. The prompt, schema and generation settings differ from the archived run. Compare with a rules replay at the same revision, not the December baseline.
