@@ -4,6 +4,13 @@
 
 1 January 2027 · Engineering release notes
 
+## Context scoring and publication
+
+- [Dated rules replay](benchmarks/eval_v3.md#does-a-matched-span-have-the-right-meaning): 168 typed spans matched, 150 also matched assertion, timing and experiencer. Twelve lost matches were timing only and six were timing plus assertion. Unseen wording remains an unresolved failure.
+- Added type-aware, one-to-one scoring and explicit incomplete-run checks. Checked the overlap diagnostic against 3,136 exhaustive assignment comparisons. Both replay commands report the same per-track metrics. Earlier benchmark files are unchanged.
+- 94 tests passed, Ruff passed, all four corpora validated and both leakage audits returned zero invariant failures. This does not establish independence.
+- The first attempt to rerun the hybrid stopped on missing JSON from Ollama. No score was produced; the archived comparison is still labelled separately.
+
 ## Public walkthrough and local review
 
 - [Walkthrough source](../site/index.html): four recorded errors, their author labels, the 3B comparison and its limits. Static HTML and CSS only.

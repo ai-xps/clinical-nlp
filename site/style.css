@@ -52,6 +52,12 @@ dd:first-of-type { color:#8e391e; background:#ffebe3 }
 .results b { font:normal clamp(3rem,6vw,4.4rem)/1.4 Georgia,serif; display:block; letter-spacing:-.04em }
 .results p { color:#dceae8 }
 .results a { display:inline-block; margin-top:.75rem }
+.context { padding:3.5rem 0; border-bottom:1px solid var(--line) }
+.context p { max-width:75ch; color:var(--muted) }
+.comparison { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap:1rem; margin:1.5rem 0 }
+.comparison div { background:#e4f4ea; padding:1.5rem; border-radius:1rem }
+.comparison div + div { background:#ffebd2 }
+.comparison strong { display:block; font:normal clamp(2.2rem,4vw,3.4rem)/1.4 Georgia,serif; letter-spacing:-.04em }
 .limits { padding:3.5rem 0 }
 details { border-top:1px solid var(--line); padding:1.15rem 0 }
 summary { cursor:pointer; font-weight:650 }

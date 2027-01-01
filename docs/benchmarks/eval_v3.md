@@ -4,7 +4,20 @@ Executed locally on 31 December 2026 after the assertion and header changes. Syn
 
 Eval-v2 remains the frozen pre-change scoreboard. The five new Track B phrases were outside the dictionary. The [body audit](eval_v3_leakage.json) strips counters, encounter markers and layout padding: **150 rows, 25 distinct bodies, 5 also in eval-v2**. Each v3 body occurs six times. Zero audit failures means the checked invariants passed, not independence. The note-level bootstrap intervals below describe the original run and understate uncertainty across new wording.
 
-## Rules dictionary by track
+## Does a matched span have the right meaning?
+
+On 1 January 2027 a **separate rules replay** found 168 of 198 labelled mentions at the right offsets and with the right type. Only **150** also matched all three context labels. Of the 18 lost matches, all had a timing mismatch; six also had an assertion mismatch. These are repeated examples, not 18 independent clinical errors. The rules still missed the entire unseen wording track.
+
+- **Exact span:** 168 correct, 6 extra, 30 missed. F1 **0.9032**.
+- **Exact span plus assertion, temporality and experiencer:** 150 correct, 24 extra, 48 missed. F1 **0.8065**. A wrong context counts as both an extra prediction and a missing reference.
+
+[Recorded counts by metric and F1 by track](eval_v3_context.json) · [Code used](https://github.com/ai-xps/clinical-nlp/tree/ee1d96e36bd5f04503263903b9c83d0d35c055bc)
+
+To reproduce, run `pixi run audit-eval-v3` then `pixi run eval-v3` at that revision. Read `end_to_end` in `artifacts/replays/eval_v3.json`. The `typed-context-v1` scorer checks the source text, matches occurrences one-to-one within each note, and penalises duplicates and unmatched predictions. It does not test concept codes, qualifiers, causal links or clinical correctness. An explicit empty result counts; an incomplete run is rejected.
+
+The legacy attribute metrics below used start and end offsets without checking type, and excluded unmatched extra detections from attribute false positives. Do not compare them directly with the new scores. `overlap_diagnostic` allows even a single shared character of matching type, with maximum one-to-one assignment. It is not a substitute for exact spans. New replays report template counts instead of treating repeated rows as independent draws for confidence intervals.
+
+## Archived rules dictionary by track
 
 | Track | Notes | Exact-span F1 | Span 95% CI | Assertion macro F1 | Assertion 95% CI |
 | --- | --- | --- | --- | --- | --- |

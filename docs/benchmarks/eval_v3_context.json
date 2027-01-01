@@ -1,0 +1,15 @@
+{
+  "revision": "ee1d96e36bd5f04503263903b9c83d0d35c055bc",
+  "date": "2027-01-01",
+  "task": "eval_v3",
+  "extractor": "rules",
+  "independent_evaluation": false,
+  "clinical_use": false,
+  "end_to_end": {
+    "version": "typed-context-v1",
+    "n_notes": 150,
+    "exact_span": {"tp": 168, "fp": 6, "fn": 30, "precision": 0.9655, "recall": 0.8485, "f1": 0.9032},
+    "joint_context": {"tp": 150, "fp": 24, "fn": 48, "precision": 0.8621, "recall": 0.7576, "f1": 0.8065}
+  },
+  "joint_context_f1_by_track": {"A": 0.8, "B": 0.0, "C": 0.8, "D": 0.9091, "E": 1.0}
+}
