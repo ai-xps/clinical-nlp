@@ -2,7 +2,7 @@
 
 **A mention is not a diagnosis.** This project extracts exact spans from fictional adult acute-care notes and asks three further questions: is the finding asserted, when did it happen, and who experienced it?
 
-**[Explore four recorded failures](site/index.html) · [Run the review lab locally](docs/LOCAL_REVIEW.md) · [Inspect the results](docs/benchmarks/eval_v3.md)**
+**[Explore the live walkthrough ↗](https://ai-xps.github.io/clinical-nlp/) · [Run the review lab locally](docs/LOCAL_REVIEW.md) · [Inspect the results](docs/benchmarks/eval_v3.md)**
 
 > Synthetic human notes only. Not clinically validated. Not for patient care. The public walkthrough does not accept text or call a model.
 
