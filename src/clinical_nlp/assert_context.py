@@ -24,8 +24,24 @@ _INTERMITTENT = re.compile(r"\bintermittent\b", re.IGNORECASE)
 _RULED_IN = re.compile(r"\bruled in\b", re.IGNORECASE)
 _UNCHANGED = re.compile(r"\bunchanged\b", re.IGNORECASE)
 _HISTORICAL = re.compile(
-    r"\b(previous|prior|past|history|old|known|last winter|two years ago)\b",
+    r"\b(previous|prior|past|history|old|known|last winter|two years ago|remote winter|belongs to last)\b",
     re.IGNORECASE,
+)
+_PSEUDO_NEGATION = re.compile(
+    r"\b(no increase|no change|no worsening|no rise|not only|not ruled out)\b",
+    re.IGNORECASE,
+)
+_PLAN_POSSIBLE = re.compile(
+    r"\b(rule out|cannot exclude|not ruled out|remains possible|still possible)\b",
+    re.IGNORECASE,
+)
+_POST_ABSENT = re.compile(
+    r"\b(is not reported|not reported|not present|was not found|not included)\b",
+    re.IGNORECASE,
+)
+_COORD_NEGATION = re.compile(
+    r"\b(no|denies|denied|without)\b(?:(?!\b(?:but|however|although)\b).)*\b(or|and|nor)\b\s*$",
+    re.IGNORECASE | re.DOTALL,
 )
 _FAMILY = re.compile(
     r"\b(father|mother|brother|sister|family history|family|spouse)\b", re.IGNORECASE
@@ -103,8 +119,13 @@ def classify_context(
     left6 = _left_tokens(note_text, start, 6)
     right2 = _right_tokens(note_text, end, 2)
     right3 = _right_tokens(note_text, end, 3)
+    right6 = _right_tokens(note_text, end, 6)
+    right8 = _right_tokens(note_text, end, 8)
     window = _sentence_window(note_text, start, end)
     mention = note_text[start:end]
+    sentence_left = note_text[
+        max(note_text.rfind(".", 0, start), note_text.rfind(";", 0, start)) + 1 : start
+    ]
 
     experiencer: Experiencer = "patient"
     if _FAMILY.search(left6):
@@ -113,7 +134,15 @@ def classify_context(
         experiencer = "other"
 
     assertion: Assertion = "present"
-    if _ABSENT.search(left3) or _DENIED_AFTER.search(right2):
+    pseudo_negation = bool(_PSEUDO_NEGATION.search(window) or _PSEUDO_NEGATION.search(left6))
+    if _PLAN_POSSIBLE.search(left6) or _PLAN_POSSIBLE.search(right6):
+        assertion = "possible"
+    elif (not pseudo_negation) and (
+        _ABSENT.search(left3)
+        or _DENIED_AFTER.search(right2)
+        or _POST_ABSENT.search(right6)
+        or _COORD_NEGATION.search(sentence_left)
+    ):
         assertion = "absent"
     elif _POSSIBLE.search(left4) or _POSSIBLE.search(mention) or _POSSIBLE.search(_right_tokens(note_text, end, 4)):
         assertion = "possible"
@@ -144,9 +173,10 @@ def classify_context(
         assertion = "historical"
     elif (
         _HISTORICAL.search(left4)
-        or _HISTORICAL.search(right3)
+        or _HISTORICAL.search(right8)
+        or _HISTORICAL.search(window)
         or experiencer == "family"
-    ) and not _CURRENT.search(left3):
+    ) and not _CURRENT.search(left3) and not _CURRENT.search(right6):
         assertion = "historical"
 
     temporality: Temporality = "current"
@@ -162,7 +192,8 @@ def classify_context(
         assertion == "historical"
         or experiencer == "family"
         or _HISTORICAL.search(left4)
-        or _HISTORICAL.search(right3)
+        or _HISTORICAL.search(right8)
+        or _HISTORICAL.search(window)
     ):
         temporality = "historical"
     elif _FUTURE.search(window) and assertion in {"present", "possible", "conditional"}:

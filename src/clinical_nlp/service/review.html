@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clinical NLP · Local review</title>
+  <style>
+    * { box-sizing:border-box }
+    body { background:#f1f5f4; color:#183337; margin:0 auto; padding:clamp(16px,4vw,48px); max-width:1080px; font:16px/1.5 system-ui,sans-serif }
+    h1,h2 { letter-spacing:-.04em; margin:0 0 12px }
+    h1 { font-size:clamp(32px,5vw,48px) }
+    .banner { color:#824013; border-left:4px solid #bd6019; padding:8px 16px; background:#fff3df }
+    section, article { background:white; border:1px solid #cadbd8; border-radius:14px; padding:20px; margin:16px 0 }
+    label,summary { font-weight:650 }
+    textarea,input,button,select { font:inherit; border:1px solid #98adaa; border-radius:8px; padding:9px 12px; margin:5px 4px 5px 0; max-width:100% }
+    textarea { width:100%; min-height:7rem }
+    button,summary { cursor:pointer }
+    button { background:#fff; color:#165e59; font-weight:600 }
+    button:hover { background:#e1f6f0 }
+    #extract { background:#075f5b; color:#fff; padding-inline:24px }
+    button:disabled { opacity:.5; cursor:default }
+    pre { overflow:auto; max-height:22rem; background:#f3f6f5; padding:12px }
+    #message { font-weight:650; color:#83420e }
+    .status { float:right; color:#075f5b; font-weight:650 }
+    .source { white-space:pre-wrap; overflow-wrap:anywhere; background:#eff7f5; padding:14px }
+    mark { background:#ffe398; color:#292100 }
+    code { font-size:.92rem }
+    li { margin:6px 0 }
+  </style>
+</head>
+<body>
+  <header><b>CLINICAL NLP &nbsp; / &nbsp; LOCAL WORKSPACE</b>
+    <h1>Review extracted mentions</h1>
+    <p class="banner"><b>Not for patient care.</b> Use fictional notes only. Identifier checks cannot detect all personal information.</p>
+  </header>
+  <main>
+    <label for="key">Local API key</label>
+    <input type="password" id="key" autocomplete="off" placeholder="Required for this session">
+    <button id="refresh">Load queue</button>
+    <button id="clear">Clear session</button>
+    <section>
+      <label for="note">Fictional note</label>
+      <textarea id="note" maxlength="4096" spellcheck="false">Fictional adult reports chest pain today.</textarea>
+      <label for="kind">Setting</label>
+      <select id="kind"><option value="emergency">Emergency</option><option value="urgent_care">Urgent care</option>
+        <option value="ward">Ward</option><option value="referral">Referral</option><option value="discharge">Discharge</option></select>
+      <button id="extract">Extract mentions</button>
+      <details id="raw" hidden><summary>Inspect response and FHIR preview</summary><pre id="output"></pre></details>
+    </section>
+    <p role="status" id="message">Enter the key configured on the local server.</p>
+    <h2>Review queue</h2>
+    <p>Compare every span with its source. A missing mention does not imply absence. Decisions are final for this run and never update a care record.</p>
+    <div id="queue"></div>
+    <button id="prev" disabled>Newer</button><button id="next" disabled>Older</button>
+  </main>
+  <script>
+    const $ = id => document.getElementById(id);
+    const sources = new Map();
+    let offset = 0;
+    function add(parent, tag, text, className = "") {
+      const node = document.createElement(tag);
+      node.className = className;
+      node.textContent = text;
+      parent.append(node);
+      return node;
+    }
+    async function request(path, body) {
+      if (!$("key").value) throw Error("Enter your local API key.");
+      const response = await fetch(path, {
+        method: body ? "POST" : "GET",
+        headers: {"Content-Type":"application/json", "X-API-Key":$("key").value},
+        body: JSON.stringify(body), cache:"no-store"
+      });
+      const result = await response.json();
+      if (!response.ok) throw Error(result.detail || "Request failed.");
+      return result;
+    }
+    function action(button, run) {
+      button.onclick = async () => {
+        document.querySelectorAll("button").forEach(b => b.disabled = true);
+        $("key").disabled = true;
+        $("message").textContent = "Working…";
+        try { await run(); }
+        catch (error) { $("message").textContent = error.message; }
+        finally {
+          $("key").disabled = false;
+          document.querySelectorAll("button").forEach(b => b.disabled = false);
+          $("prev").disabled = !offset;
+          $("next").disabled = $("queue").childElementCount < 10;
+        }
+      };
+    }
+    function render(job) {
+      const row = add($("queue"), "article", "");
+      add(row, "span", job.review_status.replace("_"," "), "status");
+      add(row, "code", `${job.job_id.slice(0,8)} · ${job.payload.note_type}`);
+      const source = sources.get(job.job_id);
+      const mentions = job.payload.mentions;
+      if (source) {
+        const chars = Array.from(source);
+        const passage = add(row, "p", "", "source");
+        let end = 0;
+        for (const m of mentions) {
+          passage.append(chars.slice(end, m.start_char).join(""));
+          add(passage, "mark", m.text);
+          end = m.end_char;
+        }
+        passage.append(chars.slice(end).join(""));
+      } else add(row, "p", "Source not retained. Re-extract the original to review it in context.");
+      const list = add(row, "ul", "");
+      for (const m of mentions) {
+        add(list, "li", `${m.text} [${m.start_char}, ${m.end_char}) · ${m.entity_type} · ${m.assertion} · ${m.temporality} · ${m.experiencer}`);
+      }
+      if (!mentions.length) add(row, "strong", "No spans found. Check the original for missed wording.");
+      if (job.review_status !== "unreviewed") return;
+      for (const [status, label] of Object.entries({accepted:"Accept",rejected:"Reject",needs_edit:"Needs edit",abstained:"Abstain"})) {
+        if (status === "accepted" && (!source || !mentions.length)) continue;
+        action(add(row, "button", label), async () => {
+          await request(`/review/${job.job_id}`, {review_status:status});
+          await refresh(offset);
+        });
+      }
+    }
+    async function refresh(start) {
+      const {jobs} = await request(`/review?limit=10&offset=${start}`);
+      offset = start;
+      $("queue").replaceChildren();
+      jobs.forEach(render);
+      $("message").textContent = jobs.length ? `Showing ${start+1}–${start+jobs.length}.` : "No more reviews.";
+    }
+    action($("extract"), async () => {
+      const text = $("note").value;
+      $("raw").hidden = true;
+      const job = await request("/extract", {text, note_type:$("kind").value});
+      sources.set(job.job_id, text);
+      $("output").textContent = JSON.stringify(job, null, 2);
+      $("raw").hidden = false;
+      await refresh(0);
+    });
+    action($("refresh"), () => refresh(0));
+    action($("prev"), () => refresh(Math.max(0, offset - 10)));
+    action($("next"), () => refresh(offset + 10));
+    $("clear").onclick = () => {
+      $("key").value = $("note").value = $("output").textContent = "";
+      sources.clear();
+      $("queue").replaceChildren();
+      $("raw").hidden = $("prev").disabled = $("next").disabled = true;
+      $("message").textContent = "Session cleared. Local decisions remain on disk.";
+    };
+  </script>
+</body>
+</html>

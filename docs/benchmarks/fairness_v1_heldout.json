@@ -1,0 +1,46 @@
+{
+  "clinical_fairness": false,
+  "label_origin": "invented_synthetic_only",
+  "slices": {
+    "age_band": {
+      "groups": {
+        "adult": {
+          "n_notes": 50,
+          "exact_span_f1": 1.0,
+          "assertion_macro_f1": 1.0
+        },
+        "older_adult": {
+          "n_notes": 50,
+          "exact_span_f1": 1.0,
+          "assertion_macro_f1": 1.0
+        },
+        "younger_adult": {
+          "n_notes": 50,
+          "exact_span_f1": 1.0,
+          "assertion_macro_f1": 1.0
+        }
+      },
+      "exact_span_f1_gap": 0.0
+    },
+    "sex_as_recorded": {
+      "groups": {
+        "female": {
+          "n_notes": 50,
+          "exact_span_f1": 1.0,
+          "assertion_macro_f1": 1.0
+        },
+        "male": {
+          "n_notes": 50,
+          "exact_span_f1": 1.0,
+          "assertion_macro_f1": 1.0
+        },
+        "unspecified": {
+          "n_notes": 50,
+          "exact_span_f1": 1.0,
+          "assertion_macro_f1": 1.0
+        }
+      },
+      "exact_span_f1_gap": 0.0
+    }
+  }
+}

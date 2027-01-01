@@ -11,6 +11,7 @@ from rich.console import Console
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
+from clinical_nlp.compute_config import get_compute_config  # noqa: E402
 from clinical_nlp.eval.spans import score_notes  # noqa: E402
 from clinical_nlp.extract.classical import train_classical  # noqa: E402
 from clinical_nlp.extract.rules import extract_mentions as extract_rules  # noqa: E402
@@ -25,6 +26,7 @@ console = Console()
 
 
 def main() -> None:
+    get_compute_config()
     notes = read_notes(ROOT / "data" / "synthetic" / "eval-v2" / "notes.jsonl")
     v1 = read_notes(ROOT / "data" / "synthetic" / "notes-v1.0" / "notes.jsonl")
     failures: list[str] = []
@@ -87,7 +89,8 @@ def main() -> None:
         "n_failures": len(failures),
         "failures": failures,
     }
-    out = ROOT / "docs" / "benchmarks" / "eval_v2_reality.json"
+    out = ROOT / "artifacts" / "replays" / "eval_v2_reality.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     console.print(json.dumps(payload, indent=2))
     if failures:

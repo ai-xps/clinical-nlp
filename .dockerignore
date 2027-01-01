@@ -1,0 +1,8 @@
+**
+!README.md
+!pyproject.toml
+!src/
+!src/clinical_nlp/
+!src/clinical_nlp/**/*.py
+!src/clinical_nlp/service/review.html
+!src/clinical_nlp/py.typed

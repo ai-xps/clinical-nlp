@@ -1,14 +1,22 @@
 # Clinical NLP
 
-Independent human clinical NLP demonstrator for synthetic acute-care notes about chest pain and acute coronary syndrome terminology.
+**A mention is not a diagnosis.** This project extracts exact spans from fictional adult acute-care notes and asks three further questions: is the finding asserted, when did it happen, and who experienced it?
 
-**Not clinically validated. Not for patient care. Human healthcare v1 only.**
+**[Explore four recorded failures](site/index.html) · [Run the review lab locally](docs/LOCAL_REVIEW.md) · [Inspect the results](docs/benchmarks/eval_v3.md)**
+
+> Synthetic human notes only. Not clinically validated. Not for patient care. The public walkthrough does not accept text or call a model.
+
+## What changed
+
+- **Review workflow:** inspect highlighted spans, accept, flag edits, reject or abstain. The local service requires an operator key and records each decision and its audit event together.
+- **Measured comparison:** adding local Llama 3.2 3B produced **18 more false positives without improving recall**. Rules remain the local default.
+- **Evaluation limits:** 150 eval-v3 rows represent **25 distinct note bodies**. Five also occur in eval-v2. [How we checked](docs/benchmarks/eval_v3_leakage.json) · [Change log](docs/OVERNIGHT_LOG.md)
 
 ![Synthetic clinical NLP teaching banner](docs/images/banner.jpg)
 
 This repository is newly authored portfolio work. Previous NHS / clinical terminology employment is background experience only. It is not an NHS system, not a Kainos system, and not a veterinary product.
 
-Start with the [10-minute review](docs/PORTFOLIO_REVIEW.md), then [what the notes contain](docs/CORPUS_CONTENTS.md), [SAFETY.md](SAFETY.md), and [docs/PROVENANCE_AND_OWNERSHIP.md](docs/PROVENANCE_AND_OWNERSHIP.md).
+Start with the [10-minute review](docs/PORTFOLIO_REVIEW.md), then [what the notes contain](docs/CORPUS_CONTENTS.md), [SAFETY.md](SAFETY.md), [intended use](docs/INTENDED_USE.md), and [docs/PROVENANCE_AND_OWNERSHIP.md](docs/PROVENANCE_AND_OWNERSHIP.md).
 
 ## What a reviewer can inspect
 
@@ -16,15 +24,16 @@ Start with the [10-minute review](docs/PORTFOLIO_REVIEW.md), then [what the note
 | --- | --- |
 | Schema and offsets | Mention spans with inclusive `start_char` and exclusive `end_char` |
 | Current corpus | 1,000 original synthetic human notes, 200 family-held-out families |
-| Harder evaluation | 400-note frozen `eval-v2` pack with unseen templates, paraphrases, and surprise probes |
+| Evaluation | Frozen `eval-v2` first run and a 150-row `eval-v3` regression comparison |
+| Local service | FastAPI extract, review queue, metrics, and a local review page |
 | Frozen predecessor | `notes-v0.1` remains the original 100-note set |
 | Rules baseline | Deterministic dictionary extractor with scoped assertion |
 | Classical comparison | Train-surface spans, induced gazetteer, learned attributes |
 | Terminology | Synthetic `SYN-ACS-*` ranking, optional local CTKG HTTP |
-| Exchange seam | FHIR R4 Observation-shaped projection |
+| Exchange | FHIR R4-shaped preview of text annotations; no UK Core conformance claim or clinical write-back |
 | Safety | Human profile fail-closed; veterinary requests rejected |
 
-Transformer/LLM comparison and the production API are later increments.
+A local Ollama comparison is available. A hosted production service is not. See [docs/PATH_TO_PRODUCT.md](docs/PATH_TO_PRODUCT.md).
 
 ## What the 1,000 notes contain
 
@@ -51,7 +60,7 @@ The illustration above is pictorial only. The authoritative note texts are the J
 
 ## Executed eval-v2 results
 
-Local run on 31 December 2026. 400 frozen eval-v2 notes. Not used for training. Synthetic teaching scores only.
+Archived run on 31 December 2026. 400 frozen eval-v2 notes. Not used for training. Results describe the original rules before subsequent development, not current performance.
 
 | Track | Rules exact-span F1 | Span 95% CI | Rules assertion macro F1 |
 | --- | --- | --- | --- |
@@ -62,6 +71,20 @@ Local run on 31 December 2026. 400 frozen eval-v2 notes. Not used for training. 
 | E surprise probes | 0.9589 | 0.9304-0.982 | 0.7089 |
 
 Shuffled-gold exact-span F1 collapsed to 0.0144. Track B unseen surfaces were missed 70/70. Full tables and failure examples: [eval-v2](docs/benchmarks/eval_v2.md), [failures](docs/benchmarks/eval_v2_failures.md), [sources](docs/EVAL_V2_SOURCES.md).
+
+## Executed eval-v3 results
+
+First local run on 31 December 2026. Not used for training. Repeated templates and overlap with earlier development examples make this a regression check, not independent validation.
+
+| Track | Rules exact-span F1 | Rules assertion macro F1 |
+| --- | --- | --- |
+| A familiar terms | 1.0 | 1.0 |
+| B unseen paraphrases | 0.0 | 0.0 |
+| C source-backed hard cases | 1.0 | 1.0 |
+| D messy documentation | 1.0 | 0.8974 |
+| E surprise probes | 0.9333 | 0.6667 |
+
+Rules exact-span F1 **0.8889** vs **0.8485** with local `llama3.2:3b`. [Raw counts and limitations](docs/benchmarks/eval_v3.md) · [What a clinical pilot would require](docs/PATH_TO_PRODUCT.md).
 
 ## Closed-template notes-v1.0 results
 
@@ -88,20 +111,18 @@ Full tables: [P1 rules baseline](docs/benchmarks/p1_rules_baseline.md), [method 
 Python 3.12 is required. [Pixi](https://pixi.sh) is the package manager.
 
 ```bash
-pixi install
+pixi install --locked
 pixi run lint
 pixi run test
 pixi run validate
-pixi run eval-p1
-pixi run eval-compare
-pixi run eval-v2
-pixi run eval-v2-reality
 pixi run audit-eval-v2
-pixi run stress
-pixi run audit-gold
-pixi run describe-corpus
-pixi run figures
+pixi run audit-eval-v3
+pixi run serve
 ```
+
+Open `http://127.0.0.1:8088`. The launcher creates a private key in `artifacts/local-review.key` unless configured by environment. [Local setup, controls and retention](docs/LOCAL_REVIEW.md).
+
+Optional: `pixi run eval-v2`, `pixi run eval-v2-reality` and `pixi run eval-v3` replay the **current** rules under `artifacts/replays/`. `pixi run eval-local-llm` additionally needs the already-installed `llama3.2:3b-instruct-q4_K_M` in local Ollama. Replays do not overwrite recorded first-run scores.
 
 ## Claim boundary
 
@@ -111,4 +132,6 @@ pixi run figures
 - Veterinary medicine is a documented future extension, not a v1 capability.
 - Passing tests or held-out scores is not clinical validation.
 
-GitHub Actions is prepared in [docs/github-actions-ci.yml](docs/github-actions-ci.yml). The current `ai-xps` token cannot push `.github/workflows/` until it has the `workflow` scope.
+[Clinical risks](docs/HAZARD_LOG.md) · [Public sources](docs/REAL_SOURCE_REGISTER.md) · [Draft risk plan](docs/CLINICAL_RISK_MANAGEMENT_PLAN.md) · [DPIA outline](docs/DPIA_OUTLINE.md) · [Unexecuted trial protocol](docs/SILENT_TRIAL_PROTOCOL.md)
+
+The [CI workflow](docs/github-actions-ci.yml) is a template, not an active check. The public walkthrough is separate from the local service.

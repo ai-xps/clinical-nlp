@@ -20,6 +20,35 @@ _CONFIG = {
     "profile": "human",
 }
 CONFIG_HASH = hashlib.sha256(json.dumps(_CONFIG, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+_HEADER = re.compile(r"\b(clinic|letter|clerking|handover|referral)\b", re.IGNORECASE)
+
+
+def _header_limit(note_text: str) -> int:
+    """Return the end of a clinic/letter title sentence, even if a pack label comes first."""
+    cursor = 0
+    while cursor < len(note_text):
+        stops = [index for index in (note_text.find(".", cursor), note_text.find("\n", cursor)) if index != -1]
+        if not stops:
+            return 0
+        stop = min(stops)
+        sentence = note_text[cursor : stop + 1]
+        if _HEADER.search(sentence) and len(sentence) < 80:
+            return stop + 1
+        cursor = stop + 1
+    return 0
+
+
+def _skip_header_mention(note_text: str, surface: str, start: int, end: int) -> bool:
+    """Drop a title-line hit when the same surface is documented later.
+
+    Clinic headers such as 'Chest Pain Clinic' are documentation labels, not
+    current patient findings. This is a patient-safety relevant filter.
+    """
+    limit = _header_limit(note_text)
+    if not limit or end > limit:
+        return False
+    later = re.search(rf"(?<!\w){re.escape(surface)}(?!\w)", note_text[limit:], re.IGNORECASE)
+    return later is not None
 
 
 def extract_mentions(
@@ -36,6 +65,8 @@ def extract_mentions(
         for match in pattern.finditer(note_text):
             start, end = match.start(), match.end()
             if any(occupied[start:end]):
+                continue
+            if _skip_header_mention(note_text, surface, start, end):
                 continue
             for index in range(start, end):
                 occupied[index] = True

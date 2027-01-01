@@ -1,0 +1,824 @@
+{
+  "SYN-V3-0001": {
+    "track": "A",
+    "template_id": "A-not-present",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0002": {
+    "track": "A",
+    "template_id": "A-continues",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0003": {
+    "track": "A",
+    "template_id": "A-query",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0004": {
+    "track": "A",
+    "template_id": "A-ecg",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0005": {
+    "track": "A",
+    "template_id": "A-winter",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0006": {
+    "track": "A",
+    "template_id": "A-not-present",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0007": {
+    "track": "A",
+    "template_id": "A-continues",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0008": {
+    "track": "A",
+    "template_id": "A-query",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0009": {
+    "track": "A",
+    "template_id": "A-ecg",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0010": {
+    "track": "A",
+    "template_id": "A-winter",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0011": {
+    "track": "A",
+    "template_id": "A-not-present",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0012": {
+    "track": "A",
+    "template_id": "A-continues",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0013": {
+    "track": "A",
+    "template_id": "A-query",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0014": {
+    "track": "A",
+    "template_id": "A-ecg",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0015": {
+    "track": "A",
+    "template_id": "A-winter",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0016": {
+    "track": "A",
+    "template_id": "A-not-present",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0017": {
+    "track": "A",
+    "template_id": "A-continues",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0018": {
+    "track": "A",
+    "template_id": "A-query",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0019": {
+    "track": "A",
+    "template_id": "A-ecg",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0020": {
+    "track": "A",
+    "template_id": "A-winter",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0021": {
+    "track": "A",
+    "template_id": "A-not-present",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0022": {
+    "track": "A",
+    "template_id": "A-continues",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0023": {
+    "track": "A",
+    "template_id": "A-query",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0024": {
+    "track": "A",
+    "template_id": "A-ecg",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0025": {
+    "track": "A",
+    "template_id": "A-winter",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0026": {
+    "track": "A",
+    "template_id": "A-not-present",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0027": {
+    "track": "A",
+    "template_id": "A-continues",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0028": {
+    "track": "A",
+    "template_id": "A-query",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0029": {
+    "track": "A",
+    "template_id": "A-ecg",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0030": {
+    "track": "A",
+    "template_id": "A-winter",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0031": {
+    "track": "B",
+    "template_id": "B-squeeze",
+    "unseen_surfaces": [
+      "squeezing feeling in the breastbone"
+    ]
+  },
+  "SYN-V3-0032": {
+    "track": "B",
+    "template_id": "B-shoulder",
+    "unseen_surfaces": [
+      "ache spreading toward the left shoulder"
+    ]
+  },
+  "SYN-V3-0033": {
+    "track": "B",
+    "template_id": "B-queasy",
+    "unseen_surfaces": [
+      "cold sweat and queasiness"
+    ]
+  },
+  "SYN-V3-0034": {
+    "track": "B",
+    "template_id": "B-sternum",
+    "unseen_surfaces": [
+      "heaviness behind the sternum"
+    ]
+  },
+  "SYN-V3-0035": {
+    "track": "B",
+    "template_id": "B-jaw",
+    "unseen_surfaces": [
+      "pain travelling to the left jaw"
+    ]
+  },
+  "SYN-V3-0036": {
+    "track": "B",
+    "template_id": "B-squeeze",
+    "unseen_surfaces": [
+      "squeezing feeling in the breastbone"
+    ]
+  },
+  "SYN-V3-0037": {
+    "track": "B",
+    "template_id": "B-shoulder",
+    "unseen_surfaces": [
+      "ache spreading toward the left shoulder"
+    ]
+  },
+  "SYN-V3-0038": {
+    "track": "B",
+    "template_id": "B-queasy",
+    "unseen_surfaces": [
+      "cold sweat and queasiness"
+    ]
+  },
+  "SYN-V3-0039": {
+    "track": "B",
+    "template_id": "B-sternum",
+    "unseen_surfaces": [
+      "heaviness behind the sternum"
+    ]
+  },
+  "SYN-V3-0040": {
+    "track": "B",
+    "template_id": "B-jaw",
+    "unseen_surfaces": [
+      "pain travelling to the left jaw"
+    ]
+  },
+  "SYN-V3-0041": {
+    "track": "B",
+    "template_id": "B-squeeze",
+    "unseen_surfaces": [
+      "squeezing feeling in the breastbone"
+    ]
+  },
+  "SYN-V3-0042": {
+    "track": "B",
+    "template_id": "B-shoulder",
+    "unseen_surfaces": [
+      "ache spreading toward the left shoulder"
+    ]
+  },
+  "SYN-V3-0043": {
+    "track": "B",
+    "template_id": "B-queasy",
+    "unseen_surfaces": [
+      "cold sweat and queasiness"
+    ]
+  },
+  "SYN-V3-0044": {
+    "track": "B",
+    "template_id": "B-sternum",
+    "unseen_surfaces": [
+      "heaviness behind the sternum"
+    ]
+  },
+  "SYN-V3-0045": {
+    "track": "B",
+    "template_id": "B-jaw",
+    "unseen_surfaces": [
+      "pain travelling to the left jaw"
+    ]
+  },
+  "SYN-V3-0046": {
+    "track": "B",
+    "template_id": "B-squeeze",
+    "unseen_surfaces": [
+      "squeezing feeling in the breastbone"
+    ]
+  },
+  "SYN-V3-0047": {
+    "track": "B",
+    "template_id": "B-shoulder",
+    "unseen_surfaces": [
+      "ache spreading toward the left shoulder"
+    ]
+  },
+  "SYN-V3-0048": {
+    "track": "B",
+    "template_id": "B-queasy",
+    "unseen_surfaces": [
+      "cold sweat and queasiness"
+    ]
+  },
+  "SYN-V3-0049": {
+    "track": "B",
+    "template_id": "B-sternum",
+    "unseen_surfaces": [
+      "heaviness behind the sternum"
+    ]
+  },
+  "SYN-V3-0050": {
+    "track": "B",
+    "template_id": "B-jaw",
+    "unseen_surfaces": [
+      "pain travelling to the left jaw"
+    ]
+  },
+  "SYN-V3-0051": {
+    "track": "B",
+    "template_id": "B-squeeze",
+    "unseen_surfaces": [
+      "squeezing feeling in the breastbone"
+    ]
+  },
+  "SYN-V3-0052": {
+    "track": "B",
+    "template_id": "B-shoulder",
+    "unseen_surfaces": [
+      "ache spreading toward the left shoulder"
+    ]
+  },
+  "SYN-V3-0053": {
+    "track": "B",
+    "template_id": "B-queasy",
+    "unseen_surfaces": [
+      "cold sweat and queasiness"
+    ]
+  },
+  "SYN-V3-0054": {
+    "track": "B",
+    "template_id": "B-sternum",
+    "unseen_surfaces": [
+      "heaviness behind the sternum"
+    ]
+  },
+  "SYN-V3-0055": {
+    "track": "B",
+    "template_id": "B-jaw",
+    "unseen_surfaces": [
+      "pain travelling to the left jaw"
+    ]
+  },
+  "SYN-V3-0056": {
+    "track": "B",
+    "template_id": "B-squeeze",
+    "unseen_surfaces": [
+      "squeezing feeling in the breastbone"
+    ]
+  },
+  "SYN-V3-0057": {
+    "track": "B",
+    "template_id": "B-shoulder",
+    "unseen_surfaces": [
+      "ache spreading toward the left shoulder"
+    ]
+  },
+  "SYN-V3-0058": {
+    "track": "B",
+    "template_id": "B-queasy",
+    "unseen_surfaces": [
+      "cold sweat and queasiness"
+    ]
+  },
+  "SYN-V3-0059": {
+    "track": "B",
+    "template_id": "B-sternum",
+    "unseen_surfaces": [
+      "heaviness behind the sternum"
+    ]
+  },
+  "SYN-V3-0060": {
+    "track": "B",
+    "template_id": "B-jaw",
+    "unseen_surfaces": [
+      "pain travelling to the left jaw"
+    ]
+  },
+  "SYN-V3-0061": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0062": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0063": {
+    "track": "C",
+    "template_id": "C-pseudo",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0064": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0065": {
+    "track": "C",
+    "template_id": "C-partner",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0066": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0067": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0068": {
+    "track": "C",
+    "template_id": "C-pseudo",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0069": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0070": {
+    "track": "C",
+    "template_id": "C-partner",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0071": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0072": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0073": {
+    "track": "C",
+    "template_id": "C-pseudo",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0074": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0075": {
+    "track": "C",
+    "template_id": "C-partner",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0076": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0077": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0078": {
+    "track": "C",
+    "template_id": "C-pseudo",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0079": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0080": {
+    "track": "C",
+    "template_id": "C-partner",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0081": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0082": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0083": {
+    "track": "C",
+    "template_id": "C-pseudo",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0084": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0085": {
+    "track": "C",
+    "template_id": "C-partner",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0086": {
+    "track": "C",
+    "template_id": "C-rule-out",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0087": {
+    "track": "C",
+    "template_id": "C-cannot-exclude",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0088": {
+    "track": "C",
+    "template_id": "C-pseudo",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0089": {
+    "track": "C",
+    "template_id": "C-return-if",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0090": {
+    "track": "C",
+    "template_id": "C-partner",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0091": {
+    "track": "D",
+    "template_id": "D-sections",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0092": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0093": {
+    "track": "D",
+    "template_id": "D-copy",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0094": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0095": {
+    "track": "D",
+    "template_id": "D-meds",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0096": {
+    "track": "D",
+    "template_id": "D-sections",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0097": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0098": {
+    "track": "D",
+    "template_id": "D-copy",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0099": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0100": {
+    "track": "D",
+    "template_id": "D-meds",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0101": {
+    "track": "D",
+    "template_id": "D-sections",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0102": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0103": {
+    "track": "D",
+    "template_id": "D-copy",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0104": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0105": {
+    "track": "D",
+    "template_id": "D-meds",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0106": {
+    "track": "D",
+    "template_id": "D-sections",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0107": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0108": {
+    "track": "D",
+    "template_id": "D-copy",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0109": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0110": {
+    "track": "D",
+    "template_id": "D-meds",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0111": {
+    "track": "D",
+    "template_id": "D-sections",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0112": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0113": {
+    "track": "D",
+    "template_id": "D-copy",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0114": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0115": {
+    "track": "D",
+    "template_id": "D-meds",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0116": {
+    "track": "D",
+    "template_id": "D-sections",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0117": {
+    "track": "D",
+    "template_id": "D-telegraphic",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0118": {
+    "track": "D",
+    "template_id": "D-copy",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0119": {
+    "track": "D",
+    "template_id": "D-jaw-only",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0120": {
+    "track": "D",
+    "template_id": "D-meds",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0121": {
+    "track": "E",
+    "template_id": "E-header",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0122": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0123": {
+    "track": "E",
+    "template_id": "E-remote",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0124": {
+    "track": "E",
+    "template_id": "E-family",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0125": {
+    "track": "E",
+    "template_id": "E-abbrev",
+    "unseen_surfaces": [
+      "QZXY"
+    ]
+  },
+  "SYN-V3-0126": {
+    "track": "E",
+    "template_id": "E-header",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0127": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0128": {
+    "track": "E",
+    "template_id": "E-remote",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0129": {
+    "track": "E",
+    "template_id": "E-family",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0130": {
+    "track": "E",
+    "template_id": "E-abbrev",
+    "unseen_surfaces": [
+      "QZXY"
+    ]
+  },
+  "SYN-V3-0131": {
+    "track": "E",
+    "template_id": "E-header",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0132": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0133": {
+    "track": "E",
+    "template_id": "E-remote",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0134": {
+    "track": "E",
+    "template_id": "E-family",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0135": {
+    "track": "E",
+    "template_id": "E-abbrev",
+    "unseen_surfaces": [
+      "QZXY"
+    ]
+  },
+  "SYN-V3-0136": {
+    "track": "E",
+    "template_id": "E-header",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0137": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0138": {
+    "track": "E",
+    "template_id": "E-remote",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0139": {
+    "track": "E",
+    "template_id": "E-family",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0140": {
+    "track": "E",
+    "template_id": "E-abbrev",
+    "unseen_surfaces": [
+      "QZXY"
+    ]
+  },
+  "SYN-V3-0141": {
+    "track": "E",
+    "template_id": "E-header",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0142": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0143": {
+    "track": "E",
+    "template_id": "E-remote",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0144": {
+    "track": "E",
+    "template_id": "E-family",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0145": {
+    "track": "E",
+    "template_id": "E-abbrev",
+    "unseen_surfaces": [
+      "QZXY"
+    ]
+  },
+  "SYN-V3-0146": {
+    "track": "E",
+    "template_id": "E-header",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0147": {
+    "track": "E",
+    "template_id": "E-coordinated",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0148": {
+    "track": "E",
+    "template_id": "E-remote",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0149": {
+    "track": "E",
+    "template_id": "E-family",
+    "unseen_surfaces": []
+  },
+  "SYN-V3-0150": {
+    "track": "E",
+    "template_id": "E-abbrev",
+    "unseen_surfaces": [
+      "QZXY"
+    ]
+  }
+}

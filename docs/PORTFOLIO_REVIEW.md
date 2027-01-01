@@ -4,7 +4,7 @@
 
 This is independent portfolio work. It is not an NHS system, not a Kainos system, and not a veterinary product.
 
-![Banner](images/banner.jpg)
+Start with the [recorded regression comparison](benchmarks/eval_v3.md), the [review workflow](LOCAL_REVIEW.md) and the [hazard log](HAZARD_LOG.md). The [body audit](benchmarks/eval_v3_leakage.json) distinguishes repeated rows from distinct scenarios.
 
 ## What to open
 
@@ -22,17 +22,15 @@ This is independent portfolio work. It is not an NHS system, not a Kainos system
 ## Reproduce
 
 ```bash
-pixi install
+pixi install --locked
 pixi run lint
 pixi run test
 pixi run validate
-pixi run eval-p1
-pixi run eval-compare
-pixi run eval-v2
-pixi run eval-v2-reality
-pixi run stress
-pixi run audit-gold
+pixi run audit-eval-v2
+pixi run audit-eval-v3
 ```
+
+Run `pixi run serve` separately to open the local lab. Current rule replays use `artifacts/replays/`, not the archived scoreboard.
 
 Local run on 31 December 2026: 400 eval-v2 notes scored once after freeze. Rules Track B exact-span F1 is 0.0 because unseen paraphrases were kept out of the lexicon. Rules Track A assertion macro F1 is 0.6167. Shuffled-gold span F1 collapsed to 0.0144. The older `notes-v1.0` 1.0 table is a closed-template result.
 
@@ -44,8 +42,8 @@ The dictionary covers the closed teaching vocabulary in `notes-v1.0`. High exact
 
 - Clinical validity or care suitability
 - Licensed SNOMED CT ranking
-- Transformer or LLM extraction
-- Production API, human review, or monitoring
+- Reliable local LLM recovery of unseen paraphrases
+- Hosted multi-user production, independent monitoring, or clinician review
 - Veterinary NLP
 - Independent clinician annotation agreement
 - GitHub Actions on `main` until the `ai-xps` token has `workflow` scope

@@ -160,7 +160,8 @@ def main() -> None:
             "Track B unseen surfaces were not added to the lexicon before this run.",
         ],
     }
-    out = ROOT / "docs" / "benchmarks" / "eval_v2.json"
+    out = ROOT / "artifacts" / "replays" / "eval_v2.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     console.print(table)
     console.print(f"rules failure rows: {len(rules_failures)}")

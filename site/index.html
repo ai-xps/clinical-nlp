@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inspect clinical language errors, annotations and a local rules versus Llama comparison. Fictional notes only.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Clinical NLP · Reading the context</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#cases">Skip to examples</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#"><span aria-hidden="true">[<i>n</i>]</span> Clinical NLP</a>
+      <nav aria-label="Page"><a href="#results">Results</a><a href="#limits">Limits</a>
+        <a class="repo" href="https://github.com/ai-xps/clinical-nlp">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap intro">
+      <div class="eyebrow">Applied NLP &nbsp; / &nbsp; Acute care</div>
+      <h1>A mention is not<br>a <em>diagnosis.</em></h1>
+      <div class="summary">
+        <p>Finding “chest pain” is only the first step. Did it happen? To whom? When? See where a dictionary extractor got the answer wrong.</p>
+        <strong>Fictional notes only · Not for patient care</strong>
+      </div>
+    </div>
+    <section class="wrap" id="cases" aria-labelledby="walkthrough">
+      <div class="sectionbar"><h2 id="walkthrough">Inspect a failure</h2><span>01 / Frozen eval-v2</span></div>
+      <fieldset>
+        <legend class="sr">Select a recorded example</legend>
+        <input class="sr" type="radio" name="case" id="neg" checked><label for="neg">Negation</label>
+        <input class="sr" type="radio" name="case" id="time"><label for="time">History</label>
+        <input class="sr" type="radio" name="case" id="plan"><label for="plan">Uncertainty</label>
+        <input class="sr" type="radio" name="case" id="miss"><label for="miss">Unseen wording</label>
+        <article data-case="neg">
+          <div><small>SYN-V2-0001 &nbsp; / &nbsp; Track A</small>
+            <blockquote><mark>Chest pain</mark> is not reported in this fictional clerking.</blockquote>
+          </div>
+          <div><dl><dt>Rules</dt><dd>Present</dd><dt>Author label</dt><dd>Absent</dd></dl>
+            <p>The cue “not reported” follows the mention. The original rules missed that direction of negation.</p></div>
+        </article>
+        <article data-case="time">
+          <div><small>SYN-V2-0008 &nbsp; / &nbsp; Track A</small>
+            <blockquote><mark>Chest pain</mark> belongs to last winter in this fiction.</blockquote>
+          </div>
+          <div><dl><dt>Rules</dt><dd>Present</dd><dt>Author label</dt><dd>Historical</dd></dl>
+            <p>“Last winter” puts the episode in the past. The time cue fell outside the original context window.</p></div>
+        </article>
+        <article data-case="plan">
+          <div><small>SYN-V2-0151 &nbsp; / &nbsp; Track C</small>
+            <blockquote>Plan in this fiction: rule out <mark>ACS</mark>.</blockquote>
+          </div>
+          <div><dl><dt>Rules</dt><dd>Present</dd><dt>Author label</dt><dd>Possible</dd></dl>
+            <p>“Rule out” describes an investigation, not a confirmed diagnosis of acute coronary syndrome.</p></div>
+        </article>
+        <article data-case="miss">
+          <div><small>SYN-V2-0081 &nbsp; / &nbsp; Track B</small>
+            <blockquote>Invented adult describes <mark>band-like discomfort</mark>.</blockquote>
+          </div>
+          <div><dl><dt>Rules</dt><dd>Missed</dd><dt>Author label</dt><dd>Symptom</dd></dl>
+            <p>The phrase was outside the dictionary. An empty extraction says nothing about whether a symptom is absent.</p></div>
+        </article>
+      </fieldset>
+      <div class="caption">Recorded excerpts, not live inference. Highlight = author’s span.
+        <a href="https://github.com/ai-xps/clinical-nlp/blob/main/docs/benchmarks/eval_v2_failures.md">All 15 examples ↗</a></div>
+    </section>
+    <section id="results">
+      <div class="wrap">
+        <div class="sectionbar"><h2>What did the model add?</h2><span>02 / Eval-v3 replay</span></div>
+        <div class="results">
+          <div><small>Rules · exact-span F1</small><b>0.8889</b><p>168 correct · 12 false positives</p></div>
+          <div><small>Rules + Llama 3.2 3B</small><b>0.8485</b><p>168 correct · 30 false positives</p></div>
+          <div><p>Adding the local model produced <strong>18 more false positives</strong> without increasing recall. Both runs missed 30 of 198 labelled spans.</p>
+            <a href="https://github.com/ai-xps/clinical-nlp/blob/main/docs/benchmarks/eval_v3.md">Read the comparison ↗</a></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap limits" id="limits">
+      <div class="sectionbar"><h2>How to read the evidence</h2><span>03 / Limits</span></div>
+      <details open><summary>What does a correct span mean?</summary>
+        <p>The start, end and entity type match the author’s label. This does not test whether the finding is present, current or about the patient. Those attributes are scored separately.</p></details>
+      <details><summary>Why not call this clinical validation?</summary>
+        <p>The 150 eval-v3 notes repeat 25 templates. Some wording appeared in earlier tests. One author supplied the labels. There is no independent clinical reference set, equity study or live trial.</p></details>
+      <details><summary>Where is the live extractor?</summary>
+        <p>The review API runs on your own machine. This page has no note input, model endpoint or access to the review queue. <a href="https://github.com/ai-xps/clinical-nlp/blob/main/docs/LOCAL_REVIEW.md">Local setup ↗</a></p></details>
+    </section>
+  </main>
+  <footer class="wrap bar"><span>AI-XPS · Independent teaching project</span>
+    <a href="https://github.com/ai-xps/clinical-nlp/blob/main/SAFETY.md">Safety and scope ↗</a></footer>
+</body>
+</html>

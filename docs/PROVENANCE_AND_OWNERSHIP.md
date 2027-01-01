@@ -9,7 +9,7 @@ The following were created for this repository on personal equipment and account
 - application source under `src/clinical_nlp/`
 - tests under `tests/`
 - synthetic note corpora under `data/synthetic/notes-v0.1/` and `data/synthetic/notes-v1.0/`
-- frozen harder evaluation pack under `data/synthetic/eval-v2/`
+- frozen harder evaluation packs under `data/synthetic/eval-v2/` and `data/synthetic/eval-v3/`
 - annotation guide, schemas, dataset card, ADRs, and benchmark scripts
 - deterministic extraction rules and evaluation code
 - classical Naive Bayes baseline, hybrid extractor, and synthetic alias table

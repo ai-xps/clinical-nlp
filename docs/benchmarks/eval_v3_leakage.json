@@ -1,0 +1,9 @@
+{
+  "n_notes": 150,
+  "unique_bodies": 25,
+  "bodies_also_in_eval_v2": 5,
+  "independent_evaluation": false,
+  "training_use": false,
+  "n_failures": 0,
+  "failures": []
+}

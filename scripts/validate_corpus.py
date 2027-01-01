@@ -67,6 +67,16 @@ def main() -> None:
             if note.split != "heldout":
                 raise SystemExit(f"{note.note_id} is not held out")
         console.print(f"validated {len(notes)} eval-v2 notes")
+    eval_v3 = ROOT / "data" / "synthetic" / "eval-v3"
+    if (eval_v3 / "notes.jsonl").exists():
+        notes = read_notes(eval_v3 / "notes.jsonl")
+        if len(notes) != 150:
+            raise SystemExit(f"eval-v3: expected 150 notes, found {len(notes)}")
+        for note in notes:
+            validate_note_offsets(note)
+            if note.split != "heldout":
+                raise SystemExit(f"{note.note_id} is not held out")
+        console.print(f"validated {len(notes)} eval-v3 notes")
 
 
 if __name__ == "__main__":

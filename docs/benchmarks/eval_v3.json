@@ -1,0 +1,768 @@
+{
+  "timestamp": "2026-12-31T17:03:25.142009+00:00",
+  "task": "eval_v3",
+  "n_notes": 150,
+  "training_use": false,
+  "compute": {
+    "system": "Windows",
+    "machine": "amd64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "profile": "intel_or_windows",
+    "device": "cpu",
+    "notes": "Prefer stability. Local extraction does not download model weights."
+  },
+  "all": {
+    "n_notes": 150,
+    "exact_span": {
+      "tp": 168,
+      "fp": 12,
+      "fn": 30,
+      "precision": 0.9333,
+      "recall": 0.8485,
+      "f1": 0.8889
+    },
+    "assertion": {
+      "per_class": {
+        "absent": {
+          "tp": 36,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "conditional": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "historical": {
+          "tp": 12,
+          "fp": 6,
+          "fn": 6,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667
+        },
+        "possible": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "present": {
+          "tp": 66,
+          "fp": 6,
+          "fn": 42,
+          "precision": 0.9167,
+          "recall": 0.6111,
+          "f1": 0.7333
+        },
+        "resolved": {
+          "tp": 6,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667
+        }
+      },
+      "macro_f1": 0.8445
+    },
+    "temporality": {
+      "per_class": {
+        "current": {
+          "tp": 114,
+          "fp": 6,
+          "fn": 54,
+          "precision": 0.95,
+          "recall": 0.6786,
+          "f1": 0.7917
+        },
+        "future": {
+          "tp": 6,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667
+        },
+        "historical": {
+          "tp": 12,
+          "fp": 6,
+          "fn": 6,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667
+        },
+        "recent": {
+          "tp": 6,
+          "fp": 12,
+          "fn": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5
+        }
+      },
+      "macro_f1": 0.6563
+    },
+    "experiencer": {
+      "per_class": {
+        "family": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "other": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "patient": {
+          "tp": 156,
+          "fp": 0,
+          "fn": 30,
+          "precision": 1.0,
+          "recall": 0.8387,
+          "f1": 0.9123
+        }
+      },
+      "macro_f1": 0.9708
+    },
+    "negation": {
+      "gold_absent": 36,
+      "pred_absent_on_matched_span": 36,
+      "matched_absent": 36
+    },
+    "qualifiers": {
+      "gold_with_qualifiers": 0,
+      "exact_match": 0,
+      "missing_or_wrong": 0,
+      "recoverable_gold": 0,
+      "recoverable_exact_match": 0,
+      "exact_match_rate": 0.0,
+      "recoverable_exact_match_rate": 0.0
+    },
+    "calibration": "not_tested",
+    "confidence_reported": false
+  },
+  "tracks": {
+    "A": {
+      "metrics": {
+        "n_notes": 30,
+        "exact_span": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "assertion": {
+          "per_class": {
+            "absent": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "historical": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "possible": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "present": {
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "macro_f1": 1.0
+        },
+        "temporality": {
+          "per_class": {
+            "current": {
+              "tp": 18,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.8571
+            },
+            "future": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "historical": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "macro_f1": 0.619
+        },
+        "experiencer": {
+          "per_class": {
+            "patient": {
+              "tp": 30,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "macro_f1": 1.0
+        },
+        "negation": {
+          "gold_absent": 6,
+          "pred_absent_on_matched_span": 6,
+          "matched_absent": 6
+        },
+        "qualifiers": {
+          "gold_with_qualifiers": 0,
+          "exact_match": 0,
+          "missing_or_wrong": 0,
+          "recoverable_gold": 0,
+          "recoverable_exact_match": 0,
+          "exact_match_rate": 0.0,
+          "recoverable_exact_match_rate": 0.0
+        },
+        "calibration": "not_tested",
+        "confidence_reported": false
+      },
+      "intervals": {
+        "seed": 20261231,
+        "replicates": 1000,
+        "exact_span_f1": {
+          "point": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "assertion_macro_f1": {
+          "point": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        }
+      },
+      "n_notes": 30
+    },
+    "B": {
+      "metrics": {
+        "n_notes": 30,
+        "exact_span": {
+          "tp": 0,
+          "fp": 6,
+          "fn": 30,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "assertion": {
+          "per_class": {
+            "present": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "macro_f1": 0.0
+        },
+        "temporality": {
+          "per_class": {
+            "current": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "macro_f1": 0.0
+        },
+        "experiencer": {
+          "per_class": {
+            "patient": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "macro_f1": 0.0
+        },
+        "negation": {
+          "gold_absent": 0,
+          "pred_absent_on_matched_span": 0,
+          "matched_absent": 0
+        },
+        "qualifiers": {
+          "gold_with_qualifiers": 0,
+          "exact_match": 0,
+          "missing_or_wrong": 0,
+          "recoverable_gold": 0,
+          "recoverable_exact_match": 0,
+          "exact_match_rate": 0.0,
+          "recoverable_exact_match_rate": 0.0
+        },
+        "calibration": "not_tested",
+        "confidence_reported": false
+      },
+      "intervals": {
+        "seed": 20261231,
+        "replicates": 1000,
+        "exact_span_f1": {
+          "point": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "assertion_macro_f1": {
+          "point": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "n_notes": 30
+    },
+    "C": {
+      "metrics": {
+        "n_notes": 30,
+        "exact_span": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "assertion": {
+          "per_class": {
+            "conditional": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "possible": {
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "present": {
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "macro_f1": 1.0
+        },
+        "temporality": {
+          "per_class": {
+            "current": {
+              "tp": 18,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.8571
+            },
+            "future": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "recent": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "macro_f1": 0.619
+        },
+        "experiencer": {
+          "per_class": {
+            "other": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "patient": {
+              "tp": 24,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "macro_f1": 1.0
+        },
+        "negation": {
+          "gold_absent": 0,
+          "pred_absent_on_matched_span": 0,
+          "matched_absent": 0
+        },
+        "qualifiers": {
+          "gold_with_qualifiers": 0,
+          "exact_match": 0,
+          "missing_or_wrong": 0,
+          "recoverable_gold": 0,
+          "recoverable_exact_match": 0,
+          "exact_match_rate": 0.0,
+          "recoverable_exact_match_rate": 0.0
+        },
+        "calibration": "not_tested",
+        "confidence_reported": false
+      },
+      "intervals": {
+        "seed": 20261231,
+        "replicates": 1000,
+        "exact_span_f1": {
+          "point": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "assertion_macro_f1": {
+          "point": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        }
+      },
+      "n_notes": 30
+    },
+    "D": {
+      "metrics": {
+        "n_notes": 30,
+        "exact_span": {
+          "tp": 66,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "assertion": {
+          "per_class": {
+            "absent": {
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "possible": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "present": {
+              "tp": 36,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.8571,
+              "f1": 0.9231
+            },
+            "resolved": {
+              "tp": 6,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            }
+          },
+          "macro_f1": 0.8974
+        },
+        "temporality": {
+          "per_class": {
+            "current": {
+              "tp": 54,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9474
+            },
+            "recent": {
+              "tp": 6,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            }
+          },
+          "macro_f1": 0.8071
+        },
+        "experiencer": {
+          "per_class": {
+            "patient": {
+              "tp": 66,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "macro_f1": 1.0
+        },
+        "negation": {
+          "gold_absent": 12,
+          "pred_absent_on_matched_span": 12,
+          "matched_absent": 12
+        },
+        "qualifiers": {
+          "gold_with_qualifiers": 0,
+          "exact_match": 0,
+          "missing_or_wrong": 0,
+          "recoverable_gold": 0,
+          "recoverable_exact_match": 0,
+          "exact_match_rate": 0.0,
+          "recoverable_exact_match_rate": 0.0
+        },
+        "calibration": "not_tested",
+        "confidence_reported": false
+      },
+      "intervals": {
+        "seed": 20261231,
+        "replicates": 1000,
+        "exact_span_f1": {
+          "point": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "assertion_macro_f1": {
+          "point": 0.8974,
+          "low": 0.8788,
+          "high": 0.911
+        }
+      },
+      "n_notes": 30
+    },
+    "E": {
+      "metrics": {
+        "n_notes": 30,
+        "exact_span": {
+          "tp": 42,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1": 0.9333
+        },
+        "assertion": {
+          "per_class": {
+            "absent": {
+              "tp": 18,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "historical": {
+              "tp": 6,
+              "fp": 6,
+              "fn": 6,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            },
+            "present": {
+              "tp": 6,
+              "fp": 6,
+              "fn": 6,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            }
+          },
+          "macro_f1": 0.6667
+        },
+        "temporality": {
+          "per_class": {
+            "current": {
+              "tp": 24,
+              "fp": 6,
+              "fn": 6,
+              "precision": 0.8,
+              "recall": 0.8,
+              "f1": 0.8
+            },
+            "historical": {
+              "tp": 6,
+              "fp": 6,
+              "fn": 6,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            }
+          },
+          "macro_f1": 0.65
+        },
+        "experiencer": {
+          "per_class": {
+            "family": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "patient": {
+              "tp": 36,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "macro_f1": 1.0
+        },
+        "negation": {
+          "gold_absent": 18,
+          "pred_absent_on_matched_span": 18,
+          "matched_absent": 18
+        },
+        "qualifiers": {
+          "gold_with_qualifiers": 0,
+          "exact_match": 0,
+          "missing_or_wrong": 0,
+          "recoverable_gold": 0,
+          "recoverable_exact_match": 0,
+          "exact_match_rate": 0.0,
+          "recoverable_exact_match_rate": 0.0
+        },
+        "calibration": "not_tested",
+        "confidence_reported": false
+      },
+      "intervals": {
+        "seed": 20261231,
+        "replicates": 1000,
+        "exact_span_f1": {
+          "point": 0.9333,
+          "low": 0.8837,
+          "high": 0.9783
+        },
+        "assertion_macro_f1": {
+          "point": 0.6667,
+          "low": 0.4815,
+          "high": 0.8133
+        }
+      },
+      "n_notes": 30
+    }
+  },
+  "fairness": {
+    "clinical_fairness": false,
+    "label_origin": "invented_synthetic_only",
+    "slices": {
+      "age_band": {
+        "groups": {
+          "adult": {
+            "n_notes": 50,
+            "exact_span_f1": 0.8889,
+            "assertion_macro_f1": 0.8445
+          },
+          "older_adult": {
+            "n_notes": 50,
+            "exact_span_f1": 0.8889,
+            "assertion_macro_f1": 0.8445
+          },
+          "younger_adult": {
+            "n_notes": 50,
+            "exact_span_f1": 0.8889,
+            "assertion_macro_f1": 0.8445
+          }
+        },
+        "exact_span_f1_gap": 0.0
+      },
+      "sex_as_recorded": {
+        "groups": {
+          "female": {
+            "n_notes": 50,
+            "exact_span_f1": 0.8889,
+            "assertion_macro_f1": 0.8445
+          },
+          "male": {
+            "n_notes": 50,
+            "exact_span_f1": 0.8889,
+            "assertion_macro_f1": 0.8445
+          },
+          "unspecified": {
+            "n_notes": 50,
+            "exact_span_f1": 0.8889,
+            "assertion_macro_f1": 0.8445
+          }
+        },
+        "exact_span_f1_gap": 0.0
+      }
+    }
+  },
+  "clinical_use": false
+}

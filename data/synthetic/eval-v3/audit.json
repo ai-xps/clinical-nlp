@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-31T17:03:22.967531+00:00",
+  "action": "generate_eval_v3",
+  "dataset": "eval-v3",
+  "n_notes": 150,
+  "compute": {
+    "system": "Windows",
+    "machine": "amd64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "profile": "intel_or_windows",
+    "device": "cpu",
+    "notes": "Prefer stability. Local extraction does not download model weights."
+  },
+  "real_patient_data": false,
+  "training_use": false,
+  "pseudonymisation": "not_applicable_synthetic_only"
+}
