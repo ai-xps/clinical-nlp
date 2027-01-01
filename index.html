@@ -69,7 +69,7 @@
     </section>
     <section id="results">
       <div class="wrap">
-        <div class="sectionbar"><h2>What did the model add?</h2><span>02 / Eval-v3 replay</span></div>
+        <div class="sectionbar"><h2>What did the model add?</h2><span>02 / Archived · 31 Dec 2026</span></div>
         <div class="results">
           <div><small>Rules · exact-span F1</small><b>0.8889</b><p>168 correct · 12 false positives</p></div>
           <div><small>Rules + Llama 3.2 3B</small><b>0.8485</b><p>168 correct · 30 false positives</p></div>
@@ -78,8 +78,18 @@
         </div>
       </div>
     </section>
+    <section class="wrap context" aria-labelledby="context-title">
+      <div class="sectionbar"><h2 id="context-title">Right words, wrong meaning?</h2><span>03 / Rules replay · 1 Jan 2027</span></div>
+      <p>In a separate run on the same 198 labels, we checked what happened when the rules also had to get the assertion, timing and person right.</p>
+      <div class="comparison">
+        <div><small>Exact words and type</small><strong>168 of 198</strong><p>6 extra predictions · F1 0.9032</p></div>
+        <div><small>Also correct in context</small><strong>150 of 198</strong><p>24 extra predictions · F1 0.8065</p></div>
+      </div>
+      <p>Timing was wrong on 18 otherwise matching spans. And the rules still missed every label on the unseen wording track.
+        <a href="https://github.com/ai-xps/clinical-nlp/blob/main/docs/benchmarks/eval_v3.md#does-a-matched-span-have-the-right-meaning">Check the scoring method ↗</a></p>
+    </section>
     <section class="wrap limits" id="limits">
-      <div class="sectionbar"><h2>How to read the evidence</h2><span>03 / Limits</span></div>
+      <div class="sectionbar"><h2>How to read the evidence</h2><span>04 / Limits</span></div>
       <details open><summary>What does a correct span mean?</summary>
         <p>The start, end and entity type match the author’s label. This does not test whether the finding is present, current or about the patient. Those attributes are scored separately.</p></details>
       <details><summary>Why not call this clinical validation?</summary>
