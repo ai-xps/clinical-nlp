@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Independent annotation · Clinical NLP</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0 auto;padding:1.5rem;width:min(100%,60rem);font:1rem/1.5 system-ui,sans-serif;color:#143335;background:#f7f8f3}
+  header,nav,.row,li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.7rem}
+  main{border:1px solid #c7d8d0;background:white;border-radius:1rem;padding:clamp(1rem,3vw,2rem)}
+  h1{font:normal 2.2rem Georgia,serif;margin:.6rem 0}
+  h2{font-size:1.05rem;margin:1.2rem 0 .3rem}
+  #note{font:1.3rem/1.65 Georgia,serif;white-space:pre-wrap;padding:1rem;background:#eff6f1;border-left:4px solid #006858}
+  ::selection{background:#ffe2a2;color:#102e31}
+  small,#count{color:#385956;font-weight:600}
+  button,input,select{font:inherit;color:inherit;max-width:100%}
+  button,select,input[type=number]{background:white;border:1px solid #638580;border-radius:.45rem;padding:.45rem .7rem}
+  button{cursor:pointer;font-weight:600}
+  button.primary{background:#075c4e;color:white}
+  button:disabled{opacity:.5;cursor:default}
+  :focus-visible{outline:3px solid #b84c00;outline-offset:3px}
+  input[type=number]{width:5.6rem}
+  output{flex:1;overflow-wrap:anywhere}
+  #fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.8rem;margin:1rem 0}
+  #fields select{display:block;width:100%;margin-top:.25rem}
+  ul{padding:0}li{padding:.6rem 0;border-bottom:1px solid #c7d8d0;overflow-wrap:anywhere}li span{flex:1}
+  #message{min-height:1.6rem;color:#89330d;font-weight:600}
+  footer{padding:1rem 0}nav{margin:1rem 0}
+</style>
+<header><h1>Read in context</h1><strong id="role"></strong></header>
+<small>Fictional training notes · Not for patient care · Offline</small>
+<p>Read the supplied guide first. Work alone, without the author’s answers. Label the clinical terms and their context only. This exercise excludes qualifiers and codes.</p>
+<nav aria-label="Case navigation">
+  <button id="previous">Previous</button><label>Case <select id="jump"></select></label>
+  <button id="next">Next</button><span id="count" aria-live="polite"></span>
+</nav>
+<main>
+  <strong id="status"></strong>
+  <p id="note" tabindex="0"></p>
+  <p>Select words in the note, or enter offsets counted from zero. The end is exclusive.</p>
+  <div class="row">
+    <label>Start <input type="number" id="start" min="0"></label>
+    <label>End <input type="number" id="end" min="1"></label>
+    <output id="surface" aria-live="polite"></output>
+  </div>
+  <div id="fields"></div>
+  <div class="row"><button id="add">Add mention</button><button id="clear">Clear selection</button></div>
+  <h2>Labels for this case</h2>
+  <ul id="labels"></ul>
+  <div class="row"><button id="finish" class="primary"></button><button id="pending">Next unfinished case</button></div>
+  <div id="message" role="status"></div>
+</main>
+<footer>
+  <div class="row"><button id="save">Download draft</button><button id="submit" class="primary" disabled>Download completed responses</button></div>
+  <p>Download a draft before closing. Nothing is sent to a server or automatically saved. Only added labels and case status are included.</p>
+  <label>Resume your own draft <input type="file" id="resume" accept=".json"></label>
+</footer>
+<script type="application/json" id="exercise">__EXERCISE_JSON__</script>
+<script>
+"use strict";
+const get = id => document.getElementById(id);
+const data = JSON.parse(get("exercise").textContent);
+const fields = Object.keys(data.choices);
+const points = text => Array.from(text);
+const cut = (text,a,b) => points(text).slice(a,b).join("");
+function validLabel(label,text){
+  if(!label || Object.keys(label).length !== fields.length+2) return false;
+  const {start,end} = label;
+  if(!Number.isInteger(start)||!Number.isInteger(end)||start<0||end<=start||end>points(text).length) return false;
+  const surface = cut(text,start,end);
+  return surface.trim()===surface && fields.every(field=>data.choices[field].includes(label[field]));
+}
+function validDraft(sheet){
+  return sheet && sheet.reader===data.reader && sheet.pack===data.pack && Object.keys(sheet).length===3 &&
+    Array.isArray(sheet.responses) && sheet.responses.length===data.cases.length &&
+    sheet.responses.every((r,i)=>r && Object.keys(r).length===3 && r.case===data.cases[i].case &&
+      typeof r.done==="boolean" && Array.isArray(r.labels) && r.labels.length<=64 &&
+      r.labels.every(l=>validLabel(l,data.cases[i].text)) &&
+      new Set(r.labels.map(l=>`${l.start}:${l.end}`)).size===r.labels.length);
+}
+let responses = data.cases.map(item=>({case:item.case,done:false,labels:[]}));
+let index=0, dirty=false;
+const current=()=>responses[index];
+const text=()=>data.cases[index].text;
+const message=value=>{get("message").textContent=value;};
+get("role").textContent=`Reader ${data.reader} · ${data.pack.slice(0,8)}`;
+for(const field of fields){
+  const label=document.createElement("label"), menu=document.createElement("select");
+  label.textContent=field.replace("_"," ");
+  menu.id=field;
+  menu.add(new Option("Choose…",""));
+  for(const value of data.choices[field]) menu.add(new Option(value,value));
+  label.append(menu);
+  get("fields").append(label);
+}
+function clearSelection(){
+  for(const key of ["start","end",...fields]) get(key).value="";
+  get("surface").textContent="";
+  message("");
+}
+function hasSelection(){
+  return ["start","end",...fields].some(key=>get(key).value!=="");
+}
+function render(){
+  clearSelection();
+  const row=current();
+  get("note").textContent=text();
+  get("status").textContent=`${row.case} · ${row.done?"Complete":"In progress"}`;
+  get("jump").replaceChildren();
+  for(const [i,r] of responses.entries()) get("jump").add(new Option(r.case+(r.done?" ✓":""),String(i)));
+  get("jump").value=String(index);
+  get("previous").disabled=index===0;
+  get("next").disabled=index===responses.length-1;
+  get("labels").replaceChildren();
+  row.labels.forEach((label,i)=>{
+    const item=document.createElement("li"), summary=document.createElement("span"), remove=document.createElement("button");
+    summary.textContent=`${cut(text(),label.start,label.end)} [${label.start}, ${label.end}) · ${fields.map(k=>label[k]).join(" / ")}`;
+    remove.textContent="Remove";
+    remove.onclick=()=>{
+      if(hasSelection()) return message("Add or clear your selection first.");
+      row.labels.splice(i,1); row.done=false; dirty=true; render();
+    };
+    item.append(summary,remove); get("labels").append(item);
+  });
+  const n=responses.filter(r=>r.done).length;
+  get("count").textContent=`${n} / ${responses.length} complete`;
+  get("finish").textContent=row.labels.length?"Confirm labels and continue":"Confirm no mentions and continue";
+  get("submit").disabled=n!==responses.length;
+  get("pending").disabled=n===responses.length;
+}
+function move(i){
+  if(hasSelection()){get("jump").value=String(index);return message("Add or clear your selection first.");}
+  index=i; render(); get("note").focus();
+}
+function preview(){
+  const a=get("start").valueAsNumber,b=get("end").valueAsNumber;
+  get("surface").textContent=a>=0&&b>a&&b<=points(text()).length?cut(text(),a,b):"";
+}
+function capture(){
+  const selection=window.getSelection();
+  if(!selection.rangeCount||selection.isCollapsed) return;
+  const range=selection.getRangeAt(0),node=get("note").firstChild;
+  if(range.startContainer!==node||range.endContainer!==node) return;
+  // Browser range offsets are UTF-16 units; the scoring contract uses code points.
+  get("start").value=points(text().slice(0,range.startOffset)).length;
+  get("end").value=points(text().slice(0,range.endOffset)).length;
+  preview();
+}
+get("note").onpointerup=capture;
+get("note").onkeyup=capture;
+get("start").oninput=get("end").oninput=preview;
+get("clear").onclick=clearSelection;
+get("add").onclick=()=>{
+  const label={start:get("start").valueAsNumber,end:get("end").valueAsNumber};
+  for(const field of fields) label[field]=get(field).value;
+  if(!validLabel(label,text())) return message("Choose all four fields and a span without surrounding spaces.");
+  const row=current();
+  if(row.labels.length>=64||row.labels.some(l=>l.start===label.start&&l.end===label.end)) return message("Duplicate span or label limit reached.");
+  row.labels.push(label); row.done=false; dirty=true; render();
+};
+get("jump").onchange=()=>move(Number(get("jump").value));
+get("previous").onclick=()=>move(index-1);
+get("next").onclick=()=>move(index+1);
+get("pending").onclick=()=>move(responses.findIndex(r=>!r.done));
+get("finish").onclick=()=>{
+  if(hasSelection()) return message("Add or clear your selection first.");
+  current().done=true; dirty=true;
+  const next=responses.findIndex((r,i)=>i>index&&!r.done);
+  const unfinished=next<0?responses.findIndex(r=>!r.done):next;
+  if(unfinished>=0) move(unfinished);
+  else {render(); message("All cases confirmed. Download your completed responses.");}
+};
+function download(final){
+  if(hasSelection()) return message("Add or clear your selection first.");
+  if(final&&responses.some(r=>!r.done)) return;
+  const sheet={pack:data.pack,reader:data.reader,responses};
+  const link=document.createElement("a");
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(sheet)],{type:"application/json"}));
+  link.download=`reader-${data.reader}${final?"":"-draft"}.json`;
+  link.click(); setTimeout(()=>URL.revokeObjectURL(link.href),10000);
+  dirty=false; message("Check your downloads before closing this page.");
+}
+get("save").onclick=()=>download(false);
+get("submit").onclick=()=>download(true);
+get("resume").onchange=async event=>{
+  const file=event.target.files[0]; event.target.value="";
+  if(!file) return;
+  try{
+    if(file.size>1000000) throw Error();
+    const sheet=JSON.parse(await file.text());
+    if(!validDraft(sheet)) throw Error();
+    if((dirty||hasSelection())&&!confirm("Replace unsaved work with this draft?")) return;
+    responses=sheet.responses; index=Math.max(0,responses.findIndex(r=>!r.done)); dirty=false; render();
+  }catch{message("Cannot load this draft. Check reader, pack version and file format.");}
+};
+window.onbeforeunload=event=>{if(dirty||hasSelection()){event.preventDefault();event.returnValue=true;}};
+render();
+</script>
+</html>

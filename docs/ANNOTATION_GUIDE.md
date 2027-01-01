@@ -2,9 +2,15 @@
 
 Applies to `notes-v0.1` and `notes-v1.0`.
 
-**Scope:** fictional human urgent-care, emergency, referral, and discharge notes about chest pain and acute coronary syndrome terminology.
+**Scope:** fictional human urgent-care, emergency, referral, ward and discharge notes about chest pain and acute coronary syndrome terminology.
 
 **Not for real records. Not clinically validated.**
+
+## Offline reader exercise
+
+Work independently, using only this guide and your assigned page. Do not consult corpus files, model suggestions or another reader. Select each occurrence separately, without leading or trailing whitespace. Choose one type, assertion, time and experiencer per span. Use `unknown` rather than guessing context. Confirm every case, including those with no relevant mentions. Save a draft before leaving the page.
+
+This exercise measures **only spans, types and the three context fields**. Do not enter qualifiers or codes. Use offsets in the displayed copy, where the encounter serial is masked. Other sections referring to qualifiers and the original note offsets apply to corpus authoring.
 
 ## Unit of annotation
 
@@ -46,7 +52,13 @@ Keep the label set small. Do not invent veterinary types.
 
 ## Temporality
 
-`current`, `recent`, `historical`, `future`, `unknown`
+- `current`: at this encounter, including a symptom explicitly continuing now.
+- `recent`: a preceding episode close to the encounter, such as yesterday, without an indication that it is ongoing.
+- `historical`: prior history distinct from the current episode.
+- `future`: planned or hypothetical later events.
+- `unknown`: no defensible time from the text.
+
+Use the time of the mention, not the note date. A planned investigation does not establish a current finding. Keep assertion separate: a symptom denied now is `absent` and `current`.
 
 ## Experiencer
 
@@ -80,4 +92,4 @@ note.text[start_char:end_char] == mention.text
 
 ## Double annotation
 
-A 20-note subset is labelled twice by the author in two passes. This is author agreement on synthetic text, not clinician agreement and not clinical validation.
+The historical 20-note and 40-note subsets were labelled in two passes by the same author. The separate reader exercise does not establish independent clinical agreement merely by providing two pages.

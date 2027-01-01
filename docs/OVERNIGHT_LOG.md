@@ -4,6 +4,12 @@
 
 1 January 2027 · Engineering release notes
 
+## Offline annotation rehearsal
+
+- The existing v1 author subset contains 40 rows from just one scenario. Kept it unchanged. The [two-reader exercise](AGREEMENT.md) selects two distinct training families per scenario across all 20, with masked encounter serials and no supplied labels.
+- Prepared the two pages locally. Each reader can select spans, save drafts and explicitly confirm empty cases. The comparison checks version and completeness, computes symmetric F1 and matched-span agreement, and lists disagreements for adjudication. No real readers have submitted labels.
+- 109 tests passed, Ruff passed and all four packs validated. The JavaScript test exercised the reader in a local Node DOM stub, not a full browser. Reviewer exports are excluded from Git and GitHub Pages.
+
 ## Local model output checks
 
 - Ollama now receives a bounded JSON schema. The parser rejects invalid fields, missing labels, truncation and unexpected text. Matching preserves original Unicode offsets.
